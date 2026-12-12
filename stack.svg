@@ -1,0 +1,184 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 560" width="100%" fill="none">
+  <defs>
+    <style>
+      .sans { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; }
+      .mono { font-family: ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace; }
+    </style>
+  </defs>
+
+  <rect width="1120" height="560" fill="#060607"/>
+  <text x="24" y="34" fill="#71717a" font-size="11" letter-spacing="2" class="mono">ENGINEERING STACK · 43 TOOLS ACROSS 5 DOMAINS</text>
+  <text x="24" y="68" fill="#ffffff" font-size="30" font-weight="800" class="sans">Tools I ship with</text>
+  <text x="1096" y="68" text-anchor="end" fill="#71717a" font-size="12" class="mono">MERN · GEN AI · ML · CLOUD · 3D</text>
+
+  <rect x="24" y="88" width="1072" height="452" fill="#08080a" stroke="#ffffff" stroke-opacity="0.1"/>
+  
+  <g transform="translate(44, 104)">
+    <rect x="18" y="0" width="76" height="76" rx="16" fill="#0d0d12" stroke="#3776AB" stroke-opacity="0.35" stroke-width="1.2"/>
+    <circle cx="56" cy="38" r="24" fill="#3776AB" fill-opacity="0.1"/>
+    <path d="M55.6 21c-7.5 0-7 3.2-7 3.2v3.4h7.1v1H45.7S41 28 41 35.4c0 7.4 4.1 7.1 4.1 7.1h2.4v-3.4s-.1-4.1 4-4.1h7s3.9.1 3.9-3.8v-6.4S63 21 55.6 21zm-3.9 2.2a1.3 1.3 0 1 1 0 2.6 1.3 1.3 0 0 1 0-2.6z" fill="#3776AB"/><path d="M56.4 55c7.5 0 7-3.2 7-3.2v-3.4h-7.1v-1h10S71 48 71 40.6c0-7.4-4.1-7.1-4.1-7.1h-2.4v3.4s.1 4.1-4 4.1h-7s-3.9-.1-3.9 3.8v6.4S49 55 56.4 55zm3.9-2.2a1.3 1.3 0 1 1 0-2.6 1.3 1.3 0 0 1 0 2.6z" fill="#FFD43B"/>
+    <text x="56" y="94" text-anchor="middle" fill="#a1a1aa" font-size="11" class="mono">Python</text>
+  </g>
+  <g transform="translate(194, 104)">
+    <rect x="18" y="0" width="76" height="76" rx="16" fill="#0d0d12" stroke="#009688" stroke-opacity="0.35" stroke-width="1.2"/>
+    <circle cx="56" cy="38" r="24" fill="#009688" fill-opacity="0.1"/>
+    <circle cx="56" cy="38" r="14" fill="#05998B"/><path d="M57 28l-7 11.5h5.2L54.2 48l7.8-12h-5.2L57 28z" fill="#FFFFFF"/>
+    <text x="56" y="94" text-anchor="middle" fill="#a1a1aa" font-size="11" class="mono">FastAPI</text>
+  </g>
+  <g transform="translate(344, 104)">
+    <rect x="18" y="0" width="76" height="76" rx="16" fill="#0d0d12" stroke="#818CF8" stroke-opacity="0.35" stroke-width="1.2"/>
+    <circle cx="56" cy="38" r="24" fill="#818CF8" fill-opacity="0.1"/>
+    <path d="M64 31c-2.2-3.3-6.5-3.4-8-2.4-1.5-1-5.8-.9-8 2.4-2.1 3.1-1.6 8.3.9 11.7 1.3 1.8 2.9 3.2 3.4 5.5.4 1.8 1.5 3.1 2.9 3.1 1.4 0 2-.9 2-2.4 0-1.9-.2-4.6.4-6.4.6-1.8 2.1-3.1 3.5-4.8 2.5-3 3.1-4.9 2.9-6.7z" stroke="#818CF8" stroke-width="2" fill="none"/><circle cx="52" cy="34.5" r="1.4" fill="#818CF8"/><circle cx="60" cy="34.5" r="1.4" fill="#818CF8"/>
+    <text x="56" y="94" text-anchor="middle" fill="#a1a1aa" font-size="11" class="mono">PostgreSQL</text>
+  </g>
+  <g transform="translate(494, 104)">
+    <rect x="18" y="0" width="76" height="76" rx="16" fill="#0d0d12" stroke="#00758F" stroke-opacity="0.35" stroke-width="1.2"/>
+    <circle cx="56" cy="38" r="24" fill="#00758F" fill-opacity="0.1"/>
+    <path d="M44 45c2.2-6 7.5-10.5 14-12.5 2-.6 4.2-.8 6-.3-1.4 1-2.5 2.4-3.1 4.1 2.2.8 4.4 2.5 5.6 5.2-2.2-.8-4.5-.8-6.4-.3-2.5.7-4.5 2.5-6.5 4.8" stroke="#00A6C4" stroke-width="2" stroke-linecap="round" fill="none"/><text x="56" y="48" text-anchor="middle" fill="#F29111" font-size="8.5" font-weight="700" class="mono">MySQL</text>
+    <text x="56" y="94" text-anchor="middle" fill="#a1a1aa" font-size="11" class="mono">MySQL</text>
+  </g>
+  <g transform="translate(644, 104)">
+    <rect x="18" y="0" width="76" height="76" rx="16" fill="#0d0d12" stroke="#2496ED" stroke-opacity="0.35" stroke-width="1.2"/>
+    <circle cx="56" cy="38" r="24" fill="#2496ED" fill-opacity="0.1"/>
+    <rect x="46" y="34" width="4" height="4" rx="0.6" fill="#2496ED"/><rect x="51" y="34" width="4" height="4" rx="0.6" fill="#2496ED"/><rect x="56" y="34" width="4" height="4" rx="0.6" fill="#2496ED"/><rect x="51" y="29" width="4" height="4" rx="0.6" fill="#2496ED"/><rect x="56" y="29" width="4" height="4" rx="0.6" fill="#2496ED"/><path d="M42 40h22c2 0 4.5-1.5 5.5-3.5-1.2-.5-2.5-.5-3.5 0 .3-1.5-.3-2.8-1-3.5-1 1.2-1.2 2.5-1 3.5H42c0 6.5 4.5 11.5 12 11.5 7 0 12.5-4 14.5-10" fill="#2496ED"/>
+    <text x="56" y="94" text-anchor="middle" fill="#a1a1aa" font-size="11" class="mono">Docker</text>
+  </g>
+  <g transform="translate(794, 104)">
+    <rect x="18" y="0" width="76" height="76" rx="16" fill="#0d0d12" stroke="#F05032" stroke-opacity="0.35" stroke-width="1.2"/>
+    <circle cx="56" cy="38" r="24" fill="#F05032" fill-opacity="0.1"/>
+    <rect x="45" y="27" width="22" height="22" rx="3" transform="rotate(45 56 38)" fill="#F05032"/><circle cx="56" cy="31" r="2.2" fill="#FFFFFF"/><circle cx="56" cy="43" r="2.2" fill="#FFFFFF"/><circle cx="62" cy="37" r="2.2" fill="#FFFFFF"/><path d="M56 31v12M56 32l6 5" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round"/>
+    <text x="56" y="94" text-anchor="middle" fill="#a1a1aa" font-size="11" class="mono">Git</text>
+  </g>
+  <g transform="translate(944, 104)">
+    <rect x="18" y="0" width="76" height="76" rx="16" fill="#0d0d12" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="1.2"/>
+    <circle cx="56" cy="38" r="24" fill="#FFFFFF" fill-opacity="0.1"/>
+    <path fill-rule="evenodd" clip-rule="evenodd" d="M56 24c-7.7 0-14 6.3-14 14 0 6.2 4 11.4 9.6 13.3.7.1 1-.3 1-.7v-2.4c-3.9.8-4.7-1.9-4.7-1.9-.6-1.6-1.6-2-1.6-2-1.3-.9.1-.9.1-.9 1.4.1 2.1 1.4 2.1 1.4 1.2 2.1 3.3 1.5 4.1 1.2.1-.9.5-1.5.9-1.9-3.1-.4-6.4-1.6-6.4-6.9 0-1.5.5-2.8 1.4-3.7-.1-.4-.6-1.8.1-3.7 0 0 1.2-.4 3.9 1.4 1.1-.3 2.3-.5 3.5-.5 1.2 0 2.4.2 3.5.5 2.7-1.8 3.9-1.4 3.9-1.4.8 1.9.3 3.3.1 3.7.9 1 1.4 2.2 1.4 3.7 0 5.3-3.3 6.5-6.4 6.9.5.4.9 1.3.9 2.6v3.8c0 .4.3.8 1 .7 5.6-1.9 9.6-7.1 9.6-13.3 0-7.7-6.3-14-14-14z" fill="#FFFFFF"/>
+    <text x="56" y="94" text-anchor="middle" fill="#a1a1aa" font-size="11" class="mono">GitHub</text>
+  </g>
+  <g transform="translate(44, 212)">
+    <rect x="18" y="0" width="76" height="76" rx="16" fill="#0d0d12" stroke="#007ACC" stroke-opacity="0.35" stroke-width="1.2"/>
+    <circle cx="56" cy="38" r="24" fill="#007ACC" fill-opacity="0.1"/>
+    <path d="M62.5 24l4.5 2.2v23.6L62.5 52 46 39.8l-3.5 2.7-2.5-1.2 4.5-3.3-4.5-3.3 2.5-1.2 3.5 2.7L62.5 24zm-.5 6.8l-8.5 7.2 8.5 7.2V30.8z" fill="#2196F3"/>
+    <text x="56" y="94" text-anchor="middle" fill="#a1a1aa" font-size="11" class="mono">VS Code</text>
+  </g>
+  <g transform="translate(194, 212)">
+    <rect x="18" y="0" width="76" height="76" rx="16" fill="#0d0d12" stroke="#E34F26" stroke-opacity="0.35" stroke-width="1.2"/>
+    <circle cx="56" cy="38" r="24" fill="#E34F26" fill-opacity="0.1"/>
+    <path d="M44 25h24l-2.2 24.5L56 52l-9.8-2.5L44 25z" fill="#E34F26"/><path d="M56 27v23l7.9-2.1L65.7 27H56z" fill="#EF652A"/><path d="M49 32h14l-.4 4H52.5l.4 4h9.4l-1 9-5.3 1.5-5.3-1.5-.4-4h3.5l.2 1.8 2 .5 2-.5.3-3.8H49.8L49 32z" fill="#FFFFFF"/>
+    <text x="56" y="94" text-anchor="middle" fill="#a1a1aa" font-size="11" class="mono">HTML5</text>
+  </g>
+  <g transform="translate(344, 212)">
+    <rect x="18" y="0" width="76" height="76" rx="16" fill="#0d0d12" stroke="#1572B6" stroke-opacity="0.35" stroke-width="1.2"/>
+    <circle cx="56" cy="38" r="24" fill="#1572B6" fill-opacity="0.1"/>
+    <path d="M44 25h24l-2.2 24.5L56 52l-9.8-2.5L44 25z" fill="#1572B6"/><path d="M56 27v23l7.9-2.1L65.7 27H56z" fill="#33A9DC"/><path d="M49 32h14l-.5 4H52.5l.4 3.5h9.2l-.9 8.5-5.2 1.5-5.2-1.5-.3-3.5h3.5l.1 1.5 1.9.5 1.9-.5.3-3.5H50L49 32z" fill="#FFFFFF"/>
+    <text x="56" y="94" text-anchor="middle" fill="#a1a1aa" font-size="11" class="mono">CSS3</text>
+  </g>
+  <g transform="translate(494, 212)">
+    <rect x="18" y="0" width="76" height="76" rx="16" fill="#0d0d12" stroke="#5C8DBC" stroke-opacity="0.35" stroke-width="1.2"/>
+    <circle cx="56" cy="38" r="24" fill="#5C8DBC" fill-opacity="0.1"/>
+    <path d="M56 24l12 7v14l-12 7-12-7V31l12-7z" fill="#3949AB"/><path d="M62 34.5a6.8 6.8 0 1 0 0 7l-3.3-1.9a3 3 0 1 1 0-3.2l3.3-1.9z" fill="#FFFFFF"/>
+    <text x="56" y="94" text-anchor="middle" fill="#a1a1aa" font-size="11" class="mono">C</text>
+  </g>
+  <g transform="translate(644, 212)">
+    <rect x="18" y="0" width="76" height="76" rx="16" fill="#0d0d12" stroke="#FF9900" stroke-opacity="0.35" stroke-width="1.2"/>
+    <circle cx="56" cy="38" r="24" fill="#FF9900" fill-opacity="0.1"/>
+    <text x="56" y="38" text-anchor="middle" fill="#FFFFFF" font-size="13" font-weight="800" class="sans">aws</text><path d="M43 44c6.5 4 17.5 4 25-1" stroke="#FF9900" stroke-width="2.4" stroke-linecap="round" fill="none"/><path d="M65.5 41.5l3.2 1.2-1.2 3.2" stroke="#FF9900" stroke-width="2" stroke-linecap="round" fill="none"/>
+    <text x="56" y="94" text-anchor="middle" fill="#a1a1aa" font-size="11" class="mono">AWS</text>
+  </g>
+  <g transform="translate(794, 212)">
+    <rect x="18" y="0" width="76" height="76" rx="16" fill="#0d0d12" stroke="#4DABCF" stroke-opacity="0.35" stroke-width="1.2"/>
+    <circle cx="56" cy="38" r="24" fill="#4DABCF" fill-opacity="0.1"/>
+    <path d="M56 24l11 6.2v15.6L56 52l-11-6.2V30.2L56 24z" fill="none" stroke="#4DABCF" stroke-width="2"/><path d="M45 30.2L56 36.4l11-6.2M56 36.4V52" stroke="#4DABCF" stroke-width="2"/><path d="M50 38l4 2.2v6l-4-2.2v-6z" fill="#4D77CF"/>
+    <text x="56" y="94" text-anchor="middle" fill="#a1a1aa" font-size="11" class="mono">NumPy</text>
+  </g>
+  <g transform="translate(944, 212)">
+    <rect x="18" y="0" width="76" height="76" rx="16" fill="#0d0d12" stroke="#A78BFA" stroke-opacity="0.35" stroke-width="1.2"/>
+    <circle cx="56" cy="38" r="24" fill="#A78BFA" fill-opacity="0.1"/>
+    <rect x="46" y="25" width="3.5" height="10" rx="1" fill="#A78BFA"/><rect x="46" y="39" width="3.5" height="11" rx="1" fill="#A78BFA"/><rect x="52" y="29" width="3.5" height="18" rx="1" fill="#F43F5E"/><rect x="58" y="25" width="3.5" height="18" rx="1" fill="#A78BFA"/><rect x="64" y="29" width="3.5" height="10" rx="1" fill="#F59E0B"/><rect x="64" y="42" width="3.5" height="8" rx="1" fill="#A78BFA"/>
+    <text x="56" y="94" text-anchor="middle" fill="#a1a1aa" font-size="11" class="mono">Pandas</text>
+  </g>
+  <g transform="translate(44, 320)">
+    <rect x="18" y="0" width="76" height="76" rx="16" fill="#0d0d12" stroke="#7C3AED" stroke-opacity="0.35" stroke-width="1.2"/>
+    <circle cx="56" cy="38" r="24" fill="#7C3AED" fill-opacity="0.1"/>
+    <path d="M56 23a5.5 5.5 0 1 1-4.5 8.6" stroke="#FF2A2A" stroke-width="3.6" stroke-linecap="round" fill="none"/><path d="M47 38a5.5 5.5 0 1 1 5.5 8.5" stroke="#22C55E" stroke-width="3.6" stroke-linecap="round" fill="none"/><path d="M65 38a5.5 5.5 0 1 0-5.5 8.5" stroke="#3B82F6" stroke-width="3.6" stroke-linecap="round" fill="none"/>
+    <text x="56" y="94" text-anchor="middle" fill="#a1a1aa" font-size="11" class="mono">OpenCV</text>
+  </g>
+  <g transform="translate(194, 320)">
+    <rect x="18" y="0" width="76" height="76" rx="16" fill="#0d0d12" stroke="#FF6F00" stroke-opacity="0.35" stroke-width="1.2"/>
+    <circle cx="56" cy="38" r="24" fill="#FF6F00" fill-opacity="0.1"/>
+    <path d="M56 24l12 7v5.5l-6-3.5v4.5l4 2.3v5l-4-2.3V52l-6-3.5V24z" fill="#FF6F00"/><path d="M56 24l-12 7v5.5l6-3.5V52l6-3.5V24z" fill="#FFA800"/>
+    <text x="56" y="94" text-anchor="middle" fill="#a1a1aa" font-size="11" class="mono">TensorFlow</text>
+  </g>
+  <g transform="translate(344, 320)">
+    <rect x="18" y="0" width="76" height="76" rx="16" fill="#0d0d12" stroke="#EE4C2C" stroke-opacity="0.35" stroke-width="1.2"/>
+    <circle cx="56" cy="38" r="24" fill="#EE4C2C" fill-opacity="0.1"/>
+    <path d="M62.5 31.5a9.5 9.5 0 1 1-13 0l2.8-2.8a1.2 1.2 0 0 1 1.7 1.7L51.2 33a6.5 6.5 0 1 0 9.1 0l2.2-1.5z" fill="#EE4C2C"/><circle cx="60.5" cy="27.5" r="2" fill="#EE4C2C"/>
+    <text x="56" y="94" text-anchor="middle" fill="#a1a1aa" font-size="11" class="mono">PyTorch</text>
+  </g>
+  <g transform="translate(494, 320)">
+    <rect x="18" y="0" width="76" height="76" rx="16" fill="#0d0d12" stroke="#F89939" stroke-opacity="0.35" stroke-width="1.2"/>
+    <circle cx="56" cy="38" r="24" fill="#F89939" fill-opacity="0.1"/>
+    <ellipse cx="52" cy="39" rx="8" ry="6.5" fill="#F89939"/><ellipse cx="62" cy="34" rx="5.5" ry="4.5" fill="#3499CD"/><text x="58" y="45" text-anchor="middle" fill="#FFFFFF" font-size="8" font-weight="700" class="sans">learn</text>
+    <text x="56" y="94" text-anchor="middle" fill="#a1a1aa" font-size="11" class="mono">scikit-learn</text>
+  </g>
+  <g transform="translate(644, 320)">
+    <rect x="18" y="0" width="76" height="76" rx="16" fill="#0d0d12" stroke="#4285F4" stroke-opacity="0.35" stroke-width="1.2"/>
+    <circle cx="56" cy="38" r="24" fill="#4285F4" fill-opacity="0.1"/>
+    <path d="M63.5 35a7.5 7.5 0 0 0-14.2-2.3A6 6 0 0 0 43 38.5a6 6 0 0 0 6 6h14a5 5 0 0 0 .5-9.5z" fill="none" stroke="#4285F4" stroke-width="3.2"/><path d="M49.3 32.7A7.5 7.5 0 0 1 63 34" stroke="#EA4335" stroke-width="3.2" fill="none"/><path d="M43 38.5a6 6 0 0 0 6 6h7" stroke="#34A853" stroke-width="3.2" fill="none"/>
+    <text x="56" y="94" text-anchor="middle" fill="#a1a1aa" font-size="11" class="mono">Google Cloud</text>
+  </g>
+  <g transform="translate(794, 320)">
+    <rect x="18" y="0" width="76" height="76" rx="16" fill="#0d0d12" stroke="#61DAFB" stroke-opacity="0.35" stroke-width="1.2"/>
+    <circle cx="56" cy="38" r="24" fill="#61DAFB" fill-opacity="0.1"/>
+    <circle cx="56" cy="38" r="2.6" fill="#61DAFB"/><ellipse cx="56" cy="38" rx="13" ry="5" stroke="#61DAFB" stroke-width="1.6" fill="none"/><ellipse cx="56" cy="38" rx="13" ry="5" transform="rotate(60 56 38)" stroke="#61DAFB" stroke-width="1.6" fill="none"/><ellipse cx="56" cy="38" rx="13" ry="5" transform="rotate(120 56 38)" stroke="#61DAFB" stroke-width="1.6" fill="none"/>
+    <text x="56" y="94" text-anchor="middle" fill="#a1a1aa" font-size="11" class="mono">React.js</text>
+  </g>
+  <g transform="translate(944, 320)">
+    <rect x="18" y="0" width="76" height="76" rx="16" fill="#0d0d12" stroke="#FFFFFF" stroke-opacity="0.35" stroke-width="1.2"/>
+    <circle cx="56" cy="38" r="24" fill="#FFFFFF" fill-opacity="0.1"/>
+    <circle cx="56" cy="38" r="13" fill="#000000" stroke="#FFFFFF" stroke-width="1.6"/><path d="M51 44V32l12 15M61 32v8" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round"/>
+    <text x="56" y="94" text-anchor="middle" fill="#a1a1aa" font-size="11" class="mono">Next.js</text>
+  </g>
+  <g transform="translate(44, 428)">
+    <rect x="18" y="0" width="76" height="76" rx="16" fill="#0d0d12" stroke="#F7DF1E" stroke-opacity="0.35" stroke-width="1.2"/>
+    <circle cx="56" cy="38" r="24" fill="#F7DF1E" fill-opacity="0.1"/>
+    <rect x="44" y="26" width="24" height="24" rx="3" fill="#F7DF1E"/><text x="64" y="46" text-anchor="end" fill="#000000" font-size="13" font-weight="900" class="sans">JS</text>
+    <text x="56" y="94" text-anchor="middle" fill="#a1a1aa" font-size="11" class="mono">JavaScript</text>
+  </g>
+  <g transform="translate(194, 428)">
+    <rect x="18" y="0" width="76" height="76" rx="16" fill="#0d0d12" stroke="#38BDF8" stroke-opacity="0.35" stroke-width="1.2"/>
+    <circle cx="56" cy="38" r="24" fill="#38BDF8" fill-opacity="0.1"/>
+    <path d="M49 33c1.3-3.3 3.7-5 7-5 4.7 0 5.3 3.5 7.6 4.1 1.6.4 3-.2 4.1-1.7-1.3 3.3-3.7 5-7 5-4.7 0-5.3-3.5-7.6-4.1-1.6-.4-3 .2-4.1 1.7zm-7 8c1.3-3.3 3.7-5 7-5 4.7 0 5.3 3.5 7.6 4.1 1.6.4 3-.2 4.1-1.7-1.3 3.3-3.7 5-7 5-4.7 0-5.3-3.5-7.6-4.1-1.6-.4-3 .2-4.1 1.7z" fill="#38BDF8"/>
+    <text x="56" y="94" text-anchor="middle" fill="#a1a1aa" font-size="11" class="mono">Tailwind</text>
+  </g>
+  <g transform="translate(344, 428)">
+    <rect x="18" y="0" width="76" height="76" rx="16" fill="#0d0d12" stroke="#539E43" stroke-opacity="0.35" stroke-width="1.2"/>
+    <circle cx="56" cy="38" r="24" fill="#539E43" fill-opacity="0.1"/>
+    <path d="M56 24l12 7v14l-12 7-12-7V31l12-7z" fill="#539E43"/><text x="56" y="42" text-anchor="middle" fill="#FFFFFF" font-size="10.5" font-weight="800" class="sans">JS</text>
+    <text x="56" y="94" text-anchor="middle" fill="#a1a1aa" font-size="11" class="mono">Node.js</text>
+  </g>
+  <g transform="translate(494, 428)">
+    <rect x="18" y="0" width="76" height="76" rx="16" fill="#0d0d12" stroke="#E4E4E7" stroke-opacity="0.35" stroke-width="1.2"/>
+    <circle cx="56" cy="38" r="24" fill="#E4E4E7" fill-opacity="0.1"/>
+    <text x="56" y="43" text-anchor="middle" fill="#FFFFFF" font-size="15" font-weight="400" class="sans">ex</text>
+    <text x="56" y="94" text-anchor="middle" fill="#a1a1aa" font-size="11" class="mono">Express.js</text>
+  </g>
+  <g transform="translate(644, 428)">
+    <rect x="18" y="0" width="76" height="76" rx="16" fill="#0d0d12" stroke="#47A248" stroke-opacity="0.35" stroke-width="1.2"/>
+    <circle cx="56" cy="38" r="24" fill="#47A248" fill-opacity="0.1"/>
+    <path d="M56 24c3 5 6 9 6 15.5 0 4.5-2.5 8-5.5 10V53h-1v-3.5C52.5 47.5 50 44 50 39.5 50 33 53 29 56 24z" fill="#47A248"/>
+    <text x="56" y="94" text-anchor="middle" fill="#a1a1aa" font-size="11" class="mono">MongoDB</text>
+  </g>
+  <g transform="translate(794, 428)">
+    <rect x="18" y="0" width="76" height="76" rx="16" fill="#0d0d12" stroke="#A259FF" stroke-opacity="0.35" stroke-width="1.2"/>
+    <circle cx="56" cy="38" r="24" fill="#A259FF" fill-opacity="0.1"/>
+    <rect x="49" y="25" width="7" height="7" rx="3.5" fill="#F24E1E"/><rect x="56" y="25" width="7" height="7" rx="3.5" fill="#FF7262"/><rect x="49" y="32" width="7" height="7" rx="3.5" fill="#A259FF"/><circle cx="59.5" cy="35.5" r="3.5" fill="#1ABCFE"/><path d="M49 39h7v3.5a3.5 3.5 0 1 1-7 0V39z" fill="#0ACF83"/>
+    <text x="56" y="94" text-anchor="middle" fill="#a1a1aa" font-size="11" class="mono">Figma</text>
+  </g>
+  <g transform="translate(944, 428)">
+    <rect x="18" y="0" width="76" height="76" rx="16" fill="#0d0d12" stroke="#F4F4F5" stroke-opacity="0.35" stroke-width="1.2"/>
+    <circle cx="56" cy="38" r="24" fill="#F4F4F5" fill-opacity="0.1"/>
+    <path d="M46 27l20 6-14 17-6-23zm3.5 4l3.5 13 8-9.5-11.5-3.5z" stroke="#FFFFFF" stroke-width="1.6" fill="none"/>
+    <text x="56" y="94" text-anchor="middle" fill="#a1a1aa" font-size="11" class="mono">Three.js</text>
+  </g>
+</svg>

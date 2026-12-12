@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 420" width="100%" fill="none">
+  <defs>
+    <linearGradient id="idRing" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f97316"/>
+      <stop offset="50%" stop-color="#06b6d4"/>
+      <stop offset="100%" stop-color="#6366f1"/>
+    </linearGradient>
+    <style>
+      .sans { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; }
+      .mono { font-family: ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace; }
+    </style>
+  </defs>
+
+  <rect width="1120" height="420" fill="#060607"/>
+  <text x="24" y="34" fill="#71717a" font-size="11" letter-spacing="2" class="mono">EXPERIENCE &amp; DEVELOPER IDENTITY</text>
+  <text x="24" y="68" fill="#ffffff" font-size="30" font-weight="800" class="sans">Where I've worked</text>
+
+  <!-- Left Experience Ledger -->
+  <rect x="24" y="92" width="660" height="304" fill="#08080a" stroke="#ffffff" stroke-opacity="0.1"/>
+  <text x="48" y="128" fill="#ffffff" font-size="17" font-weight="700" class="sans">Sheryians Pvt. Ltd. (Remote)</text>
+  <text x="660" y="128" text-anchor="end" fill="#a1a1aa" font-size="11" class="mono">Sep 2025 – Present</text>
+  <text x="48" y="148" fill="#a1a1aa" font-size="12" class="sans">Full Stack Developer Intern · UI/UX Designer</text>
+  <text x="48" y="176" fill="#d4d4d8" font-size="12" class="sans">• AI-powered MERN apps with Google Generative AI integration</text>
+  <text x="48" y="196" fill="#d4d4d8" font-size="12" class="sans">• Responsive UIs in Figma, React.js &amp; Tailwind CSS with pixel accuracy</text>
+  <text x="48" y="216" fill="#d4d4d8" font-size="12" class="sans">• Production-grade REST APIs &amp; agile UI/UX prototyping</text>
+
+  <line x1="48" y1="240" x2="660" y2="240" stroke="#ffffff" stroke-opacity="0.08"/>
+
+  <text x="48" y="274" fill="#ffffff" font-size="17" font-weight="700" class="sans">Digi(Coders) Technologies Pvt. Ltd. — Lucknow</text>
+  <text x="660" y="274" text-anchor="end" fill="#71717a" font-size="11" class="mono">Jan 2024 – Dec 2024</text>
+  <text x="48" y="294" fill="#a1a1aa" font-size="12" class="sans">Frontend Developer</text>
+  <text x="48" y="322" fill="#d4d4d8" font-size="12" class="sans">• Client-facing web apps using React.js, HTML5, CSS3 &amp; JavaScript</text>
+  <text x="48" y="342" fill="#d4d4d8" font-size="12" class="sans">• Improved UI performance, cross-browser compatibility &amp; UX layout</text>
+  <text x="48" y="362" fill="#d4d4d8" font-size="12" class="sans">• Agile workflows, testing, debugging &amp; code review</text>
+
+  <!-- Right Developer ID Pass -->
+  <rect x="704" y="92" width="392" height="304" fill="#08080a" stroke="#ffffff" stroke-opacity="0.14"/>
+  <circle cx="754" cy="144" r="28" fill="#08080a" stroke="url(#idRing)" stroke-width="2.5"/>
+  <text x="754" y="151" text-anchor="middle" fill="#ffffff" font-size="18" font-weight="700" class="sans">RK</text>
+  <text x="1072" y="132" text-anchor="end" fill="#71717a" font-size="11" class="mono">ID · 7398 · OPEN TO WORK</text>
+
+  <text x="730" y="212" fill="#ffffff" font-size="22" font-weight="800" class="sans">ROHIT KASHYAP</text>
+  <text x="730" y="234" fill="#d4d4d8" font-size="11" class="mono">FULL STACK DEVELOPER · MERN</text>
+  <text x="730" y="254" fill="#71717a" font-size="11" class="mono">@rohitkashyap7398 · Lucknow, IN</text>
+
+  <line x1="730" y1="280" x2="1072" y2="280" stroke="#ffffff" stroke-opacity="0.08"/>
+  <text x="730" y="308" fill="#71717a" font-size="10" class="mono">EDUCATION: B.Tech CSE (2025) · Diploma CS (2024) · B.Sc (2022)</text>
+  <text x="730" y="330" fill="#71717a" font-size="10" class="mono">CERTS: Sheryians Full Stack · MERN · Figma UI/UX · Gen AI</text>
+  <text x="730" y="368" fill="#ffffff" font-size="12" font-weight="700" class="mono">AVAILABLE · FULL-TIME · REMOTE READY</text>
+</svg>

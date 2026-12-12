@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 350" width="100%" fill="none">
+  <defs>
+    <linearGradient id="railBar" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#f97316"/>
+      <stop offset="35%" stop-color="#eab308"/>
+      <stop offset="70%" stop-color="#06b6d4"/>
+      <stop offset="100%" stop-color="#6366f1"/>
+    </linearGradient>
+    <style>
+      .sans { font-family: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif; }
+      .mono { font-family: ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace; }
+    </style>
+  </defs>
+
+  <rect width="1120" height="350" fill="#060607"/>
+  <text x="24" y="34" fill="#71717a" font-size="11" letter-spacing="2" class="mono">ABOUT &amp; CAPABILITIES</text>
+  <text x="24" y="68" fill="#ffffff" font-size="30" font-weight="800" class="sans">What I build</text>
+
+  <!-- 5-Column Horizontal Architectural Rail -->
+  <rect x="24" y="92" width="1072" height="106" fill="#08080a" stroke="#ffffff" stroke-opacity="0.12"/>
+  <line x1="238" y1="92" x2="238" y2="198" stroke="#ffffff" stroke-opacity="0.1"/>
+  <line x1="452" y1="92" x2="452" y2="198" stroke="#ffffff" stroke-opacity="0.1"/>
+  <line x1="666" y1="92" x2="666" y2="198" stroke="#ffffff" stroke-opacity="0.1"/>
+  <line x1="880" y1="92" x2="880" y2="198" stroke="#ffffff" stroke-opacity="0.1"/>
+
+  <!-- Highlight Cell 02 -->
+  <rect x="238" y="92" width="214" height="106" fill="#ffffff" fill-opacity="0.06"/>
+  <rect x="238" y="92" width="214" height="2.5" fill="url(#railBar)"/>
+
+  <text x="42" y="118" fill="#71717a" font-size="11" class="mono">01</text>
+  <text x="42" y="154" fill="#e4e4e7" font-size="13" font-weight="700" class="sans">FULL STACK (MERN)</text>
+  <text x="42" y="174" fill="#71717a" font-size="11" class="sans">React, Node, Express, MongoDB</text>
+
+  <text x="256" y="118" fill="#ffffff" font-size="11" font-weight="700" class="mono">02 · ACTIVE</text>
+  <text x="256" y="154" fill="#ffffff" font-size="13" font-weight="700" class="sans">UI/UX PROTOTYPING</text>
+  <text x="256" y="174" fill="#a1a1aa" font-size="11" class="sans">Figma to React &amp; Tailwind</text>
+
+  <text x="470" y="118" fill="#71717a" font-size="11" class="mono">03</text>
+  <text x="470" y="154" fill="#e4e4e7" font-size="13" font-weight="700" class="sans">GENERATIVE AI</text>
+  <text x="470" y="174" fill="#71717a" font-size="11" class="sans">Google AI Studio &amp; Gen AI API</text>
+
+  <text x="684" y="118" fill="#71717a" font-size="11" class="mono">04</text>
+  <text x="684" y="154" fill="#e4e4e7" font-size="13" font-weight="700" class="sans">REAL-TIME &amp; PAY</text>
+  <text x="684" y="174" fill="#71717a" font-size="11" class="sans">Socket.IO, JWT, Razorpay</text>
+
+  <text x="898" y="118" fill="#71717a" font-size="11" class="mono">05</text>
+  <text x="898" y="154" fill="#e4e4e7" font-size="13" font-weight="700" class="sans">CREATIVE 3D WEB</text>
+  <text x="898" y="174" fill="#71717a" font-size="11" class="sans">Three.js, GSAP, Framer Motion</text>
+
+  <!-- Split Focus Spotlight -->
+  <rect x="24" y="198" width="1072" height="128" fill="#0a0a0d" stroke="#ffffff" stroke-opacity="0.12"/>
+  <line x1="560" y1="198" x2="560" y2="326" stroke="#ffffff" stroke-opacity="0.1"/>
+
+  <text x="48" y="230" fill="#ffffff" font-size="11" font-weight="700" class="mono">FOCUS 02 / 05 · PRODUCT UI/UX</text>
+  <text x="48" y="262" fill="#e4e4e7" font-size="14" class="sans">Figma prototypes turned into pixel-accurate React interfaces.</text>
+  <text x="48" y="284" fill="#a1a1aa" font-size="13" class="sans">Mobile-first layouts, dashboards, and dark/light mode systems.</text>
+  <text x="48" y="308" fill="#71717a" font-size="11" class="mono">Figma · Tailwind CSS · React.js · Material UI · CSS3</text>
+
+  <text x="588" y="230" fill="#71717a" font-size="11" letter-spacing="1.5" class="mono">PRODUCTION DELIVERABLES</text>
+  <text x="588" y="260" fill="#e4e4e7" font-size="13" class="sans">✓  High-fidelity interactive Figma prototypes &amp; design tokens</text>
+  <text x="588" y="284" fill="#e4e4e7" font-size="13" class="sans">✓  Pixel-accurate Tailwind CSS &amp; responsive grid systems</text>
+  <text x="588" y="308" fill="#e4e4e7" font-size="13" class="sans">✓  Accessible keyboard navigation &amp; crisp typographic hierarchy</text>
+</svg>
