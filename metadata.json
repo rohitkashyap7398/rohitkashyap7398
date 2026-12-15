@@ -1,0 +1,6 @@
+{
+  "name": "GitHub Squares README",
+  "description": "An interactive GitHub profile README built out of animated contribution squares, featuring a halftone square portrait, pixel typography, git log timeline, tech stack, language matrix, contribution streak heatmap, and dark/light GitHub themes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
