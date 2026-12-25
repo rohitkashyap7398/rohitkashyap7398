@@ -171,7 +171,7 @@ export const ExportGitHubModal: React.FC<ExportGitHubModalProps> = ({
         <div className="mt-5 space-y-4 text-xs text-white">
           <div className="glass-tile rounded-xl p-4">
             <div className="flex flex-wrap items-center justify-between gap-2">
-              <span className="font-mono font-semibold text-[#ffe0a3]">
+              <span className="font-mono font-semibold text-[#a7f3d0]">
                 Step 1 · Add all 8 Animated SVGs inside assets/
               </span>
               <a
@@ -222,12 +222,12 @@ export const ExportGitHubModal: React.FC<ExportGitHubModalProps> = ({
                       >
                         {downloadedKey === asset.key ? (
                           <>
-                            <Check className="h-3 w-3 text-[#ffe0a3]" />
+                            <Check className="h-3 w-3 text-[#a7f3d0]" />
                             Saved
                           </>
                         ) : (
                           <>
-                            <Download className="h-3 w-3 text-[#ffe0a3]" />
+                            <Download className="h-3 w-3 text-[#a7f3d0]" />
                             Download
                           </>
                         )}
@@ -237,11 +237,11 @@ export const ExportGitHubModal: React.FC<ExportGitHubModalProps> = ({
                         type="button"
                         onClick={() => handleCopySvg(asset.key)}
                         disabled={downloading === asset.key}
-                        className="glass-tile inline-flex items-center gap-1 rounded-full px-2.5 py-1 font-mono text-[11px] font-medium text-white transition-all hover:bg-white/20"
+                        className="glass-tile inline-flex items-center gap-1 rounded-full px-2.5 py-1 font-mono text-[11px] font-medium text-white transition-all hover:bg-emerald-200/15"
                       >
                         {copiedKey === asset.key ? (
                           <>
-                            <Check className="h-3 w-3 text-[#ffe0a3]" />
+                            <Check className="h-3 w-3 text-[#a7f3d0]" />
                             Copied
                           </>
                         ) : (
@@ -256,7 +256,7 @@ export const ExportGitHubModal: React.FC<ExportGitHubModalProps> = ({
                         href={createAssetUrl}
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="inline-flex items-center gap-1 rounded-full border border-white/40 bg-gradient-to-r from-[#ff6b1a] to-[#c92a2a] px-2.5 py-1 font-mono text-[11px] font-semibold text-white transition-all hover:brightness-110"
+                        className="inline-flex items-center gap-1 rounded-full border border-emerald-200/45 bg-gradient-to-r from-[#22b368] to-[#0b6e41] px-2.5 py-1 font-mono text-[11px] font-semibold text-white transition-all hover:brightness-110"
                       >
                         GitHub
                         <ExternalLink className="h-3 w-3" />
@@ -270,18 +270,18 @@ export const ExportGitHubModal: React.FC<ExportGitHubModalProps> = ({
 
           <div className="glass-tile rounded-xl p-4">
             <div className="flex flex-wrap items-center justify-between gap-2">
-              <span className="font-mono font-semibold text-[#ffe0a3]">
+              <span className="font-mono font-semibold text-[#a7f3d0]">
                 Step 2 · Create README.md &amp; Commit
               </span>
               <div className="flex flex-wrap items-center gap-2">
                 <button
                   type="button"
                   onClick={handleDownloadReadme}
-                  className="glass-tile inline-flex items-center gap-1.5 rounded-full px-3 py-1.5 font-mono text-[11px] font-medium text-white transition-all hover:bg-white/20"
+                  className="glass-tile inline-flex items-center gap-1.5 rounded-full px-3 py-1.5 font-mono text-[11px] font-medium text-white transition-all hover:bg-emerald-200/15"
                 >
                   {downloadedKey === 'readme' ? (
                     <>
-                      <Check className="h-3.5 w-3.5 text-[#ffe0a3]" />
+                      <Check className="h-3.5 w-3.5 text-[#a7f3d0]" />
                       Saved
                     </>
                   ) : (
@@ -294,7 +294,7 @@ export const ExportGitHubModal: React.FC<ExportGitHubModalProps> = ({
                 <button
                   type="button"
                   onClick={handleCopyMarkdown}
-                  className="inline-flex items-center gap-1.5 rounded-full border border-white/40 bg-gradient-to-r from-[#ff6b1a] to-[#c92a2a] px-3 py-1.5 font-mono text-[11px] font-semibold text-white transition-all hover:brightness-110"
+                  className="inline-flex items-center gap-1.5 rounded-full border border-emerald-200/45 bg-gradient-to-r from-[#22b368] to-[#0b6e41] px-3 py-1.5 font-mono text-[11px] font-semibold text-white transition-all hover:brightness-110"
                 >
                   {copiedKey === 'readme' ? (
                     <>
@@ -311,19 +311,19 @@ export const ExportGitHubModal: React.FC<ExportGitHubModalProps> = ({
               </div>
             </div>
 
-            <pre className="mt-3 max-h-48 overflow-auto rounded-xl border border-white/20 bg-black/25 p-3 font-mono text-[11px] leading-relaxed text-white/85">
+            <pre className="mt-3 max-h-48 overflow-auto rounded-xl border border-emerald-200/20 bg-black/25 p-3 font-mono text-[11px] leading-relaxed text-emerald-50/85">
               {readmeText}
             </pre>
           </div>
         </div>
 
-        <div className="mt-4 flex flex-wrap items-center justify-between gap-3 border-t border-white/20 pt-4 text-xs text-white/75">
+        <div className="mt-4 flex flex-wrap items-center justify-between gap-3 border-t border-emerald-200/20 pt-4 text-xs text-emerald-100/75">
           <span>GitHub profile shows README.md automatically once committed to main.</span>
           <a
             href={createReadmeUrl}
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex items-center gap-1 font-mono font-semibold text-[#ffe0a3] hover:underline"
+            className="inline-flex items-center gap-1 font-mono font-semibold text-[#a7f3d0] hover:underline"
           >
             Create README.md on GitHub
             <ExternalLink className="h-3.5 w-3.5" />

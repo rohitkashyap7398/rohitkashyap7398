@@ -75,12 +75,12 @@ export const SocialAndFooter: React.FC<SocialAndFooterProps> = ({
     {
       label: 'LeetCode',
       href: socials.leetcode,
-      icon: <Code2 className="h-4 w-4 text-[#ffd18a] transition-transform duration-150 group-hover:scale-110" />,
+      icon: <Code2 className="h-4 w-4 text-[#a7f3d0] transition-transform duration-150 group-hover:scale-110" />,
     },
     {
       label: 'Email',
       href: socials.email,
-      icon: <Mail className="h-4 w-4 text-[#ffb38a] transition-transform duration-150 group-hover:scale-110" />,
+      icon: <Mail className="h-4 w-4 text-[#6ee7b7] transition-transform duration-150 group-hover:scale-110" />,
     },
   ];
 
@@ -114,12 +114,12 @@ export const SocialAndFooter: React.FC<SocialAndFooterProps> = ({
         style={{ animationDelay: '240ms' }}
       >
         <div className="flex items-center gap-2 text-white">
-          <Terminal className="h-3.5 w-3.5 shrink-0 text-[#ffd18a]" />
-          <span className="text-[#ffd18a]">$</span>
+          <Terminal className="h-3.5 w-3.5 shrink-0 text-[#a7f3d0]" />
+          <span className="text-[#a7f3d0]">$</span>
           <span>{COMMAND_TEXT.slice(0, typedLength)}</span>
           <span
             aria-hidden="true"
-            className="animate-cursor-blink inline-block h-3.5 w-[7px] bg-[#ffd18a]"
+            className="animate-cursor-blink inline-block h-3.5 w-[7px] bg-[#a7f3d0]"
           />
         </div>
         <div

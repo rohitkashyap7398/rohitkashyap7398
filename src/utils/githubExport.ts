@@ -6,55 +6,55 @@ import {
 } from '../data/profileData';
 
 const DARK_RED = [
-  'rgba(255,255,255,0.09)',
-  'rgba(128,22,28,0.65)',
-  'rgba(182,34,24,0.82)',
-  'rgba(226,68,24,0.90)',
-  'rgba(255,118,36,0.96)',
-  '#ffdf9e',
+  'rgba(167,243,208,0.08)',
+  'rgba(15,77,44,0.74)',
+  'rgba(22,124,70,0.86)',
+  'rgba(34,179,104,0.92)',
+  'rgba(82,229,154,0.96)',
+  '#d8ffe9',
 ];
 const LIGHT_RED = [
-  'rgba(255,255,255,0.18)',
-  'rgba(96,16,22,0.58)',
-  'rgba(154,24,24,0.78)',
-  'rgba(218,54,24,0.88)',
-  'rgba(255,112,32,0.95)',
-  '#ffffff',
+  'rgba(167,243,208,0.13)',
+  'rgba(17,94,54,0.74)',
+  'rgba(26,146,84,0.86)',
+  'rgba(46,196,118,0.92)',
+  'rgba(104,238,170,0.96)',
+  '#eafff3',
 ];
 
 function glassOrbDefs(id: string, isDark: boolean): string {
-  const base = isDark ? '#1e1620' : '#b2acb7';
-  const orangeA = isDark ? 'rgba(255,140,26,0.62)' : 'rgba(255,148,24,0.90)';
-  const orangeB = isDark ? 'rgba(218,62,18,0.28)' : 'rgba(226,62,18,0.45)';
-  const wine = isDark ? 'rgba(44,10,16,0.95)' : 'rgba(48,12,16,0.88)';
-  const crimson = isDark ? 'rgba(136,24,28,0.68)' : 'rgba(150,26,24,0.76)';
-  const plum = isDark ? 'rgba(138,66,92,0.64)' : 'rgba(154,88,110,0.82)';
+  const base = isDark ? '#020e08' : '#051d11';
+  const sageA = isDark ? 'rgba(96,196,140,0.52)' : 'rgba(128,214,164,0.68)';
+  const sageB = isDark ? 'rgba(24,96,58,0.34)' : 'rgba(36,122,74,0.48)';
+  const deepPine = isDark ? 'rgba(1,10,5,0.96)' : 'rgba(2,16,8,0.94)';
+  const midGreen = isDark ? 'rgba(16,82,48,0.55)' : 'rgba(24,104,62,0.62)';
+  const coreMint = isDark ? 'rgba(52,211,153,0.28)' : 'rgba(84,224,152,0.42)';
   return `<defs>
-    <radialGradient id="${id}O1" cx="56%" cy="28%" r="48%">
-      <stop offset="0%" stop-color="${orangeA}"/>
-      <stop offset="48%" stop-color="${orangeB}"/>
+    <radialGradient id="${id}O1" cx="84%" cy="18%" r="62%">
+      <stop offset="0%" stop-color="${sageA}"/>
+      <stop offset="46%" stop-color="${sageB}"/>
       <stop offset="100%" stop-color="${base}" stop-opacity="0"/>
     </radialGradient>
-    <radialGradient id="${id}O2" cx="24%" cy="76%" r="52%">
-      <stop offset="0%" stop-color="${wine}"/>
-      <stop offset="46%" stop-color="${crimson}"/>
+    <radialGradient id="${id}O2" cx="14%" cy="84%" r="58%">
+      <stop offset="0%" stop-color="${deepPine}"/>
+      <stop offset="48%" stop-color="${midGreen}" stop-opacity="0.35"/>
       <stop offset="100%" stop-color="${base}" stop-opacity="0"/>
     </radialGradient>
-    <radialGradient id="${id}O3" cx="82%" cy="78%" r="48%">
-      <stop offset="0%" stop-color="${plum}"/>
+    <radialGradient id="${id}O3" cx="52%" cy="48%" r="48%">
+      <stop offset="0%" stop-color="${coreMint}"/>
       <stop offset="100%" stop-color="${base}" stop-opacity="0"/>
     </radialGradient>
     <linearGradient id="${id}GL" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="rgba(255,255,255,${isDark ? '0.14' : '0.24'})"/>
-      <stop offset="55%" stop-color="rgba(255,255,255,${isDark ? '0.05' : '0.10'})"/>
-      <stop offset="100%" stop-color="rgba(255,255,255,${isDark ? '0.09' : '0.18'})"/>
+      <stop offset="0%" stop-color="rgba(167,243,208,${isDark ? '0.10' : '0.16'})"/>
+      <stop offset="55%" stop-color="rgba(6,32,18,${isDark ? '0.18' : '0.12'})"/>
+      <stop offset="100%" stop-color="rgba(110,231,183,${isDark ? '0.08' : '0.13'})"/>
     </linearGradient>
   </defs>`;
 }
 
 function glassCanvasRects(w: number, h: number, id: string, isDark: boolean): string {
-  const base = isDark ? '#1e1620' : '#b2acb7';
-  const stroke = isDark ? 'rgba(255,255,255,0.20)' : 'rgba(255,255,255,0.40)';
+  const base = isDark ? '#020e08' : '#051d11';
+  const stroke = isDark ? 'rgba(134,239,172,0.22)' : 'rgba(167,243,208,0.36)';
   return `<rect width="${w}" height="${h}" rx="16" fill="${base}"/>
   <rect width="${w}" height="${h}" rx="16" fill="url(#${id}O1)"/>
   <rect width="${w}" height="${h}" rx="16" fill="url(#${id}O2)"/>
@@ -240,7 +240,7 @@ export function generateHeroSvg(
     .p-pulse { animation: pPulse 4s ease-in-out infinite; }
     @keyframes bWave {
       0%, 100% { opacity: 0.78; transform: scale(1); }
-      18% { opacity: 1; transform: scale(1.16); fill: #fff2d6; }
+      18% { opacity: 1; transform: scale(1.16); fill: #eafff3; }
       38% { opacity: 0.88; transform: scale(1); }
     }
     @keyframes bDim {
@@ -249,7 +249,7 @@ export function generateHeroSvg(
     }
     @keyframes pGlow {
       0%, 100% { opacity: 0.84; transform: scale(1); }
-      50% { opacity: 1; transform: scale(1.12); fill: #ffe6b3; }
+      50% { opacity: 1; transform: scale(1.12); fill: #d8ffe9; }
     }
     @keyframes pPulse {
       0%, 100% { opacity: 0.72; }
@@ -272,8 +272,8 @@ export function generateAboutTimelineSvg(profile: ProfileData, isDark = true): s
   const border = isDark ? 'rgba(255,255,255,0.22)' : 'rgba(255,255,255,0.38)';
   const textMain = '#ffffff';
   const textSub = 'rgba(255,255,255,0.82)';
-  const crimson = '#ffe0a3';
-  const darkNodeBg = isDark ? 'rgba(255,255,255,0.09)' : 'rgba(255,255,255,0.16)';
+  const crimson = '#a7f3d0';
+  const darkNodeBg = isDark ? 'rgba(110,231,183,0.07)' : 'rgba(167,243,208,0.12)';
   const darkNodeBorder = border;
 
   const nodes = [
@@ -335,8 +335,8 @@ export function generateAboutTimelineSvg(profile: ProfileData, isDark = true): s
 
   const nodeMarkup = nodes
     .map((n, idx) => {
-      const fill = n.variant === 'crimson' ? 'rgba(255,107,26,0.42)' : darkNodeBg;
-      const stroke = n.variant === 'crimson' ? 'rgba(255,224,163,0.60)' : darkNodeBorder;
+      const fill = n.variant === 'crimson' ? 'rgba(34,179,104,0.40)' : darkNodeBg;
+      const stroke = n.variant === 'crimson' ? 'rgba(167,243,208,0.58)' : darkNodeBorder;
       const cx = n.x + n.w / 2;
       const delay = (idx * 0.45).toFixed(2);
       return `
@@ -400,11 +400,11 @@ export function generateAboutTimelineSvg(profile: ProfileData, isDark = true): s
 // 3. TECH STACK 14-ICON GRID SVG (with looping sequential spotlight wave!)
 export function generateTechStackSvg(profile: ProfileData, isDark = true): string {
   const border = isDark ? 'rgba(255,255,255,0.20)' : 'rgba(255,255,255,0.34)';
-  const tileBg = isDark ? 'rgba(255,255,255,0.08)' : 'rgba(255,255,255,0.16)';
-  const tileBorder = isDark ? 'rgba(255,255,255,0.18)' : 'rgba(255,255,255,0.34)';
+  const tileBg = isDark ? 'rgba(110,231,183,0.06)' : 'rgba(167,243,208,0.11)';
+  const tileBorder = isDark ? 'rgba(134,239,172,0.18)' : 'rgba(167,243,208,0.32)';
   const textMain = '#ffffff';
-  const textSub = 'rgba(255,255,255,0.84)';
-  const crimson = '#ffe0a3';
+  const textSub = 'rgba(236,253,245,0.85)';
+  const crimson = '#a7f3d0';
 
   const badges: Record<string, { bg: string; fg: string; txt: string }> = {
     react: { bg: '#0c2734', fg: '#61dafb', txt: 'Re' },
@@ -562,7 +562,7 @@ export function generateStatsLanguagesSvg(profile: ProfileData, isDark = true): 
     .l-wave { transform-box: fill-box; transform-origin: center; animation: lWave 3.2s ease-in-out infinite; }
     @keyframes sPulse {
       0%, 100% { opacity: 0.78; transform: scale(1); }
-      22% { opacity: 1; transform: scale(1.16); fill: #fff2d6; }
+      22% { opacity: 1; transform: scale(1.16); fill: #eafff3; }
       45% { opacity: 0.85; transform: scale(1); }
     }
     @keyframes lWave {
@@ -588,12 +588,12 @@ export function generateStatsLanguagesSvg(profile: ProfileData, isDark = true): 
 // 5. STREAK HEATMAP SVG (continuous diagonal wave ripple!)
 export function generateStreakSvg(profile: ProfileData, isDark = true): string {
   const palette = isDark
-    ? ['rgba(255,255,255,0.09)', 'rgba(128,22,28,0.65)', 'rgba(186,36,24,0.82)', 'rgba(242,92,28,0.92)', '#ffdf9e']
-    : ['rgba(255,255,255,0.18)', 'rgba(96,16,22,0.58)', 'rgba(164,28,24,0.80)', 'rgba(232,82,24,0.92)', '#ffffff'];
-  const border = isDark ? 'rgba(255,255,255,0.22)' : 'rgba(255,255,255,0.36)';
+    ? ['rgba(167,243,208,0.08)', 'rgba(15,82,46,0.74)', 'rgba(24,136,78,0.86)', 'rgba(58,214,138,0.94)', '#d8ffe9']
+    : ['rgba(167,243,208,0.13)', 'rgba(18,102,58,0.74)', 'rgba(30,158,92,0.86)', 'rgba(78,232,156,0.94)', '#eafff3'];
+  const border = isDark ? 'rgba(134,239,172,0.22)' : 'rgba(167,243,208,0.36)';
   const textMain = '#ffffff';
-  const textSub = 'rgba(255,255,255,0.78)';
-  const accent = '#ffe0a3';
+  const textSub = 'rgba(236,253,245,0.78)';
+  const accent = '#a7f3d0';
 
   const cells = generateStreakHeatmap();
   const sq = 9;
@@ -619,7 +619,7 @@ export function generateStreakSvg(profile: ProfileData, isDark = true): string {
     .h-wave { transform-box: fill-box; transform-origin: center; animation: hWave 3.8s ease-in-out infinite; }
     @keyframes hWave {
       0%, 100% { opacity: 0.78; transform: scale(1); }
-      18% { opacity: 1; transform: scale(1.22); fill: #fff2d6; }
+      18% { opacity: 1; transform: scale(1.22); fill: #eafff3; }
       38% { opacity: 0.88; transform: scale(1); }
     }
     .num { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 20px; font-weight: 700; }
@@ -639,12 +639,12 @@ export function generateStreakSvg(profile: ProfileData, isDark = true): string {
 
 // 6. PROJECTS 2x4 DARK CARD GRID SVG (with animated mini square strips!)
 export function generateProjectsSvg(profile: ProfileData, isDark = true): string {
-  const bg = isDark ? 'rgba(255,255,255,0.08)' : 'rgba(255,255,255,0.16)';
-  const border = isDark ? 'rgba(255,255,255,0.20)' : 'rgba(255,255,255,0.36)';
+  const bg = isDark ? 'rgba(110,231,183,0.07)' : 'rgba(167,243,208,0.12)';
+  const border = isDark ? 'rgba(134,239,172,0.20)' : 'rgba(167,243,208,0.34)';
   const textMain = '#ffffff';
-  const textSub = 'rgba(255,255,255,0.85)';
-  const textMuted = 'rgba(255,255,255,0.72)';
-  const crimson = '#ffe0a3';
+  const textSub = 'rgba(236,253,245,0.85)';
+  const textMuted = 'rgba(209,250,229,0.72)';
+  const crimson = '#a7f3d0';
 
   const cardW = 412;
   const cardH = 114;
@@ -702,17 +702,17 @@ export function generateProjectsSvg(profile: ProfileData, isDark = true): string
 
 // 7. SOCIAL BUTTONS + ANIMATED TERMINAL FOOTER SVG
 export function generateFooterSvg(profile: ProfileData, isDark = true): string {
-  const bg = isDark ? 'rgba(255,255,255,0.08)' : 'rgba(255,255,255,0.16)';
-  const border = isDark ? 'rgba(255,255,255,0.22)' : 'rgba(255,255,255,0.38)';
+  const bg = isDark ? 'rgba(110,231,183,0.07)' : 'rgba(167,243,208,0.12)';
+  const border = isDark ? 'rgba(134,239,172,0.22)' : 'rgba(167,243,208,0.36)';
   const textMain = '#ffffff';
-  const textMuted = 'rgba(255,255,255,0.78)';
-  const crimson = '#ffe0a3';
+  const textMuted = 'rgba(209,250,229,0.78)';
+  const crimson = '#a7f3d0';
 
   const socials = [
     { label: 'GitHub', dot: '#ffffff' },
     { label: 'LinkedIn', dot: '#93c5fd' },
     { label: 'LeetCode', dot: crimson },
-    { label: 'Email', dot: '#ffb38a' },
+    { label: 'Email', dot: '#6ee7b7' },
   ];
 
   const btnW = 198;

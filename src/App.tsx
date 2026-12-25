@@ -26,11 +26,11 @@ export default function App() {
     if (isDark) {
       root.classList.add('dark');
       document.body.className =
-        'bg-[#1e1620] text-white antialiased selection:bg-[#ff6a1a]/35 selection:text-white';
+        'bg-[#020e08] text-white antialiased selection:bg-[#34d399]/35 selection:text-white';
     } else {
       root.classList.remove('dark');
       document.body.className =
-        'bg-[#b2acb7] text-white antialiased selection:bg-[#ff6a1a]/35 selection:text-white';
+        'bg-[#051d11] text-white antialiased selection:bg-[#34d399]/35 selection:text-white';
     }
   }, [isDark]);
 
@@ -99,69 +99,59 @@ export default function App() {
   };
 
   return (
-    <div className="relative min-h-screen overflow-x-clip bg-[#b2acb7] text-white transition-colors duration-300 dark:bg-[#1e1620]">
-      {/* Ambient Glowing Radial Orb Backdrop matching attached reference */}
+    <div className="relative min-h-screen overflow-x-clip bg-[#051d11] text-white transition-colors duration-300 dark:bg-[#020e08]">
+      {/* Ambient Deep Forest Emerald & Luminous Mint Spotlight matching attached reference */}
       <div
         aria-hidden="true"
         className="pointer-events-none fixed inset-0 z-0 overflow-hidden"
       >
-        {/* Subtle dusty mauve base wash */}
+        {/* Base deep emerald diagonal gradient */}
         <div
           className="absolute inset-0"
           style={{
             background: isDark
-              ? 'radial-gradient(circle at 20% 15%, rgba(88, 62, 82, 0.55) 0%, rgba(26, 18, 28, 0.96) 65%)'
-              : 'radial-gradient(circle at 20% 15%, rgba(196, 189, 200, 0.9) 0%, rgba(169, 162, 174, 0.95) 65%, rgba(154, 146, 160, 1) 100%)',
+              ? 'radial-gradient(circle at 82% 18%, rgba(38, 118, 74, 0.55) 0%, rgba(4, 24, 14, 0.94) 55%, rgba(2, 11, 6, 1) 100%)'
+              : 'radial-gradient(circle at 84% 18%, rgba(78, 160, 112, 0.72) 0%, rgba(16, 68, 40, 0.92) 48%, rgba(4, 24, 13, 1) 100%)',
           }}
         />
 
-        {/* Top-center glowing tangerine / burnt orange orb */}
+        {/* Top-right sage / luminous mint spotlight beam */}
         <div
-          className="animate-orb-a absolute left-[24%] top-[-6%] h-[620px] w-[720px] rounded-full blur-[95px]"
+          className="animate-orb-a absolute right-[-6%] top-[-10%] h-[680px] w-[760px] rounded-full blur-[100px]"
           style={{
             background: isDark
-              ? 'radial-gradient(circle, rgba(255, 140, 26, 0.72) 0%, rgba(255, 92, 0, 0.55) 38%, rgba(190, 48, 12, 0.25) 68%, transparent 100%)'
-              : 'radial-gradient(circle, rgba(255, 148, 24, 0.95) 0%, rgba(255, 102, 10, 0.85) 36%, rgba(226, 62, 18, 0.42) 66%, transparent 100%)',
+              ? 'radial-gradient(circle, rgba(96, 196, 140, 0.52) 0%, rgba(30, 110, 68, 0.34) 44%, transparent 74%)'
+              : 'radial-gradient(circle, rgba(128, 214, 164, 0.68) 0%, rgba(46, 132, 84, 0.48) 42%, transparent 76%)',
           }}
         />
 
-        {/* Deep espresso / crimson-wine lower-left core orb */}
+        {/* Center emerald core aura glowing directly behind the glass card */}
         <div
-          className="animate-orb-b absolute bottom-[4%] left-[-4%] h-[680px] w-[640px] rounded-full blur-[90px]"
+          className="animate-orb-b absolute left-[24%] top-[24%] h-[580px] w-[620px] rounded-full blur-[105px]"
           style={{
             background: isDark
-              ? 'radial-gradient(circle, rgba(44, 10, 16, 0.96) 0%, rgba(132, 22, 26, 0.75) 45%, rgba(198, 48, 18, 0.25) 72%, transparent 100%)'
-              : 'radial-gradient(circle, rgba(48, 12, 16, 0.92) 0%, rgba(140, 24, 24, 0.82) 42%, rgba(212, 58, 18, 0.35) 70%, transparent 100%)',
+              ? 'radial-gradient(circle, rgba(52, 211, 153, 0.30) 0%, rgba(10, 66, 38, 0.48) 48%, transparent 76%)'
+              : 'radial-gradient(circle, rgba(84, 224, 152, 0.44) 0%, rgba(20, 96, 56, 0.45) 50%, transparent 78%)',
           }}
         />
 
-        {/* Velvety plum / dusty berry lower-right bloom */}
+        {/* Deep obsidian pine bottom-left shadow anchor */}
         <div
-          className="animate-orb-c absolute bottom-[-8%] right-[-4%] h-[640px] w-[720px] rounded-full blur-[100px]"
+          className="animate-orb-c absolute bottom-[-8%] left-[-8%] h-[640px] w-[680px] rounded-full blur-[95px]"
           style={{
             background: isDark
-              ? 'radial-gradient(circle, rgba(138, 66, 92, 0.72) 0%, rgba(92, 42, 62, 0.52) 48%, transparent 100%)'
-              : 'radial-gradient(circle, rgba(154, 88, 110, 0.88) 0%, rgba(124, 62, 82, 0.68) 45%, rgba(235, 146, 98, 0.28) 76%, transparent 100%)',
+              ? 'radial-gradient(circle, rgba(1, 10, 5, 0.98) 0%, rgba(3, 24, 12, 0.85) 52%, transparent 100%)'
+              : 'radial-gradient(circle, rgba(2, 16, 8, 0.96) 0%, rgba(6, 34, 18, 0.78) 52%, transparent 100%)',
           }}
         />
 
-        {/* Mid-right soft peach bleed */}
+        {/* Lower mint glow so bottom cards stay luminous while scrolling */}
         <div
-          className="animate-orb-a absolute right-[-6%] top-[32%] h-[460px] w-[420px] rounded-full blur-[95px]"
+          className="animate-orb-a absolute bottom-[6%] right-[12%] h-[560px] w-[640px] rounded-full blur-[110px]"
           style={{
             background: isDark
-              ? 'radial-gradient(circle, rgba(244, 138, 76, 0.40) 0%, transparent 72%)'
-              : 'radial-gradient(circle, rgba(245, 150, 88, 0.72) 0%, transparent 72%)',
-          }}
-        />
-
-        {/* Lower repeating warm glow so bottom sections stay radiant while scrolling */}
-        <div
-          className="animate-orb-b absolute left-[18%] top-[58%] h-[580px] w-[620px] rounded-full blur-[110px]"
-          style={{
-            background: isDark
-              ? 'radial-gradient(circle, rgba(218, 74, 24, 0.34) 0%, rgba(94, 30, 44, 0.38) 55%, transparent 100%)'
-              : 'radial-gradient(circle, rgba(242, 110, 32, 0.52) 0%, rgba(118, 42, 58, 0.48) 55%, transparent 100%)',
+              ? 'radial-gradient(circle, rgba(44, 178, 114, 0.24) 0%, rgba(8, 48, 28, 0.32) 55%, transparent 100%)'
+              : 'radial-gradient(circle, rgba(80, 206, 142, 0.34) 0%, rgba(14, 72, 42, 0.36) 55%, transparent 100%)',
           }}
         />
       </div>
@@ -169,8 +159,8 @@ export default function App() {
       <main id="top" className="relative z-10 mx-auto max-w-[960px] px-4 py-6 sm:px-6 sm:py-10">
         <div className="glass-shell rounded-3xl p-4 sm:p-7">
           {/* README Card Header */}
-          <div className="mb-5 flex flex-wrap items-center justify-between gap-3 border-b border-white/25 pb-4">
-            <div className="glass-text-shadow font-mono text-xs text-white/80">
+          <div className="mb-5 flex flex-wrap items-center justify-between gap-3 border-b border-emerald-200/20 pb-4">
+            <div className="glass-text-shadow font-mono text-xs text-emerald-100/75">
               <span className="font-semibold text-white">
                 {profile.handle}
               </span>
@@ -182,7 +172,7 @@ export default function App() {
               <button
                 type="button"
                 onClick={handleReplayReel}
-                className="inline-flex items-center gap-1.5 whitespace-nowrap rounded-full border border-white/45 bg-gradient-to-r from-[#ff6b1a] to-[#c92a2a] px-3.5 py-1.5 font-mono text-[11px] font-semibold text-white shadow-md transition-all hover:scale-[1.03] hover:brightness-110 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white/70"
+                className="inline-flex items-center gap-1.5 whitespace-nowrap rounded-full border border-emerald-200/50 bg-gradient-to-r from-[#22b368] to-[#0b6e41] px-3.5 py-1.5 font-mono text-[11px] font-semibold text-white shadow-[0_6px_22px_rgba(34,197,94,0.30)] transition-all hover:scale-[1.03] hover:brightness-110 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-emerald-200/70"
               >
                 {isAutoScrolling ? (
                   <>
@@ -201,17 +191,17 @@ export default function App() {
                 type="button"
                 onClick={() => setIsDark((prev) => !prev)}
                 aria-label={isDark ? 'Switch to Light Glass mode' : 'Switch to Dark Glass mode'}
-                className="glass-tile inline-flex items-center gap-1.5 whitespace-nowrap rounded-full px-3.5 py-1.5 font-mono text-[11px] font-medium text-white transition-all hover:bg-white/20"
+                className="glass-tile inline-flex items-center gap-1.5 whitespace-nowrap rounded-full px-3.5 py-1.5 font-mono text-[11px] font-medium text-white transition-all hover:bg-emerald-200/15"
               >
                 {isDark ? (
                   <>
-                    <Sun className="h-3.5 w-3.5 text-[#ffb347]" />
-                    <span>Light Glass</span>
+                    <Sun className="h-3.5 w-3.5 text-[#a7f3d0]" />
+                    <span>Emerald Glow</span>
                   </>
                 ) : (
                   <>
-                    <Moon className="h-3.5 w-3.5 text-white" />
-                    <span>Dark Glass</span>
+                    <Moon className="h-3.5 w-3.5 text-[#d8ffe9]" />
+                    <span>Deep Pine</span>
                   </>
                 )}
               </button>
@@ -219,7 +209,7 @@ export default function App() {
               <button
                 type="button"
                 onClick={() => setIsCustomizeOpen(true)}
-                className="glass-tile inline-flex items-center gap-1.5 whitespace-nowrap rounded-full px-3.5 py-1.5 font-mono text-[11px] font-medium text-white transition-all hover:bg-white/20"
+                className="glass-tile inline-flex items-center gap-1.5 whitespace-nowrap rounded-full px-3.5 py-1.5 font-mono text-[11px] font-medium text-white transition-all hover:bg-emerald-200/15"
               >
                 <Pencil className="h-3 w-3" />
                 <span>Customize</span>
@@ -228,9 +218,9 @@ export default function App() {
               <button
                 type="button"
                 onClick={() => setIsExportOpen(true)}
-                className="glass-tile inline-flex items-center gap-1.5 whitespace-nowrap rounded-full px-3.5 py-1.5 font-mono text-[11px] font-medium text-white transition-all hover:border-white/50 hover:bg-white/20"
+                className="glass-tile inline-flex items-center gap-1.5 whitespace-nowrap rounded-full px-3.5 py-1.5 font-mono text-[11px] font-medium text-white transition-all hover:border-emerald-200/50 hover:bg-emerald-200/15"
               >
-                <Download className="h-3 w-3 text-[#ffd18a]" />
+                <Download className="h-3 w-3 text-[#a7f3d0]" />
                 <span>Export GitHub</span>
               </button>
             </div>

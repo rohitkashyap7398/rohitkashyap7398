@@ -12,21 +12,21 @@ interface StatsAndLanguagesProps {
 }
 
 const DARK_LEVEL_COLORS: Record<number, string> = {
-  0: 'rgba(255, 255, 255, 0.08)',
-  1: 'rgba(128, 22, 28, 0.65)',
-  2: 'rgba(182, 34, 24, 0.80)',
-  3: 'rgba(226, 68, 24, 0.90)',
-  4: 'rgba(255, 118, 36, 0.96)',
-  5: '#ffdf9e',
+  0: 'rgba(167, 243, 208, 0.08)',
+  1: 'rgba(15, 77, 44, 0.72)',
+  2: 'rgba(22, 124, 70, 0.84)',
+  3: 'rgba(34, 179, 104, 0.92)',
+  4: 'rgba(82, 229, 154, 0.96)',
+  5: '#d8ffe9',
 };
 
 const LIGHT_LEVEL_COLORS: Record<number, string> = {
-  0: 'rgba(255, 255, 255, 0.16)',
-  1: 'rgba(96, 16, 22, 0.58)',
-  2: 'rgba(154, 24, 24, 0.78)',
-  3: 'rgba(218, 54, 24, 0.88)',
-  4: 'rgba(255, 112, 32, 0.95)',
-  5: '#ffffff',
+  0: 'rgba(167, 243, 208, 0.13)',
+  1: 'rgba(17, 94, 54, 0.72)',
+  2: 'rgba(26, 146, 84, 0.84)',
+  3: 'rgba(46, 196, 118, 0.92)',
+  4: 'rgba(104, 238, 170, 0.96)',
+  5: '#eafff3',
 };
 
 const StatColumnBar: React.FC<{
@@ -77,10 +77,10 @@ const StatColumnBar: React.FC<{
                         animationDelay: `${delay + subCol * 16}ms`,
                         transform: isTopCap ? 'scale(1.25)' : undefined,
                         boxShadow:
-                          isDark && (level === 5 || isTopCap)
+                          level === 5 || isTopCap
                             ? isTopCap
-                              ? '0 0 10px rgba(255, 65, 84, 0.75)'
-                              : '0 0 6px rgba(255, 51, 71, 0.4)'
+                              ? '0 0 12px rgba(167, 243, 208, 0.85)'
+                              : '0 0 8px rgba(82, 229, 154, 0.50)'
                             : 'none',
                       }}
                     />
@@ -199,7 +199,7 @@ export const StatsAndLanguages: React.FC<StatsAndLanguagesProps> = ({
       {/* Left Card: Contribution-Square Bar Stats */}
       <section aria-label="GitHub Stats">
         <div className="mb-2.5 flex items-center gap-2 px-1">
-          <BarChart3 className="h-4 w-4 text-[#ffd18a]" />
+          <BarChart3 className="h-4 w-4 text-[#a7f3d0]" />
           <h2 className="glass-text-shadow text-sm font-semibold tracking-tight text-white">
             stats
           </h2>
@@ -223,7 +223,7 @@ export const StatsAndLanguages: React.FC<StatsAndLanguagesProps> = ({
       {/* Right Card: Language Contribution-Square Matrix */}
       <section aria-label="Languages">
         <div className="mb-2.5 flex items-center gap-2 px-1">
-          <Code2 className="h-4 w-4 text-[#ffd18a]" />
+          <Code2 className="h-4 w-4 text-[#a7f3d0]" />
           <h2 className="glass-text-shadow text-sm font-semibold tracking-tight text-white">
             languages
           </h2>
@@ -256,8 +256,8 @@ export const StatsAndLanguages: React.FC<StatsAndLanguagesProps> = ({
                         transform: inWave && !isDimmed ? 'scale(1.18)' : undefined,
                         animationDelay: `${delay}ms`,
                         boxShadow:
-                          isDark && inWave && !isDimmed
-                            ? '0 0 8px rgba(255, 65, 84, 0.55)'
+                          inWave && !isDimmed
+                            ? '0 0 10px rgba(167, 243, 208, 0.72)'
                             : 'none',
                       }}
                     />

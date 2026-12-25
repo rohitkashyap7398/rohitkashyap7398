@@ -30,42 +30,42 @@ const NODE_METADATA: NodeLayout[] = [
     title: 'Sheryians Pvt. Ltd.',
     subtitle: 'Full Stack Dev Intern & UI/UX · Sep 2024 – Present',
     variant: 'crimson',
-    icon: <Briefcase className="h-4 w-4 text-[#ffd18a]" />,
+    icon: <Briefcase className="h-4 w-4 text-[#a7f3d0]" />,
   },
   {
     side: 'right',
     title: 'Digi{Coders} Tech',
     subtitle: 'Frontend Developer · Jan 2024 – Dec 2024',
     variant: 'dark',
-    icon: <Laptop className="h-4 w-4 text-[#ffd18a]" />,
+    icon: <Laptop className="h-4 w-4 text-[#a7f3d0]" />,
   },
   {
     side: 'left',
     title: '150+ LeetCode DSA',
     subtitle: 'Arrays · Trees · Recursion · Hashing',
     variant: 'crimson',
-    icon: <Code2 className="h-4 w-4 text-[#ffd18a]" />,
+    icon: <Code2 className="h-4 w-4 text-[#a7f3d0]" />,
   },
   {
     side: 'right',
     title: 'B.Tech CSE (2025)',
     subtitle: 'Diploma CS (2024) · B.Sc (2022)',
     variant: 'dark',
-    icon: <GraduationCap className="h-4 w-4 text-[#ffd18a]" />,
+    icon: <GraduationCap className="h-4 w-4 text-[#a7f3d0]" />,
   },
   {
     side: 'left',
     title: '4 Certifications',
     subtitle: 'Full Stack · MERN · Figma · GenAI',
     variant: 'crimson',
-    icon: <Award className="h-4 w-4 text-[#ffd18a]" />,
+    icon: <Award className="h-4 w-4 text-[#a7f3d0]" />,
   },
   {
     side: 'center',
     title: 'Ready for SDE Roles',
     subtitle: 'Lucknow, UP · 10+ Production Apps',
     variant: 'dark',
-    icon: <Rocket className="h-4 w-4 text-[#ffd18a]" />,
+    icon: <Rocket className="h-4 w-4 text-[#a7f3d0]" />,
   },
 ];
 
@@ -76,11 +76,11 @@ export const AboutGitLog: React.FC<AboutGitLogProps> = ({ logs, playKey }) => {
   return (
     <section ref={ref} aria-label="About Git Log">
       <div className="mb-2.5 flex items-center gap-2.5 px-1">
-        <GitCommitHorizontal className="h-4 w-4 text-[#ffd18a]" />
+        <GitCommitHorizontal className="h-4 w-4 text-[#a7f3d0]" />
         <h2 className="glass-text-shadow text-sm font-semibold tracking-tight text-white">
           about
         </h2>
-        <span className="font-mono text-xs text-white/70">
+        <span className="font-mono text-xs text-emerald-100/70">
           git log --graph
         </span>
       </div>
@@ -88,8 +88,8 @@ export const AboutGitLog: React.FC<AboutGitLogProps> = ({ logs, playKey }) => {
       <div className="glass-card relative overflow-hidden rounded-2xl px-4 py-6 sm:px-8 sm:py-8">
         {/* Editorial Top Header inside Card (inspired by reference layout) */}
         <div className="mb-6 text-center">
-          <div className="inline-flex items-center gap-2 font-mono text-xs tracking-wider text-white/80">
-            <span className="glass-tile rounded-md px-2 py-0.5 font-semibold text-[#ffe0a3]">
+          <div className="inline-flex items-center gap-2 font-mono text-xs tracking-wider text-emerald-100/80">
+            <span className="glass-tile rounded-md px-2 py-0.5 font-semibold text-[#d8ffe9]">
               360°
             </span>
             <span>JOURNEY &amp; TIMELINE OF</span>
@@ -162,8 +162,8 @@ export const AboutGitLog: React.FC<AboutGitLogProps> = ({ logs, playKey }) => {
 
               const buttonStyle =
                 meta.variant === 'crimson'
-                  ? 'bg-gradient-to-br from-[#ff6b1a]/45 to-[#a61624]/45 text-white border-white/40 backdrop-blur-xl hover:from-[#ff6b1a]/60 hover:to-[#a61624]/60'
-                  : 'glass-tile text-white hover:bg-white/20';
+                  ? 'bg-gradient-to-br from-[#22b368]/40 to-[#0a4a2b]/55 text-white border-emerald-200/45 backdrop-blur-xl shadow-[0_10px_28px_rgba(34,197,94,0.18)] hover:from-[#22b368]/55 hover:to-[#0a4a2b]/70'
+                  : 'glass-tile text-white hover:bg-emerald-200/15';
 
               return (
                 <div
@@ -225,14 +225,14 @@ export const AboutGitLog: React.FC<AboutGitLogProps> = ({ logs, playKey }) => {
                     isVisible ? 'animate-tile-reveal' : 'opacity-0'
                   } ${
                     meta?.variant === 'crimson'
-                      ? 'border-white/40 bg-gradient-to-r from-[#ff6b1a]/45 to-[#a61624]/45 text-white'
+                      ? 'border-emerald-200/45 bg-gradient-to-r from-[#22b368]/40 to-[#0a4a2b]/55 text-white'
                       : 'glass-tile text-white'
-                  } ${isActive ? 'ring-2 ring-white/70' : ''}`}
+                  } ${isActive ? 'ring-2 ring-emerald-200/70' : ''}`}
                   style={{ animationDelay: `${120 + idx * 100}ms` }}
                 >
                   <span
                     aria-hidden="true"
-                    className="absolute -left-[22px] top-3.5 h-2.5 w-2.5 rounded-full bg-[#ffd18a]"
+                    className="absolute -left-[22px] top-3.5 h-2.5 w-2.5 rounded-full bg-[#a7f3d0]"
                   />
                   <div className="flex items-center justify-between gap-2">
                     <span className="text-xs font-semibold">{meta?.title ?? entry.hash}</span>
@@ -251,11 +251,11 @@ export const AboutGitLog: React.FC<AboutGitLogProps> = ({ logs, playKey }) => {
         {logs[activeIndex] && (
           <div className="glass-tile mt-4 rounded-xl px-4 py-3">
             <div className="flex flex-wrap items-baseline gap-x-2.5 gap-y-1 text-xs leading-relaxed">
-              <span className="font-mono font-semibold text-[#ffe0a3]">
+              <span className="font-mono font-semibold text-[#d8ffe9]">
                 {logs[activeIndex].hash}
               </span>
               {logs[activeIndex].branch && (
-                <span className="font-mono font-medium text-[#ffb38a]">
+                <span className="font-mono font-medium text-[#6ee7b7]">
                   {logs[activeIndex].branch}
                 </span>
               )}

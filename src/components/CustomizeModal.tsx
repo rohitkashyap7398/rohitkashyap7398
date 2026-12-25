@@ -182,7 +182,7 @@ export const CustomizeModal: React.FC<CustomizeModalProps> = ({
               </button>
               <button
                 type="submit"
-                className="rounded-full border border-white/40 bg-gradient-to-r from-[#ff6b1a] to-[#c92a2a] px-4 py-2 text-xs font-semibold text-white transition-all hover:brightness-110"
+                className="rounded-full border border-emerald-200/45 bg-gradient-to-r from-[#22b368] to-[#0b6e41] px-4 py-2 text-xs font-semibold text-white shadow-[0_6px_20px_rgba(34,197,94,0.28)] transition-all hover:brightness-110"
               >
                 Apply Changes
               </button>

@@ -68,7 +68,7 @@ export const RkRobot: React.FC<RkRobotProps> = ({ githubUrl }) => {
       {/* Speech Bubble on click */}
       {showBubble && (
         <div className="glass-tile animate-tile-reveal relative mb-2 max-w-[190px] rounded-xl px-3 py-2 text-center font-mono text-[11px] leading-snug text-white shadow-lg">
-          Hi! I&apos;m <span className="font-bold text-[#ffe0a3]">RK · AI</span>.
+          Hi! I&apos;m <span className="font-bold text-[#a7f3d0]">RK · AI</span>.
           Click <span className="font-semibold">GITHUB</span> on my chest!
         </div>
       )}

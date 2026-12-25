@@ -14,21 +14,21 @@ interface HeroBannerProps {
 const PORTRAIT_SIZE = 24;
 
 const DARK_RED_PALETTE = [
-  'rgba(255, 255, 255, 0.08)',
-  'rgba(128, 22, 28, 0.65)',
-  'rgba(182, 34, 24, 0.80)',
-  'rgba(226, 68, 24, 0.90)',
-  'rgba(255, 118, 36, 0.96)',
-  '#ffdf9e',
+  'rgba(167, 243, 208, 0.08)',
+  'rgba(15, 77, 44, 0.72)',
+  'rgba(22, 124, 70, 0.84)',
+  'rgba(34, 179, 104, 0.92)',
+  'rgba(82, 229, 154, 0.96)',
+  '#d8ffe9',
 ];
 
 const LIGHT_RED_PALETTE = [
-  'rgba(255, 255, 255, 0.16)',
-  'rgba(96, 16, 22, 0.58)',
-  'rgba(154, 24, 24, 0.78)',
-  'rgba(218, 54, 24, 0.88)',
-  'rgba(255, 112, 32, 0.95)',
-  '#ffffff',
+  'rgba(167, 243, 208, 0.13)',
+  'rgba(17, 94, 54, 0.72)',
+  'rgba(26, 146, 84, 0.84)',
+  'rgba(46, 196, 118, 0.92)',
+  'rgba(104, 238, 170, 0.96)',
+  '#eafff3',
 ];
 
 export const HeroBanner: React.FC<HeroBannerProps> = ({
@@ -224,8 +224,8 @@ export const HeroBanner: React.FC<HeroBannerProps> = ({
                           backgroundColor: color,
                           animationDelay: `${delay}ms`,
                           boxShadow:
-                            isDark && boostedLevel >= 4
-                              ? '0 0 6px rgba(255, 51, 71, 0.4)'
+                            boostedLevel >= 4
+                              ? '0 0 8px rgba(82, 229, 154, 0.55)'
                               : 'none',
                         }}
                       />
@@ -270,10 +270,10 @@ export const HeroBanner: React.FC<HeroBannerProps> = ({
                             animationDelay: `${delay}ms`,
                             transform: inWave ? 'scale(1.18)' : undefined,
                             boxShadow:
-                              isDark && (effectiveLevel >= 4 || inWave)
+                              effectiveLevel >= 4 || inWave
                                 ? inWave
-                                  ? '0 0 12px rgba(255, 70, 90, 0.75)'
-                                  : '0 0 8px rgba(255, 46, 66, 0.5)'
+                                  ? '0 0 14px rgba(167, 243, 208, 0.85)'
+                                  : '0 0 10px rgba(82, 229, 154, 0.55)'
                                 : 'none',
                           }}
                         />

@@ -247,14 +247,14 @@ export const TechStackGrid: React.FC<TechStackGridProps> = ({
   return (
     <section ref={ref} aria-label="Tech Stack">
       <div className="mb-2.5 flex items-center gap-2.5 px-1">
-        <FolderCode className="h-4 w-4 text-[#ffd18a]" />
+        <FolderCode className="h-4 w-4 text-[#a7f3d0]" />
         <h2 className="glass-text-shadow text-sm font-semibold tracking-tight text-white">
           stack
         </h2>
-        <span className="font-mono text-xs text-white/70">
+        <span className="font-mono text-xs text-emerald-100/70">
           ls ~/stack | wc -l
         </span>
-        <span className="font-mono text-xs font-semibold text-[#ffe0a3]">
+        <span className="font-mono text-xs font-semibold text-[#d8ffe9]">
           {stack.length}
         </span>
       </div>

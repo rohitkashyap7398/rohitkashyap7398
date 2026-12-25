@@ -15,11 +15,11 @@ export const ProjectsGrid: React.FC<ProjectsGridProps> = ({ projects, playKey })
   return (
     <section ref={ref} id="projects" aria-label="Key Projects">
       <div className="mb-2.5 flex items-center gap-2.5 px-1">
-        <BookMarked className="h-4 w-4 text-[#ffd18a]" />
+        <BookMarked className="h-4 w-4 text-[#a7f3d0]" />
         <h2 className="glass-text-shadow text-sm font-semibold tracking-tight text-white">
           projects
         </h2>
-        <span className="font-mono text-xs text-white/70">
+        <span className="font-mono text-xs text-emerald-100/70">
           gh repo list --pinned ({projects.length})
         </span>
       </div>
@@ -37,7 +37,7 @@ export const ProjectsGrid: React.FC<ProjectsGridProps> = ({ projects, playKey })
           >
             <div>
               <div className="flex items-center justify-between gap-3">
-                <span className="glass-text-shadow truncate font-mono text-sm font-semibold text-[#ffe0a3] group-hover:underline">
+                <span className="glass-text-shadow truncate font-mono text-sm font-semibold text-[#a7f3d0] group-hover:underline">
                   {proj.name}
                 </span>
 
@@ -70,7 +70,7 @@ export const ProjectsGrid: React.FC<ProjectsGridProps> = ({ projects, playKey })
                 {[0, 1, 2, 3].map((sq) => (
                   <span
                     key={sq}
-                    className="animate-square-shimmer inline-block h-2 w-2 rounded-[1.5px] bg-[#ffbe76]"
+                    className="animate-square-shimmer inline-block h-2 w-2 rounded-[1.5px] bg-[#6ee7b7]"
                     style={{
                       animationDelay: `${idx * 180 + sq * 220}ms`,
                       opacity: 0.45 + sq * 0.16,
@@ -99,15 +99,15 @@ export const ProjectsGrid: React.FC<ProjectsGridProps> = ({ projects, playKey })
               <div>
                 <h3
                   id="repo-modal-title"
-                  className="font-mono text-lg font-bold text-[#ffe0a3]"
+                  className="font-mono text-lg font-bold text-[#a7f3d0]"
                 >
                   {selectedProject.name}
                 </h3>
-                <div className="mt-1 flex items-center gap-2 font-mono text-xs text-white/75">
+                <div className="mt-1 flex items-center gap-2 font-mono text-xs text-emerald-100/75">
                   <span>{selectedProject.visibility}</span>
                   <span aria-hidden="true">·</span>
                   <span className="inline-flex items-center gap-1 text-white">
-                    <Sparkles className="h-3.5 w-3.5 text-[#ffd18a]" />
+                    <Sparkles className="h-3.5 w-3.5 text-[#a7f3d0]" />
                     {selectedProject.metricBadge}
                   </span>
                 </div>
@@ -130,7 +130,7 @@ export const ProjectsGrid: React.FC<ProjectsGridProps> = ({ projects, playKey })
               <ul className="space-y-2 text-[13px] leading-relaxed text-white/90">
                 {selectedProject.bullets.map((b, i) => (
                   <li key={i} className="flex gap-2">
-                    <span className="text-[#ffd18a]">•</span>
+                    <span className="text-[#a7f3d0]">•</span>
                     <span>{b}</span>
                   </li>
                 ))}
@@ -151,7 +151,7 @@ export const ProjectsGrid: React.FC<ProjectsGridProps> = ({ projects, playKey })
                 href={selectedProject.url}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center gap-1.5 rounded-full border border-white/40 bg-gradient-to-r from-[#ff6b1a] to-[#c92a2a] px-4 py-2 text-xs font-semibold text-white transition-all hover:brightness-110"
+                className="inline-flex items-center gap-1.5 rounded-full border border-emerald-200/45 bg-gradient-to-r from-[#22b368] to-[#0b6e41] px-4 py-2 text-xs font-semibold text-white shadow-[0_6px_22px_rgba(34,197,94,0.28)] transition-all hover:brightness-110"
               >
                 GitHub Profile
                 <ExternalLink className="h-3.5 w-3.5" />

@@ -13,18 +13,18 @@ interface StreakHeatmapProps {
 }
 
 const DARK_HEATMAP = [
-  'rgba(255, 255, 255, 0.08)',
-  'rgba(128, 22, 28, 0.65)',
-  'rgba(186, 36, 24, 0.80)',
-  'rgba(242, 92, 28, 0.92)',
-  '#ffdf9e',
+  'rgba(167, 243, 208, 0.08)',
+  'rgba(15, 82, 46, 0.74)',
+  'rgba(24, 136, 78, 0.86)',
+  'rgba(58, 214, 138, 0.94)',
+  '#d8ffe9',
 ];
 const LIGHT_HEATMAP = [
-  'rgba(255, 255, 255, 0.16)',
-  'rgba(96, 16, 22, 0.58)',
-  'rgba(164, 28, 24, 0.80)',
-  'rgba(232, 82, 24, 0.92)',
-  '#ffffff',
+  'rgba(167, 243, 208, 0.13)',
+  'rgba(18, 102, 58, 0.74)',
+  'rgba(30, 158, 92, 0.86)',
+  'rgba(78, 232, 156, 0.94)',
+  '#eafff3',
 ];
 
 export const StreakHeatmap: React.FC<StreakHeatmapProps> = ({
@@ -115,13 +115,13 @@ export const StreakHeatmap: React.FC<StreakHeatmapProps> = ({
     <section ref={ref} aria-label="DSA and Activity Streak">
       <div className="mb-2.5 flex items-center justify-between px-1">
         <div className="flex items-center gap-2">
-          <Flame className="h-4 w-4 text-[#ffd18a]" />
+          <Flame className="h-4 w-4 text-[#a7f3d0]" />
           <h2 className="glass-text-shadow text-sm font-semibold tracking-tight text-white">
             streak
           </h2>
         </div>
 
-        <span className="min-h-[16px] font-mono text-[11px] text-white/75">
+        <span className="min-h-[16px] font-mono text-[11px] text-emerald-100/75">
           {hoveredCell
             ? `${hoveredCell.count} contributions · ${hoveredCell.dateLabel}`
             : 'Click any square to ripple'}
@@ -176,8 +176,8 @@ export const StreakHeatmap: React.FC<StreakHeatmapProps> = ({
                           transform: scaleBoost > 1 ? `scale(${scaleBoost})` : undefined,
                           zIndex: scaleBoost > 1 ? 10 : undefined,
                           boxShadow:
-                            isDark && (effectiveLevel === 4 || scaleBoost > 1.05)
-                              ? '0 0 9px rgba(255, 65, 84, 0.65)'
+                            effectiveLevel === 4 || scaleBoost > 1.05
+                              ? '0 0 11px rgba(134, 239, 172, 0.72)'
                               : 'none',
                         }}
                       />
@@ -199,10 +199,10 @@ export const StreakHeatmap: React.FC<StreakHeatmapProps> = ({
             </div>
 
             <div>
-              <div className="glass-text-shadow font-mono text-lg font-bold tabular-nums text-[#ffe0a3]">
+              <div className="glass-text-shadow font-mono text-lg font-bold tabular-nums text-[#a7f3d0]">
                 {animatedProjects}+ apps
               </div>
-              <div className="font-mono text-[11px] text-white/75">
+              <div className="font-mono text-[11px] text-emerald-100/75">
                 production projects
               </div>
             </div>
