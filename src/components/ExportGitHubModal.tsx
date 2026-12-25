@@ -2,10 +2,15 @@ import React, { useState } from 'react';
 import { Check, Copy, Download, ExternalLink, X } from 'lucide-react';
 import { ProfileData } from '../data/profileData';
 import {
+  generateAboutTimelineSvg,
+  generateFooterSvg,
   generateHeroSvg,
+  generateProjectsSvg,
   generateReadmeMarkdown,
   generateRobotSvg,
+  generateStatsLanguagesSvg,
   generateStreakSvg,
+  generateTechStackSvg,
   samplePortraitMatrix,
 } from '../utils/githubExport';
 
@@ -15,11 +20,24 @@ interface ExportGitHubModalProps {
   onClose: () => void;
 }
 
-type AssetKey = 'hero' | 'streak' | 'robot';
+type AssetKey =
+  | 'hero'
+  | 'about'
+  | 'stack'
+  | 'stats'
+  | 'streak'
+  | 'projects'
+  | 'footer'
+  | 'robot';
 
 const ASSET_FILES: { key: AssetKey; filename: string; label: string }[] = [
   { key: 'hero', filename: 'hero-banner.svg', label: 'Hero Portrait + ROHIT Banner' },
+  { key: 'about', filename: 'about-timeline.svg', label: '360° Winding Experience Timeline' },
+  { key: 'stack', filename: 'tech-stack.svg', label: '14-Icon Tech Stack Grid' },
+  { key: 'stats', filename: 'stats-languages.svg', label: 'Stats Bars & Language Matrix' },
   { key: 'streak', filename: 'streak-heatmap.svg', label: 'DSA & Contribution Streak' },
+  { key: 'projects', filename: 'projects.svg', label: 'Key Projects (8 Cards)' },
+  { key: 'footer', filename: 'footer.svg', label: 'Socials & Typing Terminal' },
   { key: 'robot', filename: 'rk-robot.svg', label: 'Animated RK · AI Robot' },
 ];
 
@@ -38,14 +56,27 @@ export const ExportGitHubModal: React.FC<ExportGitHubModalProps> = ({
   const createReadmeUrl = `${repoUrl}/new/main?filename=README.md`;
 
   const buildSvgContent = async (type: AssetKey): Promise<string> => {
-    if (type === 'hero') {
-      const matrix = await samplePortraitMatrix(profile.avatarUrl, 24);
-      return generateHeroSvg(profile, matrix, isDark);
+    switch (type) {
+      case 'hero': {
+        const matrix = await samplePortraitMatrix(profile.avatarUrl, 24);
+        return generateHeroSvg(profile, matrix, isDark);
+      }
+      case 'about':
+        return generateAboutTimelineSvg(profile, isDark);
+      case 'stack':
+        return generateTechStackSvg(profile, isDark);
+      case 'stats':
+        return generateStatsLanguagesSvg(profile, isDark);
+      case 'streak':
+        return generateStreakSvg(profile, isDark);
+      case 'projects':
+        return generateProjectsSvg(profile, isDark);
+      case 'footer':
+        return generateFooterSvg(profile, isDark);
+      case 'robot':
+      default:
+        return generateRobotSvg();
     }
-    if (type === 'streak') {
-      return generateStreakSvg(profile, isDark);
-    }
-    return generateRobotSvg();
   };
 
   const triggerDownload = (filename: string, content: string, mime = 'image/svg+xml;charset=utf-8') => {
@@ -121,7 +152,7 @@ export const ExportGitHubModal: React.FC<ExportGitHubModalProps> = ({
               Add to Your GitHub Profile README
             </h2>
             <p className="mt-1 text-xs text-[#57606a] dark:text-[#8b949e]">
-              All 3 SVG files are saved inside{' '}
+              All 8 continuously animated SVG files are saved inside{' '}
               <code className="font-mono text-[#1f2328] dark:text-[#e6edf3]">assets/</code> and{' '}
               <code className="font-mono text-[#1f2328] dark:text-[#e6edf3]">README.md</code> is in
               the project root. You can also download or copy each file code right here.
@@ -141,7 +172,7 @@ export const ExportGitHubModal: React.FC<ExportGitHubModalProps> = ({
           <div className="rounded-lg border border-[#d0d7de] bg-[#f6f8fa] p-4 dark:border-[#21262d] dark:bg-[#080b10]">
             <div className="flex flex-wrap items-center justify-between gap-2">
               <span className="font-mono font-semibold text-[#cf222e] dark:text-[#ff4757]">
-                Step 1 · Add the 3 Animated SVGs inside assets/
+                Step 1 · Add all 8 Animated SVGs inside assets/
               </span>
               <a
                 href={uploadAssetsUrl}
