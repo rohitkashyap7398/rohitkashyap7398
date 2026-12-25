@@ -24,9 +24,12 @@ export const ExportGitHubModal: React.FC<ExportGitHubModalProps> = ({
   const [downloading, setDownloading] = useState<string | null>(null);
 
   const readmeText = generateReadmeMarkdown(profile);
+  const repoUrl = `https://github.com/${profile.handle}/${profile.handle}`;
+  const uploadAssetsUrl = `${repoUrl}/upload/main`;
+  const createReadmeUrl = `${repoUrl}/new/main?filename=README.md`;
 
-  const triggerDownload = (filename: string, content: string) => {
-    const blob = new Blob([content], { type: 'image/svg+xml;charset=utf-8' });
+  const triggerDownload = (filename: string, content: string, mime = 'image/svg+xml;charset=utf-8') => {
+    const blob = new Blob([content], { type: mime });
     const url = URL.createObjectURL(blob);
     const link = document.createElement('a');
     link.href = url;
@@ -51,6 +54,10 @@ export const ExportGitHubModal: React.FC<ExportGitHubModalProps> = ({
     } finally {
       setDownloading(null);
     }
+  };
+
+  const handleDownloadReadme = () => {
+    triggerDownload('README.md', readmeText, 'text/markdown;charset=utf-8');
   };
 
   const handleCopyMarkdown = async () => {
@@ -84,7 +91,17 @@ export const ExportGitHubModal: React.FC<ExportGitHubModalProps> = ({
               Add to Your GitHub Profile README
             </h2>
             <p className="mt-1 text-xs text-[#57606a] dark:text-[#8b949e]">
-              GitHub README allows animated SVGs (not React JS). Download the 3 animated SVGs below and paste the Markdown into your special profile repo.
+              Your profile repo{' '}
+              <a
+                href={repoUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="font-mono font-semibold text-[#cf222e] hover:underline dark:text-[#ff4757]"
+              >
+                {profile.handle}/{profile.handle}
+              </a>{' '}
+              needs a root <code className="font-mono">README.md</code> plus the 3 animated SVGs inside an{' '}
+              <code className="font-mono">assets/</code> folder.
             </p>
           </div>
           <button
@@ -97,31 +114,28 @@ export const ExportGitHubModal: React.FC<ExportGitHubModalProps> = ({
           </button>
         </div>
 
-        {/* 3 Clear Steps */}
         <div className="mt-5 space-y-4 text-xs text-[#1f2328] dark:text-[#e6edf3]">
           <div className="rounded-lg border border-[#d0d7de] bg-[#f6f8fa] p-4 dark:border-[#21262d] dark:bg-[#080b10]">
-            <div className="font-mono font-semibold text-[#cf222e] dark:text-[#ff4757]">
-              Step 1 · Create your GitHub Profile Repo
+            <div className="flex flex-wrap items-center justify-between gap-2">
+              <span className="font-mono font-semibold text-[#cf222e] dark:text-[#ff4757]">
+                Step 1 · Download Animated SVGs &amp; Upload to assets/
+              </span>
+              <a
+                href={uploadAssetsUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-1 font-mono text-[11px] font-medium text-[#57606a] hover:text-[#cf222e] hover:underline dark:text-[#9ea7b3] dark:hover:text-[#ff4757]"
+              >
+                Open Upload Page
+                <ExternalLink className="h-3 w-3" />
+              </a>
             </div>
             <p className="mt-1 text-[#57606a] dark:text-[#9ea7b3]">
-              On GitHub, create a <strong>Public</strong> repository named exactly{' '}
+              Download all 3 SVGs into a folder named{' '}
               <code className="rounded bg-black/10 px-1.5 py-0.5 font-mono dark:bg-white/10">
-                {profile.handle}/{profile.handle}
+                assets
               </code>{' '}
-              and check <strong>Add a README file</strong>.
-            </p>
-          </div>
-
-          <div className="rounded-lg border border-[#d0d7de] bg-[#f6f8fa] p-4 dark:border-[#21262d] dark:bg-[#080b10]">
-            <div className="font-mono font-semibold text-[#cf222e] dark:text-[#ff4757]">
-              Step 2 · Download Animated SVGs &amp; Upload to /assets/ folder
-            </div>
-            <p className="mt-1 text-[#57606a] dark:text-[#9ea7b3]">
-              Download these 3 self-contained animated SVGs and upload them inside an{' '}
-              <code className="rounded bg-black/10 px-1.5 py-0.5 font-mono dark:bg-white/10">
-                assets/
-              </code>{' '}
-              folder in that repo:
+              on your computer, then drag that whole folder onto your repo&apos;s upload page and commit.
             </p>
             <div className="mt-3 flex flex-wrap gap-2">
               <button
@@ -157,27 +171,37 @@ export const ExportGitHubModal: React.FC<ExportGitHubModalProps> = ({
           </div>
 
           <div className="rounded-lg border border-[#d0d7de] bg-[#f6f8fa] p-4 dark:border-[#21262d] dark:bg-[#080b10]">
-            <div className="flex items-center justify-between gap-2">
+            <div className="flex flex-wrap items-center justify-between gap-2">
               <span className="font-mono font-semibold text-[#cf222e] dark:text-[#ff4757]">
-                Step 3 · Paste into README.md &amp; Commit
+                Step 2 · Create README.md &amp; Commit
               </span>
-              <button
-                type="button"
-                onClick={handleCopyMarkdown}
-                className="inline-flex items-center gap-1.5 rounded-lg bg-[#cf222e] px-3 py-1.5 font-mono text-[11px] font-semibold text-white transition-colors hover:bg-[#a61624] dark:bg-[#ff3347] dark:hover:bg-[#dc1e30]"
-              >
-                {copied ? (
-                  <>
-                    <Check className="h-3.5 w-3.5" />
-                    Copied!
-                  </>
-                ) : (
-                  <>
-                    <Copy className="h-3.5 w-3.5" />
-                    Copy README.md
-                  </>
-                )}
-              </button>
+              <div className="flex flex-wrap items-center gap-2">
+                <button
+                  type="button"
+                  onClick={handleDownloadReadme}
+                  className="inline-flex items-center gap-1.5 rounded-lg border border-[#d0d7de] bg-white px-3 py-1.5 font-mono text-[11px] font-medium text-[#1f2328] transition-colors hover:border-[#cf222e] dark:border-[#30363d] dark:bg-[#161b22] dark:text-[#e6edf3] dark:hover:border-[#ff3347]"
+                >
+                  <Download className="h-3.5 w-3.5" />
+                  Download
+                </button>
+                <button
+                  type="button"
+                  onClick={handleCopyMarkdown}
+                  className="inline-flex items-center gap-1.5 rounded-lg bg-[#cf222e] px-3 py-1.5 font-mono text-[11px] font-semibold text-white transition-colors hover:bg-[#a61624] dark:bg-[#ff3347] dark:hover:bg-[#dc1e30]"
+                >
+                  {copied ? (
+                    <>
+                      <Check className="h-3.5 w-3.5" />
+                      Copied!
+                    </>
+                  ) : (
+                    <>
+                      <Copy className="h-3.5 w-3.5" />
+                      Copy README.md
+                    </>
+                  )}
+                </button>
+              </div>
             </div>
 
             <pre className="mt-3 max-h-48 overflow-auto rounded-lg border border-[#d0d7de] bg-white p-3 font-mono text-[11px] leading-relaxed text-[#1f2328] dark:border-[#21262d] dark:bg-[#0d1117] dark:text-[#9ea7b3]">
@@ -187,14 +211,14 @@ export const ExportGitHubModal: React.FC<ExportGitHubModalProps> = ({
         </div>
 
         <div className="mt-4 flex flex-wrap items-center justify-between gap-3 border-t border-[#d0d7de] pt-4 text-xs text-[#57606a] dark:border-[#21262d] dark:text-[#8b949e]">
-          <span>Want full interactive hover &amp; modals? Host this app on Vercel/Netlify and link it in your README.</span>
+          <span>GitHub profile shows README.md automatically once committed to main.</span>
           <a
-            href={`https://github.com/new?name=${encodeURIComponent(profile.handle)}`}
+            href={createReadmeUrl}
             target="_blank"
             rel="noopener noreferrer"
             className="inline-flex items-center gap-1 font-mono font-semibold text-[#cf222e] hover:underline dark:text-[#ff4757]"
           >
-            Create GitHub Repo
+            Create README.md on GitHub
             <ExternalLink className="h-3.5 w-3.5" />
           </a>
         </div>

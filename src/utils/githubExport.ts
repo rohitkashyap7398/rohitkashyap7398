@@ -140,7 +140,7 @@ export function generateHeroSvg(
 
   return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 270" width="860" height="270" role="img" aria-label="${escapeXml(profile.name)} GitHub Banner">
   <style>
-    .sq { opacity: 0; animation: pop 0.4s cubic-bezier(0.16, 1, 0.3, 1) forwards; }
+    .sq { opacity: 0; transform-box: fill-box; transform-origin: center; animation: pop 0.4s cubic-bezier(0.16, 1, 0.3, 1) forwards; }
     @keyframes pop {
       0% { opacity: 0; transform: scale(0.5); }
       60% { opacity: 1; }
@@ -182,16 +182,16 @@ export function generateStreakSvg(profile: ProfileData, isDark = true): string {
     }
   });
 
-  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 148" width="860" height="148" role="img" aria-label="Activity Streak">
+  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 156" width="860" height="156" role="img" aria-label="Activity Streak">
   <style>
     .sq { opacity: 0; animation: pop 0.35s ease-out forwards; }
     @keyframes pop { from { opacity: 0; } to { opacity: 1; } }
     .num { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 20px; font-weight: 700; }
     .lbl { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 11px; fill: ${textSub}; }
   </style>
-  <rect x="0.5" y="0.5" width="859" height="147" rx="12" fill="${bg}" stroke="${border}"/>
+  <rect x="0.5" y="0.5" width="859" height="155" rx="12" fill="${bg}" stroke="${border}"/>
   ${rects}
-  <line x1="668" y1="22" x2="668" y2="126" stroke="${border}"/>
+  <line x1="668" y1="22" x2="668" y2="134" stroke="${border}"/>
   <text x="688" y="45" class="num" fill="${textMain}">${profile.streak.leetcodeSolved}+</text>
   <text x="688" y="60" class="lbl">leetcode solved</text>
   <text x="688" y="86" class="num" fill="${accent}">${profile.streak.productionProjects}+ apps</text>
