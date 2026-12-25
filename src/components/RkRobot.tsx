@@ -52,7 +52,7 @@ export const RkRobot: React.FC<RkRobotProps> = ({ githubUrl }) => {
         <button
           type="button"
           onClick={() => setIsMinimized(false)}
-          className="rounded-lg border border-[#d0d7de] bg-[#f6f8fa] px-3 py-2 font-mono text-xs font-semibold text-[#1f2328] shadow-md transition-colors hover:border-[#cf222e] dark:border-[#30363d] dark:bg-[#161b22] dark:text-[#e6edf3] dark:hover:border-[#ff3347]"
+          className="glass-tile rounded-full px-3.5 py-2 font-mono text-xs font-semibold text-white shadow-lg transition-all hover:bg-white/20"
         >
           RK · AI
         </button>
@@ -67,8 +67,8 @@ export const RkRobot: React.FC<RkRobotProps> = ({ githubUrl }) => {
     >
       {/* Speech Bubble on click */}
       {showBubble && (
-        <div className="animate-tile-reveal relative mb-2 max-w-[190px] rounded-lg border border-[#d0d7de] bg-white px-3 py-2 text-center font-mono text-[11px] leading-snug text-[#1f2328] shadow-lg dark:border-[#30363d] dark:bg-[#161b22] dark:text-[#e6edf3]">
-          Hi! I&apos;m <span className="font-bold text-[#cf222e] dark:text-[#ff4757]">RK · AI</span>.
+        <div className="glass-tile animate-tile-reveal relative mb-2 max-w-[190px] rounded-xl px-3 py-2 text-center font-mono text-[11px] leading-snug text-white shadow-lg">
+          Hi! I&apos;m <span className="font-bold text-[#ffe0a3]">RK · AI</span>.
           Click <span className="font-semibold">GITHUB</span> on my chest!
         </div>
       )}
@@ -79,7 +79,7 @@ export const RkRobot: React.FC<RkRobotProps> = ({ githubUrl }) => {
           type="button"
           aria-label="Minimize RK AI robot"
           onClick={() => setIsMinimized(true)}
-          className="absolute -right-1 -top-1 z-10 hidden h-5 w-5 items-center justify-center rounded-full border border-[#d0d7de] bg-white text-[#57606a] opacity-0 transition-opacity group-hover:opacity-100 hover:text-[#1f2328] dark:border-[#30363d] dark:bg-[#161b22] dark:text-[#8b949e] dark:hover:text-white md:flex"
+          className="glass-tile absolute -right-1 -top-1 z-10 hidden h-5 w-5 items-center justify-center rounded-full text-white/80 opacity-0 transition-opacity group-hover:opacity-100 hover:text-white md:flex"
         >
           <X className="h-3 w-3" />
         </button>

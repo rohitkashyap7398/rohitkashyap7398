@@ -12,21 +12,21 @@ interface StatsAndLanguagesProps {
 }
 
 const DARK_LEVEL_COLORS: Record<number, string> = {
-  0: '#151922',
-  1: '#460b12',
-  2: '#751019',
-  3: '#a61624',
-  4: '#dc1e30',
-  5: '#ff3347',
+  0: 'rgba(255, 255, 255, 0.08)',
+  1: 'rgba(128, 22, 28, 0.65)',
+  2: 'rgba(182, 34, 24, 0.80)',
+  3: 'rgba(226, 68, 24, 0.90)',
+  4: 'rgba(255, 118, 36, 0.96)',
+  5: '#ffdf9e',
 };
 
 const LIGHT_LEVEL_COLORS: Record<number, string> = {
-  0: '#ebedf0',
-  1: '#ffccd1',
-  2: '#ff8a96',
-  3: '#f04455',
-  4: '#cf222e',
-  5: '#960d1b',
+  0: 'rgba(255, 255, 255, 0.16)',
+  1: 'rgba(96, 16, 22, 0.58)',
+  2: 'rgba(154, 24, 24, 0.78)',
+  3: 'rgba(218, 54, 24, 0.88)',
+  4: 'rgba(255, 112, 32, 0.95)',
+  5: '#ffffff',
 };
 
 const StatColumnBar: React.FC<{
@@ -43,7 +43,7 @@ const StatColumnBar: React.FC<{
 
   return (
     <div className="flex flex-col items-center">
-      <span className="mb-2 font-mono text-sm font-bold tabular-nums text-[#1f2328] dark:text-[#f0f6fc] sm:text-base">
+      <span className="glass-text-shadow mb-2 font-mono text-sm font-bold tabular-nums text-white sm:text-base">
         {animatedVal.toLocaleString()}
         {stat.suffix ?? ''}
       </span>
@@ -92,7 +92,7 @@ const StatColumnBar: React.FC<{
         })}
       </div>
 
-      <span className="mt-2.5 font-mono text-[11px] text-[#57606a] dark:text-[#7d8590]">
+      <span className="mt-2.5 font-mono text-[11px] text-white/75">
         {stat.label}
       </span>
     </div>
@@ -199,13 +199,13 @@ export const StatsAndLanguages: React.FC<StatsAndLanguagesProps> = ({
       {/* Left Card: Contribution-Square Bar Stats */}
       <section aria-label="GitHub Stats">
         <div className="mb-2.5 flex items-center gap-2 px-1">
-          <BarChart3 className="h-4 w-4 text-[#cf222e] dark:text-[#ff3347]" />
-          <h2 className="text-sm font-semibold tracking-tight text-[#1f2328] dark:text-[#e6edf3]">
+          <BarChart3 className="h-4 w-4 text-[#ffd18a]" />
+          <h2 className="glass-text-shadow text-sm font-semibold tracking-tight text-white">
             stats
           </h2>
         </div>
 
-        <div className="flex h-[218px] items-end justify-around rounded-xl border border-[#d0d7de] bg-[#f6f8fa] px-4 py-5 dark:border-[#21262d] dark:bg-[#080b10]">
+        <div className="glass-card flex h-[218px] items-end justify-around rounded-2xl px-4 py-5">
           {stats.map((stat, idx) => (
             <StatColumnBar
               key={stat.label}
@@ -223,13 +223,13 @@ export const StatsAndLanguages: React.FC<StatsAndLanguagesProps> = ({
       {/* Right Card: Language Contribution-Square Matrix */}
       <section aria-label="Languages">
         <div className="mb-2.5 flex items-center gap-2 px-1">
-          <Code2 className="h-4 w-4 text-[#cf222e] dark:text-[#ff3347]" />
-          <h2 className="text-sm font-semibold tracking-tight text-[#1f2328] dark:text-[#e6edf3]">
+          <Code2 className="h-4 w-4 text-[#ffd18a]" />
+          <h2 className="glass-text-shadow text-sm font-semibold tracking-tight text-white">
             languages
           </h2>
         </div>
 
-        <div className="flex h-[218px] flex-col justify-between rounded-xl border border-[#d0d7de] bg-[#f6f8fa] p-5 dark:border-[#21262d] dark:bg-[#080b10]">
+        <div className="glass-card flex h-[218px] flex-col justify-between rounded-2xl p-5">
           <div
             key={`langgrid-${playKey}`}
             className="grid grid-flow-col grid-rows-7 gap-[3px]"
@@ -283,10 +283,10 @@ export const StatsAndLanguages: React.FC<StatsAndLanguagesProps> = ({
                     className="inline-block h-2.5 w-2.5 rounded-[2px]"
                     style={{ backgroundColor: palette[lang.level] }}
                   />
-                  <span className="font-medium text-[#1f2328] dark:text-[#e6edf3]">
+                  <span className="font-medium text-white">
                     {lang.name}
                   </span>
-                  <span className="tabular-nums text-[#6e7781] dark:text-[#7d8590]">
+                  <span className="tabular-nums text-white/70">
                     {lang.percent}%
                   </span>
                 </button>

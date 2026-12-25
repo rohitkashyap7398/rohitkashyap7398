@@ -1,84 +1,110 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 542" width="860" height="542" role="img" aria-label="Key Projects">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 552" width="860" height="552" role="img" aria-label="Key Projects">
+  <defs>
+    <radialGradient id="pO1" cx="56%" cy="28%" r="48%">
+      <stop offset="0%" stop-color="rgba(255,148,24,0.90)"/>
+      <stop offset="48%" stop-color="rgba(226,62,18,0.45)"/>
+      <stop offset="100%" stop-color="#b2acb7" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="pO2" cx="24%" cy="76%" r="52%">
+      <stop offset="0%" stop-color="rgba(48,12,16,0.88)"/>
+      <stop offset="46%" stop-color="rgba(150,26,24,0.76)"/>
+      <stop offset="100%" stop-color="#b2acb7" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="pO3" cx="82%" cy="78%" r="48%">
+      <stop offset="0%" stop-color="rgba(154,88,110,0.82)"/>
+      <stop offset="100%" stop-color="#b2acb7" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="pGL" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="rgba(255,255,255,0.24)"/>
+      <stop offset="55%" stop-color="rgba(255,255,255,0.10)"/>
+      <stop offset="100%" stop-color="rgba(255,255,255,0.18)"/>
+    </linearGradient>
+  </defs>
   <style>
     .p-sq { transform-box: fill-box; transform-origin: center; animation: miniPulse 2.4s ease-in-out infinite; }
     @keyframes miniPulse {
-      0%, 100% { opacity: 0.35; transform: scale(1); }
+      0%, 100% { opacity: 0.4; transform: scale(1); }
       50% { opacity: 1; transform: scale(1.22); }
     }
   </style>
-  <text x="4" y="18" font-family="ui-monospace, monospace" font-size="12" font-weight="700" fill="#e6edf3">projects</text>
-  <text x="72" y="18" font-family="ui-monospace, monospace" font-size="11" fill="#7d8590">gh repo list --pinned (8)</text>
+  <rect width="860" height="552" rx="16" fill="#b2acb7"/>
+  <rect width="860" height="552" rx="16" fill="url(#pO1)"/>
+  <rect width="860" height="552" rx="16" fill="url(#pO2)"/>
+  <rect width="860" height="552" rx="16" fill="url(#pO3)"/>
+  <rect x="0.75" y="0.75" width="858.5" height="550.5" rx="15.5" fill="url(#pGL)" stroke="rgba(255,255,255,0.40)" stroke-width="1.2"/>
+  <text x="16" y="22" font-family="ui-monospace, monospace" font-size="12" font-weight="700" fill="#ffffff">projects</text>
+  <text x="84" y="22" font-family="ui-monospace, monospace" font-size="11" fill="rgba(255,255,255,0.72)">gh repo list --pinned (8)</text>
   
   <g>
-    <rect x="0.5" y="30.5" width="421" height="113" rx="11" fill="#080b10" stroke="#21262d"/>
-    <text x="18" y="58" font-family="ui-monospace, monospace" font-size="13" font-weight="700" fill="#ff4757">e-commerce-platform</text>
-    <text x="404" y="57" text-anchor="end" font-family="ui-monospace, monospace" font-size="10.5" fill="#7d8590">MERN · <tspan fill="#e6edf3">3-step checkout</tspan></text>
-    <text x="18" y="83" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11.5" fill="#9ea7b3">Product listing, cart &amp; checkout with JWT admin/user</text>
-    <text x="18" y="100" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11.5" fill="#9ea7b3">roles and Razorpay real-time payments with webhook conf…</text>
-    <text x="18" y="130" font-family="ui-monospace, monospace" font-size="10" fill="#7d8590">MongoDB · Express · React · Node.js · Razorpay · JWT</text>
-    <rect class="p-sq" style="animation-delay:-0.00s" x="366" y="122" width="8" height="8" rx="1.5" fill="#ff4757"/><rect class="p-sq" style="animation-delay:-0.22s" x="377" y="122" width="8" height="8" rx="1.5" fill="#ff4757"/><rect class="p-sq" style="animation-delay:-0.44s" x="388" y="122" width="8" height="8" rx="1.5" fill="#ff4757"/><rect class="p-sq" style="animation-delay:-0.66s" x="399" y="122" width="8" height="8" rx="1.5" fill="#ff4757"/>
+    <rect x="10.5" y="34.5" width="411" height="113" rx="12" fill="rgba(255,255,255,0.16)" stroke="rgba(255,255,255,0.36)"/>
+    <text x="28" y="62" font-family="ui-monospace, monospace" font-size="13" font-weight="700" fill="#ffe0a3">e-commerce-platform</text>
+    <text x="404" y="61" text-anchor="end" font-family="ui-monospace, monospace" font-size="10.5" fill="rgba(255,255,255,0.72)">MERN · <tspan fill="#ffffff">3-step checkout</tspan></text>
+    <text x="28" y="87" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11.5" fill="rgba(255,255,255,0.85)">Product listing, cart &amp; checkout with JWT admin/user</text>
+    <text x="28" y="104" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11.5" fill="rgba(255,255,255,0.85)">roles and Razorpay real-time payments with webhook conf…</text>
+    <text x="28" y="134" font-family="ui-monospace, monospace" font-size="10" fill="rgba(255,255,255,0.72)">MongoDB · Express · React · Node.js · Razorpay · JWT</text>
+    <rect class="p-sq" style="animation-delay:-0.00s" x="366" y="126" width="8" height="8" rx="1.5" fill="#ffe0a3"/><rect class="p-sq" style="animation-delay:-0.22s" x="377" y="126" width="8" height="8" rx="1.5" fill="#ffe0a3"/><rect class="p-sq" style="animation-delay:-0.44s" x="388" y="126" width="8" height="8" rx="1.5" fill="#ffe0a3"/><rect class="p-sq" style="animation-delay:-0.66s" x="399" y="126" width="8" height="8" rx="1.5" fill="#ffe0a3"/>
   </g>
   <g>
-    <rect x="438.5" y="30.5" width="421" height="113" rx="11" fill="#080b10" stroke="#21262d"/>
-    <text x="456" y="58" font-family="ui-monospace, monospace" font-size="13" font-weight="700" fill="#ff4757">ai-chat-application</text>
-    <text x="842" y="57" text-anchor="end" font-family="ui-monospace, monospace" font-size="10.5" fill="#7d8590">MERN · <tspan fill="#e6edf3">&lt;2s latency</tspan></text>
-    <text x="456" y="83" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11.5" fill="#9ea7b3">Google Generative AI integration delivering</text>
-    <text x="456" y="100" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11.5" fill="#9ea7b3">context-aware responses with full conversation history …</text>
-    <text x="456" y="130" font-family="ui-monospace, monospace" font-size="10" fill="#7d8590">MERN · Google Generative AI · Socket.io</text>
-    <rect class="p-sq" style="animation-delay:-0.25s" x="804" y="122" width="8" height="8" rx="1.5" fill="#ff4757"/><rect class="p-sq" style="animation-delay:-0.47s" x="815" y="122" width="8" height="8" rx="1.5" fill="#ff4757"/><rect class="p-sq" style="animation-delay:-0.69s" x="826" y="122" width="8" height="8" rx="1.5" fill="#ff4757"/><rect class="p-sq" style="animation-delay:-0.91s" x="837" y="122" width="8" height="8" rx="1.5" fill="#ff4757"/>
+    <rect x="438.5" y="34.5" width="411" height="113" rx="12" fill="rgba(255,255,255,0.16)" stroke="rgba(255,255,255,0.36)"/>
+    <text x="456" y="62" font-family="ui-monospace, monospace" font-size="13" font-weight="700" fill="#ffe0a3">ai-chat-application</text>
+    <text x="832" y="61" text-anchor="end" font-family="ui-monospace, monospace" font-size="10.5" fill="rgba(255,255,255,0.72)">MERN · <tspan fill="#ffffff">&lt;2s latency</tspan></text>
+    <text x="456" y="87" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11.5" fill="rgba(255,255,255,0.85)">Google Generative AI integration delivering</text>
+    <text x="456" y="104" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11.5" fill="rgba(255,255,255,0.85)">context-aware responses with full conversation history …</text>
+    <text x="456" y="134" font-family="ui-monospace, monospace" font-size="10" fill="rgba(255,255,255,0.72)">MERN · Google Generative AI · Socket.io</text>
+    <rect class="p-sq" style="animation-delay:-0.25s" x="794" y="126" width="8" height="8" rx="1.5" fill="#ffe0a3"/><rect class="p-sq" style="animation-delay:-0.47s" x="805" y="126" width="8" height="8" rx="1.5" fill="#ffe0a3"/><rect class="p-sq" style="animation-delay:-0.69s" x="816" y="126" width="8" height="8" rx="1.5" fill="#ffe0a3"/><rect class="p-sq" style="animation-delay:-0.91s" x="827" y="126" width="8" height="8" rx="1.5" fill="#ffe0a3"/>
   </g>
   <g>
-    <rect x="0.5" y="158.5" width="421" height="113" rx="11" fill="#080b10" stroke="#21262d"/>
-    <text x="18" y="186" font-family="ui-monospace, monospace" font-size="13" font-weight="700" fill="#ff4757">job-portal-ai-matching</text>
-    <text x="404" y="185" text-anchor="end" font-family="ui-monospace, monospace" font-size="10.5" fill="#7d8590">AI / ML · <tspan fill="#e6edf3">+60% accuracy</tspan></text>
-    <text x="18" y="211" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11.5" fill="#9ea7b3">AI recommendation engine improving job-match accuracy by</text>
-    <text x="18" y="228" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11.5" fill="#9ea7b3">~60% and resume auto-parsing cutting manual entry by ~8…</text>
-    <text x="18" y="258" font-family="ui-monospace, monospace" font-size="10" fill="#7d8590">React · Python · FastAPI · ML</text>
-    <rect class="p-sq" style="animation-delay:-0.50s" x="366" y="250" width="8" height="8" rx="1.5" fill="#ff4757"/><rect class="p-sq" style="animation-delay:-0.72s" x="377" y="250" width="8" height="8" rx="1.5" fill="#ff4757"/><rect class="p-sq" style="animation-delay:-0.94s" x="388" y="250" width="8" height="8" rx="1.5" fill="#ff4757"/><rect class="p-sq" style="animation-delay:-1.16s" x="399" y="250" width="8" height="8" rx="1.5" fill="#ff4757"/>
+    <rect x="10.5" y="162.5" width="411" height="113" rx="12" fill="rgba(255,255,255,0.16)" stroke="rgba(255,255,255,0.36)"/>
+    <text x="28" y="190" font-family="ui-monospace, monospace" font-size="13" font-weight="700" fill="#ffe0a3">job-portal-ai-matching</text>
+    <text x="404" y="189" text-anchor="end" font-family="ui-monospace, monospace" font-size="10.5" fill="rgba(255,255,255,0.72)">AI / ML · <tspan fill="#ffffff">+60% accuracy</tspan></text>
+    <text x="28" y="215" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11.5" fill="rgba(255,255,255,0.85)">AI recommendation engine improving job-match accuracy by</text>
+    <text x="28" y="232" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11.5" fill="rgba(255,255,255,0.85)">~60% and resume auto-parsing cutting manual entry by ~8…</text>
+    <text x="28" y="262" font-family="ui-monospace, monospace" font-size="10" fill="rgba(255,255,255,0.72)">React · Python · FastAPI · ML</text>
+    <rect class="p-sq" style="animation-delay:-0.50s" x="366" y="254" width="8" height="8" rx="1.5" fill="#ffe0a3"/><rect class="p-sq" style="animation-delay:-0.72s" x="377" y="254" width="8" height="8" rx="1.5" fill="#ffe0a3"/><rect class="p-sq" style="animation-delay:-0.94s" x="388" y="254" width="8" height="8" rx="1.5" fill="#ffe0a3"/><rect class="p-sq" style="animation-delay:-1.16s" x="399" y="254" width="8" height="8" rx="1.5" fill="#ffe0a3"/>
   </g>
   <g>
-    <rect x="438.5" y="158.5" width="421" height="113" rx="11" fill="#080b10" stroke="#21262d"/>
-    <text x="456" y="186" font-family="ui-monospace, monospace" font-size="13" font-weight="700" fill="#ff4757">healthcare-appointment-app</text>
-    <text x="842" y="185" text-anchor="end" font-family="ui-monospace, monospace" font-size="10.5" fill="#7d8590">MERN · <tspan fill="#e6edf3">Real-time</tspan></text>
-    <text x="456" y="211" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11.5" fill="#9ea7b3">Real-time slot booking with Socket.io, email</text>
-    <text x="456" y="228" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11.5" fill="#9ea7b3">notifications reducing no-shows, and admin panel for sc…</text>
-    <text x="456" y="258" font-family="ui-monospace, monospace" font-size="10" fill="#7d8590">MongoDB · Express · React · Node.js · Socket.io</text>
-    <rect class="p-sq" style="animation-delay:-0.75s" x="804" y="250" width="8" height="8" rx="1.5" fill="#ff4757"/><rect class="p-sq" style="animation-delay:-0.97s" x="815" y="250" width="8" height="8" rx="1.5" fill="#ff4757"/><rect class="p-sq" style="animation-delay:-1.19s" x="826" y="250" width="8" height="8" rx="1.5" fill="#ff4757"/><rect class="p-sq" style="animation-delay:-1.41s" x="837" y="250" width="8" height="8" rx="1.5" fill="#ff4757"/>
+    <rect x="438.5" y="162.5" width="411" height="113" rx="12" fill="rgba(255,255,255,0.16)" stroke="rgba(255,255,255,0.36)"/>
+    <text x="456" y="190" font-family="ui-monospace, monospace" font-size="13" font-weight="700" fill="#ffe0a3">healthcare-appointment-app</text>
+    <text x="832" y="189" text-anchor="end" font-family="ui-monospace, monospace" font-size="10.5" fill="rgba(255,255,255,0.72)">MERN · <tspan fill="#ffffff">Real-time</tspan></text>
+    <text x="456" y="215" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11.5" fill="rgba(255,255,255,0.85)">Real-time slot booking with Socket.io, email</text>
+    <text x="456" y="232" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11.5" fill="rgba(255,255,255,0.85)">notifications reducing no-shows, and admin panel for sc…</text>
+    <text x="456" y="262" font-family="ui-monospace, monospace" font-size="10" fill="rgba(255,255,255,0.72)">MongoDB · Express · React · Node.js · Socket.io</text>
+    <rect class="p-sq" style="animation-delay:-0.75s" x="794" y="254" width="8" height="8" rx="1.5" fill="#ffe0a3"/><rect class="p-sq" style="animation-delay:-0.97s" x="805" y="254" width="8" height="8" rx="1.5" fill="#ffe0a3"/><rect class="p-sq" style="animation-delay:-1.19s" x="816" y="254" width="8" height="8" rx="1.5" fill="#ffe0a3"/><rect class="p-sq" style="animation-delay:-1.41s" x="827" y="254" width="8" height="8" rx="1.5" fill="#ffe0a3"/>
   </g>
   <g>
-    <rect x="0.5" y="286.5" width="421" height="113" rx="11" fill="#080b10" stroke="#21262d"/>
-    <text x="18" y="314" font-family="ui-monospace, monospace" font-size="13" font-weight="700" fill="#ff4757">food-delivery-app</text>
-    <text x="404" y="313" text-anchor="end" font-family="ui-monospace, monospace" font-size="10.5" fill="#7d8590">MERN · <tspan fill="#e6edf3">99%+ tx success</tspan></text>
-    <text x="18" y="339" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11.5" fill="#9ea7b3">Live order tracking via Socket.io, Razorpay payments</text>
-    <text x="18" y="356" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11.5" fill="#9ea7b3">with 99%+ success, and smart filters across 50+ restaur…</text>
-    <text x="18" y="386" font-family="ui-monospace, monospace" font-size="10" fill="#7d8590">MERN · Socket.io · Razorpay</text>
-    <rect class="p-sq" style="animation-delay:-1.00s" x="366" y="378" width="8" height="8" rx="1.5" fill="#ff4757"/><rect class="p-sq" style="animation-delay:-1.22s" x="377" y="378" width="8" height="8" rx="1.5" fill="#ff4757"/><rect class="p-sq" style="animation-delay:-1.44s" x="388" y="378" width="8" height="8" rx="1.5" fill="#ff4757"/><rect class="p-sq" style="animation-delay:-1.66s" x="399" y="378" width="8" height="8" rx="1.5" fill="#ff4757"/>
+    <rect x="10.5" y="290.5" width="411" height="113" rx="12" fill="rgba(255,255,255,0.16)" stroke="rgba(255,255,255,0.36)"/>
+    <text x="28" y="318" font-family="ui-monospace, monospace" font-size="13" font-weight="700" fill="#ffe0a3">food-delivery-app</text>
+    <text x="404" y="317" text-anchor="end" font-family="ui-monospace, monospace" font-size="10.5" fill="rgba(255,255,255,0.72)">MERN · <tspan fill="#ffffff">99%+ tx success</tspan></text>
+    <text x="28" y="343" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11.5" fill="rgba(255,255,255,0.85)">Live order tracking via Socket.io, Razorpay payments</text>
+    <text x="28" y="360" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11.5" fill="rgba(255,255,255,0.85)">with 99%+ success, and smart filters across 50+ restaur…</text>
+    <text x="28" y="390" font-family="ui-monospace, monospace" font-size="10" fill="rgba(255,255,255,0.72)">MERN · Socket.io · Razorpay</text>
+    <rect class="p-sq" style="animation-delay:-1.00s" x="366" y="382" width="8" height="8" rx="1.5" fill="#ffe0a3"/><rect class="p-sq" style="animation-delay:-1.22s" x="377" y="382" width="8" height="8" rx="1.5" fill="#ffe0a3"/><rect class="p-sq" style="animation-delay:-1.44s" x="388" y="382" width="8" height="8" rx="1.5" fill="#ffe0a3"/><rect class="p-sq" style="animation-delay:-1.66s" x="399" y="382" width="8" height="8" rx="1.5" fill="#ffe0a3"/>
   </g>
   <g>
-    <rect x="438.5" y="286.5" width="421" height="113" rx="11" fill="#080b10" stroke="#21262d"/>
-    <text x="456" y="314" font-family="ui-monospace, monospace" font-size="13" font-weight="700" fill="#ff4757">blog-cms-platform</text>
-    <text x="842" y="313" text-anchor="end" font-family="ui-monospace, monospace" font-size="10.5" fill="#7d8590">Next.js · <tspan fill="#e6edf3">+35% SEO score</tspan></text>
-    <text x="456" y="339" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11.5" fill="#9ea7b3">Next.js SSR boosting SEO score by ~35% vs CSR, complete</text>
-    <text x="456" y="356" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11.5" fill="#9ea7b3">with rich text editor, image upload, and admin dashboar…</text>
-    <text x="456" y="386" font-family="ui-monospace, monospace" font-size="10" fill="#7d8590">Next.js · MongoDB · SSR</text>
-    <rect class="p-sq" style="animation-delay:-1.25s" x="804" y="378" width="8" height="8" rx="1.5" fill="#ff4757"/><rect class="p-sq" style="animation-delay:-1.47s" x="815" y="378" width="8" height="8" rx="1.5" fill="#ff4757"/><rect class="p-sq" style="animation-delay:-1.69s" x="826" y="378" width="8" height="8" rx="1.5" fill="#ff4757"/><rect class="p-sq" style="animation-delay:-1.91s" x="837" y="378" width="8" height="8" rx="1.5" fill="#ff4757"/>
+    <rect x="438.5" y="290.5" width="411" height="113" rx="12" fill="rgba(255,255,255,0.16)" stroke="rgba(255,255,255,0.36)"/>
+    <text x="456" y="318" font-family="ui-monospace, monospace" font-size="13" font-weight="700" fill="#ffe0a3">blog-cms-platform</text>
+    <text x="832" y="317" text-anchor="end" font-family="ui-monospace, monospace" font-size="10.5" fill="rgba(255,255,255,0.72)">Next.js · <tspan fill="#ffffff">+35% SEO score</tspan></text>
+    <text x="456" y="343" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11.5" fill="rgba(255,255,255,0.85)">Next.js SSR boosting SEO score by ~35% vs CSR, complete</text>
+    <text x="456" y="360" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11.5" fill="rgba(255,255,255,0.85)">with rich text editor, image upload, and admin dashboar…</text>
+    <text x="456" y="390" font-family="ui-monospace, monospace" font-size="10" fill="rgba(255,255,255,0.72)">Next.js · MongoDB · SSR</text>
+    <rect class="p-sq" style="animation-delay:-1.25s" x="794" y="382" width="8" height="8" rx="1.5" fill="#ffe0a3"/><rect class="p-sq" style="animation-delay:-1.47s" x="805" y="382" width="8" height="8" rx="1.5" fill="#ffe0a3"/><rect class="p-sq" style="animation-delay:-1.69s" x="816" y="382" width="8" height="8" rx="1.5" fill="#ffe0a3"/><rect class="p-sq" style="animation-delay:-1.91s" x="827" y="382" width="8" height="8" rx="1.5" fill="#ffe0a3"/>
   </g>
   <g>
-    <rect x="0.5" y="414.5" width="421" height="113" rx="11" fill="#080b10" stroke="#21262d"/>
-    <text x="18" y="442" font-family="ui-monospace, monospace" font-size="13" font-weight="700" fill="#ff4757">3d-portfolio-website</text>
-    <text x="404" y="441" text-anchor="end" font-family="ui-monospace, monospace" font-size="10.5" fill="#7d8590">WebGL · <tspan fill="#e6edf3">60fps · 500+ views</tspan></text>
-    <text x="18" y="467" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11.5" fill="#9ea7b3">Three.js + GSAP scroll animations achieving 60fps on</text>
-    <text x="18" y="484" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11.5" fill="#9ea7b3">mid-range devices with particle systems and WebGL shade…</text>
-    <text x="18" y="514" font-family="ui-monospace, monospace" font-size="10" fill="#7d8590">Three.js · GSAP · WebGL</text>
-    <rect class="p-sq" style="animation-delay:-1.50s" x="366" y="506" width="8" height="8" rx="1.5" fill="#ff4757"/><rect class="p-sq" style="animation-delay:-1.72s" x="377" y="506" width="8" height="8" rx="1.5" fill="#ff4757"/><rect class="p-sq" style="animation-delay:-1.94s" x="388" y="506" width="8" height="8" rx="1.5" fill="#ff4757"/><rect class="p-sq" style="animation-delay:-2.16s" x="399" y="506" width="8" height="8" rx="1.5" fill="#ff4757"/>
+    <rect x="10.5" y="418.5" width="411" height="113" rx="12" fill="rgba(255,255,255,0.16)" stroke="rgba(255,255,255,0.36)"/>
+    <text x="28" y="446" font-family="ui-monospace, monospace" font-size="13" font-weight="700" fill="#ffe0a3">3d-portfolio-website</text>
+    <text x="404" y="445" text-anchor="end" font-family="ui-monospace, monospace" font-size="10.5" fill="rgba(255,255,255,0.72)">WebGL · <tspan fill="#ffffff">60fps · 500+ views</tspan></text>
+    <text x="28" y="471" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11.5" fill="rgba(255,255,255,0.85)">Three.js + GSAP scroll animations achieving 60fps on</text>
+    <text x="28" y="488" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11.5" fill="rgba(255,255,255,0.85)">mid-range devices with particle systems and WebGL shade…</text>
+    <text x="28" y="518" font-family="ui-monospace, monospace" font-size="10" fill="rgba(255,255,255,0.72)">Three.js · GSAP · WebGL</text>
+    <rect class="p-sq" style="animation-delay:-1.50s" x="366" y="510" width="8" height="8" rx="1.5" fill="#ffe0a3"/><rect class="p-sq" style="animation-delay:-1.72s" x="377" y="510" width="8" height="8" rx="1.5" fill="#ffe0a3"/><rect class="p-sq" style="animation-delay:-1.94s" x="388" y="510" width="8" height="8" rx="1.5" fill="#ffe0a3"/><rect class="p-sq" style="animation-delay:-2.16s" x="399" y="510" width="8" height="8" rx="1.5" fill="#ffe0a3"/>
   </g>
   <g>
-    <rect x="438.5" y="414.5" width="421" height="113" rx="11" fill="#080b10" stroke="#21262d"/>
-    <text x="456" y="442" font-family="ui-monospace, monospace" font-size="13" font-weight="700" fill="#ff4757">social-media-app</text>
-    <text x="842" y="441" text-anchor="end" font-family="ui-monospace, monospace" font-size="10.5" fill="#7d8590">Mobile · <tspan fill="#e6edf3">React Native</tspan></text>
-    <text x="456" y="467" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11.5" fill="#9ea7b3">Cross-platform mobile app with real-time Firebase chat,</text>
-    <text x="456" y="484" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11.5" fill="#9ea7b3">posts, image filters, follow feed, and FCM push notific…</text>
-    <text x="456" y="514" font-family="ui-monospace, monospace" font-size="10" fill="#7d8590">React Native · Firebase · FCM</text>
-    <rect class="p-sq" style="animation-delay:-1.75s" x="804" y="506" width="8" height="8" rx="1.5" fill="#ff4757"/><rect class="p-sq" style="animation-delay:-1.97s" x="815" y="506" width="8" height="8" rx="1.5" fill="#ff4757"/><rect class="p-sq" style="animation-delay:-2.19s" x="826" y="506" width="8" height="8" rx="1.5" fill="#ff4757"/><rect class="p-sq" style="animation-delay:-2.41s" x="837" y="506" width="8" height="8" rx="1.5" fill="#ff4757"/>
+    <rect x="438.5" y="418.5" width="411" height="113" rx="12" fill="rgba(255,255,255,0.16)" stroke="rgba(255,255,255,0.36)"/>
+    <text x="456" y="446" font-family="ui-monospace, monospace" font-size="13" font-weight="700" fill="#ffe0a3">social-media-app</text>
+    <text x="832" y="445" text-anchor="end" font-family="ui-monospace, monospace" font-size="10.5" fill="rgba(255,255,255,0.72)">Mobile · <tspan fill="#ffffff">React Native</tspan></text>
+    <text x="456" y="471" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11.5" fill="rgba(255,255,255,0.85)">Cross-platform mobile app with real-time Firebase chat,</text>
+    <text x="456" y="488" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11.5" fill="rgba(255,255,255,0.85)">posts, image filters, follow feed, and FCM push notific…</text>
+    <text x="456" y="518" font-family="ui-monospace, monospace" font-size="10" fill="rgba(255,255,255,0.72)">React Native · Firebase · FCM</text>
+    <rect class="p-sq" style="animation-delay:-1.75s" x="794" y="510" width="8" height="8" rx="1.5" fill="#ffe0a3"/><rect class="p-sq" style="animation-delay:-1.97s" x="805" y="510" width="8" height="8" rx="1.5" fill="#ffe0a3"/><rect class="p-sq" style="animation-delay:-2.19s" x="816" y="510" width="8" height="8" rx="1.5" fill="#ffe0a3"/><rect class="p-sq" style="animation-delay:-2.41s" x="827" y="510" width="8" height="8" rx="1.5" fill="#ffe0a3"/>
   </g>
 </svg>

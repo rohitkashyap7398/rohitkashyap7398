@@ -197,6 +197,149 @@
   animation: eyeBlink 3.6s ease-in-out infinite;
 }
 
+@keyframes orbDriftA {
+  0%, 100% {
+    transform: translate3d(0px, 0px, 0) scale(1);
+  }
+  50% {
+    transform: translate3d(28px, -22px, 0) scale(1.06);
+  }
+}
+
+@keyframes orbDriftB {
+  0%, 100% {
+    transform: translate3d(0px, 0px, 0) scale(1);
+  }
+  50% {
+    transform: translate3d(-26px, 24px, 0) scale(1.08);
+  }
+}
+
+@keyframes orbDriftC {
+  0%, 100% {
+    transform: translate3d(0px, 0px, 0) scale(1);
+  }
+  50% {
+    transform: translate3d(18px, 20px, 0) scale(0.96);
+  }
+}
+
+.animate-orb-a {
+  animation: orbDriftA 18s ease-in-out infinite;
+}
+
+.animate-orb-b {
+  animation: orbDriftB 22s ease-in-out infinite;
+}
+
+.animate-orb-c {
+  animation: orbDriftC 26s ease-in-out infinite;
+}
+
+@layer components {
+  /* Outer frosted glass container matching the reference card */
+  .glass-shell {
+    background: linear-gradient(
+      145deg,
+      rgba(255, 255, 255, 0.16) 0%,
+      rgba(255, 255, 255, 0.08) 55%,
+      rgba(255, 255, 255, 0.13) 100%
+    );
+    border: 1px solid rgba(255, 255, 255, 0.34);
+    backdrop-filter: blur(36px) saturate(135%);
+    -webkit-backdrop-filter: blur(36px) saturate(135%);
+    box-shadow:
+      0 28px 80px rgba(32, 12, 20, 0.28),
+      inset 0 1px 0 rgba(255, 255, 255, 0.42),
+      inset 0 -1px 0 rgba(255, 255, 255, 0.12);
+  }
+
+  .dark .glass-shell {
+    background: linear-gradient(
+      145deg,
+      rgba(255, 255, 255, 0.09) 0%,
+      rgba(20, 12, 18, 0.22) 55%,
+      rgba(255, 255, 255, 0.06) 100%
+    );
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    box-shadow:
+      0 32px 90px rgba(0, 0, 0, 0.52),
+      inset 0 1px 0 rgba(255, 255, 255, 0.22),
+      inset 0 -1px 0 rgba(255, 255, 255, 0.06);
+  }
+
+  /* Section cards inside shell */
+  .glass-card {
+    background: linear-gradient(
+      150deg,
+      rgba(255, 255, 255, 0.14) 0%,
+      rgba(255, 255, 255, 0.05) 100%
+    );
+    border: 1px solid rgba(255, 255, 255, 0.28);
+    backdrop-filter: blur(22px) saturate(130%);
+    -webkit-backdrop-filter: blur(22px) saturate(130%);
+    box-shadow:
+      0 14px 36px rgba(34, 12, 20, 0.16),
+      inset 0 1px 0 rgba(255, 255, 255, 0.34);
+  }
+
+  .dark .glass-card {
+    background: linear-gradient(
+      150deg,
+      rgba(255, 255, 255, 0.07) 0%,
+      rgba(16, 10, 15, 0.20) 100%
+    );
+    border: 1px solid rgba(255, 255, 255, 0.14);
+    box-shadow:
+      0 16px 40px rgba(0, 0, 0, 0.36),
+      inset 0 1px 0 rgba(255, 255, 255, 0.16);
+  }
+
+  /* Individual tiles, repo cards, buttons, inner chips */
+  .glass-tile {
+    background: rgba(255, 255, 255, 0.11);
+    border: 1px solid rgba(255, 255, 255, 0.26);
+    backdrop-filter: blur(14px);
+    -webkit-backdrop-filter: blur(14px);
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.28);
+  }
+
+  .dark .glass-tile {
+    background: rgba(255, 255, 255, 0.055);
+    border: 1px solid rgba(255, 255, 255, 0.13);
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.12);
+  }
+
+  /* Translucent modal panel */
+  .glass-modal {
+    background: linear-gradient(
+      155deg,
+      rgba(92, 54, 66, 0.62) 0%,
+      rgba(44, 22, 30, 0.72) 100%
+    );
+    border: 1px solid rgba(255, 255, 255, 0.32);
+    backdrop-filter: blur(34px) saturate(140%);
+    -webkit-backdrop-filter: blur(34px) saturate(140%);
+    box-shadow:
+      0 30px 90px rgba(20, 6, 12, 0.45),
+      inset 0 1px 0 rgba(255, 255, 255, 0.38);
+  }
+
+  .dark .glass-modal {
+    background: linear-gradient(
+      155deg,
+      rgba(46, 22, 30, 0.72) 0%,
+      rgba(18, 10, 16, 0.80) 100%
+    );
+    border: 1px solid rgba(255, 255, 255, 0.20);
+  }
+
+  /* Clean text readability across warm orange + dark espresso glass */
+  .glass-text-shadow {
+    text-shadow: 0 1px 12px rgba(32, 10, 16, 0.28);
+  }
+}
+
 @media (prefers-reduced-motion: reduce) {
   .animate-square-pop,
   .animate-square-illuminate,
@@ -207,7 +350,10 @@
   .animate-gentle-float,
   .animate-square-shimmer,
   .animate-robot-wave,
-  .animate-eye-blink {
+  .animate-eye-blink,
+  .animate-orb-a,
+  .animate-orb-b,
+  .animate-orb-c {
     animation: none !important;
     opacity: 1 !important;
     transform: none !important;

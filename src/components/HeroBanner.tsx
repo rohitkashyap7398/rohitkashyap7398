@@ -14,21 +14,21 @@ interface HeroBannerProps {
 const PORTRAIT_SIZE = 24;
 
 const DARK_RED_PALETTE = [
-  '#151922',
-  '#3f0a11',
-  '#6e1019',
-  '#a61624',
-  '#dc1e30',
-  '#ff3347',
+  'rgba(255, 255, 255, 0.08)',
+  'rgba(128, 22, 28, 0.65)',
+  'rgba(182, 34, 24, 0.80)',
+  'rgba(226, 68, 24, 0.90)',
+  'rgba(255, 118, 36, 0.96)',
+  '#ffdf9e',
 ];
 
 const LIGHT_RED_PALETTE = [
-  '#ebedf0',
-  '#ffccd1',
-  '#ff8a96',
-  '#f04455',
-  '#cf222e',
-  '#960d1b',
+  'rgba(255, 255, 255, 0.16)',
+  'rgba(96, 16, 22, 0.58)',
+  'rgba(154, 24, 24, 0.78)',
+  'rgba(218, 54, 24, 0.88)',
+  'rgba(255, 112, 32, 0.95)',
+  '#ffffff',
 ];
 
 export const HeroBanner: React.FC<HeroBannerProps> = ({
@@ -186,12 +186,12 @@ export const HeroBanner: React.FC<HeroBannerProps> = ({
     <section
       ref={ref}
       aria-label="Profile Hero Banner"
-      className="relative overflow-hidden rounded-xl border border-[#d0d7de] bg-[#f6f8fa] p-5 sm:p-7 dark:border-[#21262d] dark:bg-[#080b10]"
+      className="glass-card relative overflow-hidden rounded-2xl p-5 sm:p-7"
     >
       <div className="flex flex-col items-center gap-6 md:flex-row md:items-center md:justify-between md:gap-8">
         {/* Left: Contribution-Square Portrait Mosaic */}
         <div
-          className="shrink-0 rounded-lg border border-[#d0d7de]/70 bg-white/80 p-2 dark:border-[#21262d] dark:bg-[#05070a]"
+          className="glass-tile shrink-0 rounded-xl p-2"
           onMouseLeave={() => setHoveredPortraitCell(null)}
         >
           <div
@@ -286,14 +286,14 @@ export const HeroBanner: React.FC<HeroBannerProps> = ({
           </div>
 
           <div
-            className={`mt-4 max-w-xl text-center transition-opacity duration-500 md:text-right ${
+            className={`glass-text-shadow mt-4 max-w-xl text-center transition-opacity duration-500 md:text-right ${
               isVisible ? 'opacity-100' : 'opacity-20'
             }`}
           >
-            <p className="text-[13px] font-medium leading-relaxed text-[#57606a] dark:text-[#9ea7b3] sm:text-sm">
+            <p className="text-[13px] font-medium leading-relaxed text-white/90 sm:text-sm">
               {subtitleLine1}
             </p>
-            <p className="text-[13px] font-medium leading-relaxed text-[#57606a] dark:text-[#9ea7b3] sm:text-sm">
+            <p className="text-[13px] font-medium leading-relaxed text-white/75 sm:text-sm">
               {subtitleLine2}
             </p>
           </div>

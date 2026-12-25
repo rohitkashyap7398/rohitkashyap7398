@@ -5,8 +5,62 @@ import {
   ProfileData,
 } from '../data/profileData';
 
-const DARK_RED = ['#151922', '#3f0a11', '#6e1019', '#a61624', '#dc1e30', '#ff3347'];
-const LIGHT_RED = ['#ebedf0', '#ffccd1', '#ff8a96', '#f04455', '#cf222e', '#960d1b'];
+const DARK_RED = [
+  'rgba(255,255,255,0.09)',
+  'rgba(128,22,28,0.65)',
+  'rgba(182,34,24,0.82)',
+  'rgba(226,68,24,0.90)',
+  'rgba(255,118,36,0.96)',
+  '#ffdf9e',
+];
+const LIGHT_RED = [
+  'rgba(255,255,255,0.18)',
+  'rgba(96,16,22,0.58)',
+  'rgba(154,24,24,0.78)',
+  'rgba(218,54,24,0.88)',
+  'rgba(255,112,32,0.95)',
+  '#ffffff',
+];
+
+function glassOrbDefs(id: string, isDark: boolean): string {
+  const base = isDark ? '#1e1620' : '#b2acb7';
+  const orangeA = isDark ? 'rgba(255,140,26,0.62)' : 'rgba(255,148,24,0.90)';
+  const orangeB = isDark ? 'rgba(218,62,18,0.28)' : 'rgba(226,62,18,0.45)';
+  const wine = isDark ? 'rgba(44,10,16,0.95)' : 'rgba(48,12,16,0.88)';
+  const crimson = isDark ? 'rgba(136,24,28,0.68)' : 'rgba(150,26,24,0.76)';
+  const plum = isDark ? 'rgba(138,66,92,0.64)' : 'rgba(154,88,110,0.82)';
+  return `<defs>
+    <radialGradient id="${id}O1" cx="56%" cy="28%" r="48%">
+      <stop offset="0%" stop-color="${orangeA}"/>
+      <stop offset="48%" stop-color="${orangeB}"/>
+      <stop offset="100%" stop-color="${base}" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="${id}O2" cx="24%" cy="76%" r="52%">
+      <stop offset="0%" stop-color="${wine}"/>
+      <stop offset="46%" stop-color="${crimson}"/>
+      <stop offset="100%" stop-color="${base}" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="${id}O3" cx="82%" cy="78%" r="48%">
+      <stop offset="0%" stop-color="${plum}"/>
+      <stop offset="100%" stop-color="${base}" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="${id}GL" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="rgba(255,255,255,${isDark ? '0.14' : '0.24'})"/>
+      <stop offset="55%" stop-color="rgba(255,255,255,${isDark ? '0.05' : '0.10'})"/>
+      <stop offset="100%" stop-color="rgba(255,255,255,${isDark ? '0.09' : '0.18'})"/>
+    </linearGradient>
+  </defs>`;
+}
+
+function glassCanvasRects(w: number, h: number, id: string, isDark: boolean): string {
+  const base = isDark ? '#1e1620' : '#b2acb7';
+  const stroke = isDark ? 'rgba(255,255,255,0.20)' : 'rgba(255,255,255,0.40)';
+  return `<rect width="${w}" height="${h}" rx="16" fill="${base}"/>
+  <rect width="${w}" height="${h}" rx="16" fill="url(#${id}O1)"/>
+  <rect width="${w}" height="${h}" rx="16" fill="url(#${id}O2)"/>
+  <rect width="${w}" height="${h}" rx="16" fill="url(#${id}O3)"/>
+  <rect x="0.75" y="0.75" width="${w - 1.5}" height="${h - 1.5}" rx="15.5" fill="url(#${id}GL)" stroke="${stroke}" stroke-width="1.2"/>`;
+}
 
 function escapeXml(str: string): string {
   return str
@@ -130,10 +184,9 @@ export function generateHeroSvg(
   isDark = true
 ): string {
   const palette = isDark ? DARK_RED : LIGHT_RED;
-  const bg = isDark ? '#080b10' : '#f6f8fa';
-  const border = isDark ? '#21262d' : '#d0d7de';
-  const frameBg = isDark ? '#05070a' : '#ffffff';
-  const textSub = isDark ? '#9ea7b3' : '#57606a';
+  const frameBg = isDark ? 'rgba(255,255,255,0.06)' : 'rgba(255,255,255,0.14)';
+  const frameBorder = isDark ? 'rgba(255,255,255,0.20)' : 'rgba(255,255,255,0.36)';
+  const textSub = 'rgba(255,255,255,0.88)';
   const banner = buildBannerGrid(profile.bannerName);
 
   const sqSize = 7;
@@ -179,32 +232,33 @@ export function generateHeroSvg(
   });
 
   return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 272" width="860" height="272" role="img" aria-label="${escapeXml(profile.name)} GitHub Banner">
+  ${glassOrbDefs('h', isDark)}
   <style>
     .b-wave { transform-box: fill-box; transform-origin: center; animation: bWave 3.2s ease-in-out infinite; }
     .b-dim { animation: bDim 3.6s ease-in-out infinite; }
     .p-glow { transform-box: fill-box; transform-origin: center; animation: pGlow 3.2s ease-in-out infinite; }
     .p-pulse { animation: pPulse 4s ease-in-out infinite; }
     @keyframes bWave {
-      0%, 100% { opacity: 0.72; transform: scale(1); }
-      18% { opacity: 1; transform: scale(1.16); fill: #ff5768; }
-      38% { opacity: 0.85; transform: scale(1); }
+      0%, 100% { opacity: 0.78; transform: scale(1); }
+      18% { opacity: 1; transform: scale(1.16); fill: #fff2d6; }
+      38% { opacity: 0.88; transform: scale(1); }
     }
     @keyframes bDim {
-      0%, 100% { opacity: 0.28; }
-      50% { opacity: 0.9; }
+      0%, 100% { opacity: 0.35; }
+      50% { opacity: 0.92; }
     }
     @keyframes pGlow {
-      0%, 100% { opacity: 0.82; transform: scale(1); }
-      50% { opacity: 1; transform: scale(1.12); fill: #ff4f60; }
+      0%, 100% { opacity: 0.84; transform: scale(1); }
+      50% { opacity: 1; transform: scale(1.12); fill: #ffe6b3; }
     }
     @keyframes pPulse {
-      0%, 100% { opacity: 0.68; }
+      0%, 100% { opacity: 0.72; }
       50% { opacity: 1; }
     }
     .sub { font-family: ui-sans-serif, system-ui, -apple-system, sans-serif; font-size: 13px; font-weight: 500; fill: ${textSub}; }
   </style>
-  <rect x="0.5" y="0.5" width="859" height="271" rx="12" fill="${bg}" stroke="${border}"/>
-  <rect x="${pOffsetX - 8}" y="${pOffsetY - 8}" width="${pBoxSize + 16}" height="${pBoxSize + 16}" rx="8" fill="${frameBg}" stroke="${border}"/>
+  ${glassCanvasRects(860, 272, 'h', isDark)}
+  <rect x="${pOffsetX - 8}" y="${pOffsetY - 8}" width="${pBoxSize + 16}" height="${pBoxSize + 16}" rx="10" fill="${frameBg}" stroke="${frameBorder}"/>
   ${portraitRects}
   ${bannerRects}
   <text x="822" y="210" text-anchor="end" class="sub">${escapeXml(profile.subtitleLine1)}</text>
@@ -214,14 +268,13 @@ export function generateHeroSvg(
 
 // 2. ABOUT WINDING TIMELINE SVG (matches the 360° curved dashed path with flowing dashes + floating badges)
 export function generateAboutTimelineSvg(profile: ProfileData, isDark = true): string {
-  const bg = isDark ? '#080b10' : '#f6f8fa';
-  const border = isDark ? '#21262d' : '#d0d7de';
-  const cardBg = isDark ? '#0d1117' : '#ffffff';
-  const textMain = isDark ? '#e6edf3' : '#1f2328';
-  const textSub = isDark ? '#8b949e' : '#57606a';
-  const crimson = isDark ? '#ff3347' : '#cf222e';
-  const darkNodeBg = isDark ? '#161b22' : '#1f2328';
-  const darkNodeBorder = isDark ? '#30363d' : '#1f2328';
+  const cardBg = isDark ? 'rgba(255,255,255,0.10)' : 'rgba(255,255,255,0.18)';
+  const border = isDark ? 'rgba(255,255,255,0.22)' : 'rgba(255,255,255,0.38)';
+  const textMain = '#ffffff';
+  const textSub = 'rgba(255,255,255,0.82)';
+  const crimson = '#ffe0a3';
+  const darkNodeBg = isDark ? 'rgba(255,255,255,0.09)' : 'rgba(255,255,255,0.16)';
+  const darkNodeBorder = border;
 
   const nodes = [
     {
@@ -282,23 +335,24 @@ export function generateAboutTimelineSvg(profile: ProfileData, isDark = true): s
 
   const nodeMarkup = nodes
     .map((n, idx) => {
-      const fill = n.variant === 'crimson' ? crimson : darkNodeBg;
-      const stroke = n.variant === 'crimson' ? crimson : darkNodeBorder;
+      const fill = n.variant === 'crimson' ? 'rgba(255,107,26,0.42)' : darkNodeBg;
+      const stroke = n.variant === 'crimson' ? 'rgba(255,224,163,0.60)' : darkNodeBorder;
       const cx = n.x + n.w / 2;
       const delay = (idx * 0.45).toFixed(2);
       return `
   <g class="node" style="animation-delay:-${delay}s">
     <rect x="${cx - 34}" y="${n.y - 26}" width="68" height="20" rx="5" fill="${cardBg}" stroke="${border}"/>
     <circle cx="${cx - 21}" cy="${n.y - 16}" r="3.2" fill="${crimson}"/>
-    <text x="${cx + 5}" y="${n.y - 12.5}" text-anchor="middle" font-family="ui-monospace, monospace" font-size="9.5" font-weight="600" fill="${textSub}">${n.hash}</text>
-    <rect x="${n.x}" y="${n.y}" width="${n.w}" height="52" rx="10" fill="${fill}" stroke="${stroke}" stroke-width="1.2"/>
+    <text x="${cx + 5}" y="${n.y - 12.5}" text-anchor="middle" font-family="ui-monospace, monospace" font-size="9.5" font-weight="600" fill="${textMain}">${n.hash}</text>
+    <rect x="${n.x}" y="${n.y}" width="${n.w}" height="52" rx="12" fill="${fill}" stroke="${stroke}" stroke-width="1.2"/>
     <text x="${cx}" y="${n.y + 22}" text-anchor="middle" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="700" fill="#ffffff">${escapeXml(n.title)}</text>
-    <text x="${cx}" y="${n.y + 39}" text-anchor="middle" font-family="ui-monospace, monospace" font-size="9.8" fill="#ffffff" opacity="0.86">${escapeXml(n.sub)}</text>
+    <text x="${cx}" y="${n.y + 39}" text-anchor="middle" font-family="ui-monospace, monospace" font-size="9.8" fill="#ffffff" opacity="0.88">${escapeXml(n.sub)}</text>
   </g>`;
     })
     .join('');
 
   return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 726" width="860" height="726" role="img" aria-label="About Timeline">
+  ${glassOrbDefs('a', isDark)}
   <style>
     .dash { stroke-dasharray: 8 8; animation: dashMove 1.4s linear infinite; }
     .node { animation: floatNode 3.6s ease-in-out infinite; }
@@ -308,7 +362,7 @@ export function generateAboutTimelineSvg(profile: ProfileData, isDark = true): s
     .hdr-sec { font-family: ui-monospace, monospace; font-size: 12px; font-weight: 600; fill: ${textMain}; }
     .hdr-sub { font-family: ui-monospace, monospace; font-size: 11px; fill: ${textSub}; }
   </style>
-  <rect x="0.5" y="0.5" width="859" height="725" rx="12" fill="${bg}" stroke="${border}"/>
+  ${glassCanvasRects(860, 726, 'a', isDark)}
 
   <!-- Section Title -->
   <text x="26" y="30" class="hdr-sec">about</text>
@@ -345,13 +399,12 @@ export function generateAboutTimelineSvg(profile: ProfileData, isDark = true): s
 
 // 3. TECH STACK 14-ICON GRID SVG (with looping sequential spotlight wave!)
 export function generateTechStackSvg(profile: ProfileData, isDark = true): string {
-  const bg = isDark ? '#080b10' : '#f6f8fa';
-  const border = isDark ? '#21262d' : '#d0d7de';
-  const tileBg = isDark ? '#0d1117' : '#ffffff';
-  const tileBorder = isDark ? '#1c2128' : '#d0d7de';
-  const textMain = isDark ? '#e6edf3' : '#1f2328';
-  const textSub = isDark ? '#8b949e' : '#57606a';
-  const crimson = isDark ? '#ff3347' : '#cf222e';
+  const border = isDark ? 'rgba(255,255,255,0.20)' : 'rgba(255,255,255,0.34)';
+  const tileBg = isDark ? 'rgba(255,255,255,0.08)' : 'rgba(255,255,255,0.16)';
+  const tileBorder = isDark ? 'rgba(255,255,255,0.18)' : 'rgba(255,255,255,0.34)';
+  const textMain = '#ffffff';
+  const textSub = 'rgba(255,255,255,0.84)';
+  const crimson = '#ffe0a3';
 
   const badges: Record<string, { bg: string; fg: string; txt: string }> = {
     react: { bg: '#0c2734', fg: '#61dafb', txt: 'Re' },
@@ -398,6 +451,7 @@ export function generateTechStackSvg(profile: ProfileData, isDark = true): strin
     .join('');
 
   return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 242" width="860" height="242" role="img" aria-label="Tech Stack">
+  ${glassOrbDefs('t', isDark)}
   <style>
     .tile { transform-box: fill-box; transform-origin: center; animation: tileWave 3.5s ease-in-out infinite; }
     @keyframes tileWave {
@@ -410,7 +464,7 @@ export function generateTechStackSvg(profile: ProfileData, isDark = true): strin
       14% { stroke: ${crimson}; }
     }
   </style>
-  <rect x="0.5" y="0.5" width="859" height="241" rx="12" fill="${bg}" stroke="${border}"/>
+  ${glassCanvasRects(860, 242, 't', isDark)}
   <text x="24" y="28" font-family="ui-monospace, monospace" font-size="12" font-weight="700" fill="${textMain}">stack</text>
   <text x="72" y="28" font-family="ui-monospace, monospace" font-size="11" fill="${textSub}">ls ~/stack | wc -l</text>
   <text x="205" y="28" font-family="ui-monospace, monospace" font-size="11" font-weight="700" fill="${crimson}">${profile.stack.length}</text>
@@ -423,10 +477,10 @@ export function generateTechStackSvg(profile: ProfileData, isDark = true): strin
 // 4. STATS & LANGUAGES SIDE-BY-SIDE SVG (stacked square bars + 22x7 language matrix with continuous waves!)
 export function generateStatsLanguagesSvg(profile: ProfileData, isDark = true): string {
   const palette = isDark ? DARK_RED : LIGHT_RED;
-  const bg = isDark ? '#080b10' : '#f6f8fa';
-  const border = isDark ? '#21262d' : '#d0d7de';
-  const textMain = isDark ? '#f0f6fc' : '#1f2328';
-  const textSub = isDark ? '#7d8590' : '#57606a';
+  const border = isDark ? 'rgba(255,255,255,0.22)' : 'rgba(255,255,255,0.38)';
+  const cardFill = isDark ? 'rgba(255,255,255,0.08)' : 'rgba(255,255,255,0.16)';
+  const textMain = '#ffffff';
+  const textSub = 'rgba(255,255,255,0.78)';
 
   // Left: Stats bar columns
   const maxRows = 12;
@@ -502,28 +556,30 @@ export function generateStatsLanguagesSvg(profile: ProfileData, isDark = true): 
   });
 
   return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 220" width="860" height="220" role="img" aria-label="Stats and Languages">
+  ${glassOrbDefs('s', isDark)}
   <style>
     .sq-pulse { transform-box: fill-box; transform-origin: center; animation: sPulse 2.8s ease-in-out infinite; }
     .l-wave { transform-box: fill-box; transform-origin: center; animation: lWave 3.2s ease-in-out infinite; }
     @keyframes sPulse {
       0%, 100% { opacity: 0.78; transform: scale(1); }
-      22% { opacity: 1; transform: scale(1.16); fill: #ff4f60; }
+      22% { opacity: 1; transform: scale(1.16); fill: #fff2d6; }
       45% { opacity: 0.85; transform: scale(1); }
     }
     @keyframes lWave {
-      0%, 100% { opacity: 0.75; transform: scale(1); }
+      0%, 100% { opacity: 0.78; transform: scale(1); }
       20% { opacity: 1; transform: scale(1.12); }
       45% { opacity: 0.85; transform: scale(1); }
     }
   </style>
+  ${glassCanvasRects(860, 220, 's', isDark)}
   <!-- Left Card -->
-  <rect x="0.5" y="24.5" width="420" height="195" rx="12" fill="${bg}" stroke="${border}"/>
-  <text x="12" y="16" font-family="ui-monospace, monospace" font-size="12" font-weight="700" fill="${textMain}">stats</text>
+  <rect x="10" y="28" width="414" height="182" rx="12" fill="${cardFill}" stroke="${border}"/>
+  <text x="18" y="18" font-family="ui-monospace, monospace" font-size="12" font-weight="700" fill="${textMain}">stats</text>
   ${barsMarkup}
 
   <!-- Right Card -->
-  <rect x="439.5" y="24.5" width="420" height="195" rx="12" fill="${bg}" stroke="${border}"/>
-  <text x="452" y="16" font-family="ui-monospace, monospace" font-size="12" font-weight="700" fill="${textMain}">languages</text>
+  <rect x="436" y="28" width="414" height="182" rx="12" fill="${cardFill}" stroke="${border}"/>
+  <text x="444" y="18" font-family="ui-monospace, monospace" font-size="12" font-weight="700" fill="${textMain}">languages</text>
   ${langRects}
   ${legend}
 </svg>`;
@@ -532,13 +588,12 @@ export function generateStatsLanguagesSvg(profile: ProfileData, isDark = true): 
 // 5. STREAK HEATMAP SVG (continuous diagonal wave ripple!)
 export function generateStreakSvg(profile: ProfileData, isDark = true): string {
   const palette = isDark
-    ? ['#151922', '#460b12', '#7a111c', '#bc1828', '#ff3347']
-    : ['#ebedf0', '#ffccd1', '#ff8a96', '#e02c3d', '#a60f1c'];
-  const bg = isDark ? '#080b10' : '#f6f8fa';
-  const border = isDark ? '#21262d' : '#d0d7de';
-  const textMain = isDark ? '#f0f6fc' : '#1f2328';
-  const textSub = isDark ? '#7d8590' : '#57606a';
-  const accent = isDark ? '#ff4757' : '#cf222e';
+    ? ['rgba(255,255,255,0.09)', 'rgba(128,22,28,0.65)', 'rgba(186,36,24,0.82)', 'rgba(242,92,28,0.92)', '#ffdf9e']
+    : ['rgba(255,255,255,0.18)', 'rgba(96,16,22,0.58)', 'rgba(164,28,24,0.80)', 'rgba(232,82,24,0.92)', '#ffffff'];
+  const border = isDark ? 'rgba(255,255,255,0.22)' : 'rgba(255,255,255,0.36)';
+  const textMain = '#ffffff';
+  const textSub = 'rgba(255,255,255,0.78)';
+  const accent = '#ffe0a3';
 
   const cells = generateStreakHeatmap();
   const sq = 9;
@@ -559,17 +614,18 @@ export function generateStreakSvg(profile: ProfileData, isDark = true): string {
   });
 
   return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 158" width="860" height="158" role="img" aria-label="Activity Streak">
+  ${glassOrbDefs('k', isDark)}
   <style>
     .h-wave { transform-box: fill-box; transform-origin: center; animation: hWave 3.8s ease-in-out infinite; }
     @keyframes hWave {
-      0%, 100% { opacity: 0.72; transform: scale(1); }
-      18% { opacity: 1; transform: scale(1.22); fill: #ff4f60; }
-      38% { opacity: 0.85; transform: scale(1); }
+      0%, 100% { opacity: 0.78; transform: scale(1); }
+      18% { opacity: 1; transform: scale(1.22); fill: #fff2d6; }
+      38% { opacity: 0.88; transform: scale(1); }
     }
     .num { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 20px; font-weight: 700; }
     .lbl { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 10.5px; fill: ${textSub}; }
   </style>
-  <rect x="0.5" y="0.5" width="859" height="157" rx="12" fill="${bg}" stroke="${border}"/>
+  ${glassCanvasRects(860, 158, 'k', isDark)}
   ${rects}
   <line x1="668" y1="22" x2="668" y2="136" stroke="${border}"/>
   <text x="688" y="46" class="num" fill="${textMain}">${profile.streak.leetcodeSolved}+</text>
@@ -583,26 +639,27 @@ export function generateStreakSvg(profile: ProfileData, isDark = true): string {
 
 // 6. PROJECTS 2x4 DARK CARD GRID SVG (with animated mini square strips!)
 export function generateProjectsSvg(profile: ProfileData, isDark = true): string {
-  const bg = isDark ? '#080b10' : '#f6f8fa';
-  const border = isDark ? '#21262d' : '#d0d7de';
-  const textMain = isDark ? '#e6edf3' : '#1f2328';
-  const textSub = isDark ? '#9ea7b3' : '#57606a';
-  const textMuted = isDark ? '#7d8590' : '#6e7781';
-  const crimson = isDark ? '#ff4757' : '#cf222e';
+  const bg = isDark ? 'rgba(255,255,255,0.08)' : 'rgba(255,255,255,0.16)';
+  const border = isDark ? 'rgba(255,255,255,0.20)' : 'rgba(255,255,255,0.36)';
+  const textMain = '#ffffff';
+  const textSub = 'rgba(255,255,255,0.85)';
+  const textMuted = 'rgba(255,255,255,0.72)';
+  const crimson = '#ffe0a3';
 
-  const cardW = 422;
+  const cardW = 412;
   const cardH = 114;
   const gapX = 16;
   const gapY = 14;
-  const startY = 30;
+  const startY = 34;
+  const startX = 10;
   const rows = Math.ceil(profile.projects.length / 2);
-  const totalH = startY + rows * (cardH + gapY);
+  const totalH = startY + rows * (cardH + gapY) + 6;
 
   const cardsMarkup = profile.projects
     .map((proj, idx) => {
       const col = idx % 2;
       const row = Math.floor(idx / 2);
-      const x = col * (cardW + gapX);
+      const x = startX + col * (cardW + gapX);
       const y = startY + row * (cardH + gapY);
       const descLines = wrapText(proj.description, 56, 2);
       const techStr = proj.tech.join(' · ');
@@ -616,7 +673,7 @@ export function generateProjectsSvg(profile: ProfileData, isDark = true): string
 
       return `
   <g>
-    <rect x="${x + 0.5}" y="${y + 0.5}" width="${cardW - 1}" height="${cardH - 1}" rx="11" fill="${bg}" stroke="${border}"/>
+    <rect x="${x + 0.5}" y="${y + 0.5}" width="${cardW - 1}" height="${cardH - 1}" rx="12" fill="${bg}" stroke="${border}"/>
     <text x="${x + 18}" y="${y + 28}" font-family="ui-monospace, monospace" font-size="13" font-weight="700" fill="${crimson}">${escapeXml(proj.name)}</text>
     <text x="${x + cardW - 18}" y="${y + 27}" text-anchor="end" font-family="ui-monospace, monospace" font-size="10.5" fill="${textMuted}">${escapeXml(proj.visibility)} · <tspan fill="${textMain}">${escapeXml(proj.metricBadge)}</tspan></text>
     <text x="${x + 18}" y="${y + 53}" font-family="ui-sans-serif, system-ui, sans-serif" font-size="11.5" fill="${textSub}">${escapeXml(descLines[0] ?? '')}</text>
@@ -628,74 +685,79 @@ export function generateProjectsSvg(profile: ProfileData, isDark = true): string
     .join('');
 
   return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 ${totalH}" width="860" height="${totalH}" role="img" aria-label="Key Projects">
+  ${glassOrbDefs('p', isDark)}
   <style>
     .p-sq { transform-box: fill-box; transform-origin: center; animation: miniPulse 2.4s ease-in-out infinite; }
     @keyframes miniPulse {
-      0%, 100% { opacity: 0.35; transform: scale(1); }
+      0%, 100% { opacity: 0.4; transform: scale(1); }
       50% { opacity: 1; transform: scale(1.22); }
     }
   </style>
-  <text x="4" y="18" font-family="ui-monospace, monospace" font-size="12" font-weight="700" fill="${textMain}">projects</text>
-  <text x="72" y="18" font-family="ui-monospace, monospace" font-size="11" fill="${textMuted}">gh repo list --pinned (${profile.projects.length})</text>
+  ${glassCanvasRects(860, totalH, 'p', isDark)}
+  <text x="16" y="22" font-family="ui-monospace, monospace" font-size="12" font-weight="700" fill="${textMain}">projects</text>
+  <text x="84" y="22" font-family="ui-monospace, monospace" font-size="11" fill="${textMuted}">gh repo list --pinned (${profile.projects.length})</text>
   ${cardsMarkup}
 </svg>`;
 }
 
 // 7. SOCIAL BUTTONS + ANIMATED TERMINAL FOOTER SVG
 export function generateFooterSvg(profile: ProfileData, isDark = true): string {
-  const bg = isDark ? '#080b10' : '#f6f8fa';
-  const border = isDark ? '#21262d' : '#d0d7de';
-  const textMain = isDark ? '#e6edf3' : '#1f2328';
-  const textMuted = isDark ? '#7d8590' : '#57606a';
-  const crimson = isDark ? '#ff4757' : '#cf222e';
+  const bg = isDark ? 'rgba(255,255,255,0.08)' : 'rgba(255,255,255,0.16)';
+  const border = isDark ? 'rgba(255,255,255,0.22)' : 'rgba(255,255,255,0.38)';
+  const textMain = '#ffffff';
+  const textMuted = 'rgba(255,255,255,0.78)';
+  const crimson = '#ffe0a3';
 
   const socials = [
-    { label: 'GitHub', dot: textMain },
-    { label: 'LinkedIn', dot: '#58a6ff' },
+    { label: 'GitHub', dot: '#ffffff' },
+    { label: 'LinkedIn', dot: '#93c5fd' },
     { label: 'LeetCode', dot: crimson },
-    { label: 'Email', dot: crimson },
+    { label: 'Email', dot: '#ffb38a' },
   ];
 
-  const btnW = 204;
+  const btnW = 198;
   const gap = 14;
+  const ox = 13;
   const btnsMarkup = socials
     .map((s, idx) => {
-      const x = idx * (btnW + gap);
+      const x = ox + idx * (btnW + gap);
       const delay = (idx * 0.85).toFixed(2);
       return `
   <g>
-    <rect class="btn-glow" style="animation-delay:-${delay}s" x="${x + 0.5}" y="0.5" width="${btnW - 1}" height="42" rx="10" fill="${bg}" stroke="${border}"/>
-    <circle cx="${x + 68}" cy="21.5" r="4" fill="${s.dot}"/>
-    <text x="${x + 82}" y="25.5" font-family="ui-monospace, monospace" font-size="12" font-weight="600" fill="${textMain}">${s.label}</text>
+    <rect class="btn-glow" style="animation-delay:-${delay}s" x="${x + 0.5}" y="12.5" width="${btnW - 1}" height="40" rx="12" fill="${bg}" stroke="${border}"/>
+    <circle cx="${x + 65}" cy="32.5" r="4" fill="${s.dot}"/>
+    <text x="${x + 79}" y="36.5" font-family="ui-monospace, monospace" font-size="12" font-weight="600" fill="${textMain}">${s.label}</text>
   </g>`;
     })
     .join('');
 
-  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 124" width="860" height="124" role="img" aria-label="Contact and Terminal">
+  return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 144" width="860" height="144" role="img" aria-label="Contact and Terminal">
+  ${glassOrbDefs('f', isDark)}
+  <clipPath id="fTypeClip">
+    <rect x="50" y="72" width="166" height="24">
+      <animate attributeName="width" values="0;166;166;0" keyTimes="0;0.45;0.88;1" dur="4.6s" repeatCount="indefinite"/>
+    </rect>
+  </clipPath>
   <style>
     .blink { animation: cur 1s steps(1, end) infinite; }
-    .type-cover { animation: typeSlide 4.6s steps(20, end) infinite; }
     .btn-glow { animation: btnPulse 3.6s ease-in-out infinite; }
     @keyframes cur { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
-    @keyframes typeSlide {
-      0% { transform: translateX(0px); }
-      45%, 88% { transform: translateX(160px); }
-      100% { transform: translateX(0px); }
-    }
     @keyframes btnPulse {
       0%, 70%, 100% { stroke: ${border}; }
       25% { stroke: ${crimson}; }
     }
   </style>
+  ${glassCanvasRects(860, 144, 'f', isDark)}
   ${btnsMarkup}
-  <rect x="0.5" y="56.5" width="859" height="66" rx="10" fill="${bg}" stroke="${border}"/>
-  <text x="20" y="83" font-family="ui-monospace, monospace" font-size="13" font-weight="700" fill="${crimson}">$</text>
-  <text x="38" y="83" font-family="ui-monospace, monospace" font-size="13" fill="${textMain}">git push origin main</text>
-  <g class="type-cover">
-    <rect x="38" y="66" width="184" height="22" fill="${bg}"/>
-    <rect class="blink" x="40" y="70" width="7" height="14" fill="${crimson}"/>
+  <rect x="13" y="64" width="834" height="66" rx="12" fill="${bg}" stroke="${border}"/>
+  <text x="32" y="90" font-family="ui-monospace, monospace" font-size="13" font-weight="700" fill="${crimson}">$</text>
+  <g clip-path="url(#fTypeClip)">
+    <text x="50" y="90" font-family="ui-monospace, monospace" font-size="13" fill="${textMain}">git push origin main</text>
   </g>
-  <text x="20" y="106" font-family="ui-monospace, monospace" font-size="11" fill="${textMuted}">${escapeXml(profile.email)} · ${escapeXml(profile.phone)} · ${escapeXml(profile.location)} · Seeking full-time SDE roles</text>
+  <rect class="blink" x="52" y="77" width="7" height="14" fill="${crimson}">
+    <animate attributeName="x" values="52;214;214;52" keyTimes="0;0.45;0.88;1" dur="4.6s" repeatCount="indefinite"/>
+  </rect>
+  <text x="32" y="114" font-family="ui-monospace, monospace" font-size="11" fill="${textMuted}">${escapeXml(profile.email)} · ${escapeXml(profile.phone)} · ${escapeXml(profile.location)} · Seeking full-time SDE roles</text>
 </svg>`;
 }
 

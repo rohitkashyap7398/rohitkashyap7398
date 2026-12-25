@@ -136,25 +136,25 @@ export const ExportGitHubModal: React.FC<ExportGitHubModalProps> = ({
       role="dialog"
       aria-modal="true"
       aria-labelledby="export-modal-title"
-      className="fixed inset-0 z-50 flex items-center justify-center bg-black/70 p-4 backdrop-blur-xs"
+      className="fixed inset-0 z-50 flex items-center justify-center bg-black/45 p-4 backdrop-blur-sm"
       onClick={onClose}
     >
       <div
-        className="max-h-[90vh] w-full max-w-2xl overflow-y-auto rounded-xl border border-[#d0d7de] bg-white p-6 shadow-2xl dark:border-[#30363d] dark:bg-[#0d1117]"
+        className="glass-modal max-h-[90vh] w-full max-w-2xl overflow-y-auto rounded-2xl p-6 text-white"
         onClick={(e) => e.stopPropagation()}
       >
-        <div className="flex items-start justify-between gap-4 border-b border-[#d0d7de] pb-4 dark:border-[#21262d]">
+        <div className="flex items-start justify-between gap-4 border-b border-white/20 pb-4">
           <div>
             <h2
               id="export-modal-title"
-              className="text-base font-bold text-[#1f2328] dark:text-[#f0f6fc]"
+              className="text-base font-bold text-white"
             >
               Add to Your GitHub Profile README
             </h2>
-            <p className="mt-1 text-xs text-[#57606a] dark:text-[#8b949e]">
-              All 8 continuously animated SVG files are saved inside{' '}
-              <code className="font-mono text-[#1f2328] dark:text-[#e6edf3]">assets/</code> and{' '}
-              <code className="font-mono text-[#1f2328] dark:text-[#e6edf3]">README.md</code> is in
+            <p className="mt-1 text-xs text-white/75">
+              All 8 continuously animated glass SVG files are saved inside{' '}
+              <code className="font-mono text-white">assets/</code> and{' '}
+              <code className="font-mono text-white">README.md</code> is in
               the project root. You can also download or copy each file code right here.
             </p>
           </div>
@@ -162,32 +162,33 @@ export const ExportGitHubModal: React.FC<ExportGitHubModalProps> = ({
             type="button"
             aria-label="Close export modal"
             onClick={onClose}
-            className="rounded-lg p-1.5 text-[#57606a] transition-colors hover:bg-[#eaeef2] dark:text-[#8b949e] dark:hover:bg-[#21262d]"
+            className="rounded-full p-1.5 text-white/75 transition-colors hover:bg-white/15 hover:text-white"
           >
             <X className="h-4 w-4" />
           </button>
         </div>
 
-        <div className="mt-5 space-y-4 text-xs text-[#1f2328] dark:text-[#e6edf3]">
-          <div className="rounded-lg border border-[#d0d7de] bg-[#f6f8fa] p-4 dark:border-[#21262d] dark:bg-[#080b10]">
+        <div className="mt-5 space-y-4 text-xs text-white">
+          <div className="glass-tile rounded-xl p-4">
             <div className="flex flex-wrap items-center justify-between gap-2">
-              <span className="font-mono font-semibold text-[#cf222e] dark:text-[#ff4757]">
+              <span className="font-mono font-semibold text-[#ffe0a3]">
                 Step 1 · Add all 8 Animated SVGs inside assets/
               </span>
               <a
                 href={uploadAssetsUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center gap-1 font-mono text-[11px] font-medium text-[#57606a] hover:text-[#cf222e] hover:underline dark:text-[#9ea7b3] dark:hover:text-[#ff4757]"
+                className="inline-flex items-center gap-1 font-mono text-[11px] font-medium text-white/80 hover:text-white hover:underline"
               >
                 Open Upload Page
                 <ExternalLink className="h-3 w-3" />
               </a>
             </div>
-            <p className="mt-1 text-[#57606a] dark:text-[#9ea7b3]">
+            <p className="mt-1 text-white/75">
               If your browser blocks downloads inside the preview, click{' '}
-              <strong>Copy Code</strong> and use <strong>Create on GitHub</strong> to paste directly into{' '}
-              <code className="rounded bg-black/10 px-1.5 py-0.5 font-mono dark:bg-white/10">
+              <strong className="text-white">Copy Code</strong> and use{' '}
+              <strong className="text-white">Create on GitHub</strong> to paste directly into{' '}
+              <code className="rounded bg-white/15 px-1.5 py-0.5 font-mono text-white">
                 assets/
               </code>
               .
@@ -201,13 +202,13 @@ export const ExportGitHubModal: React.FC<ExportGitHubModalProps> = ({
                 return (
                   <div
                     key={asset.key}
-                    className="flex flex-wrap items-center justify-between gap-2 rounded-lg border border-[#d0d7de] bg-white px-3 py-2 dark:border-[#21262d] dark:bg-[#0d1117]"
+                    className="flex flex-wrap items-center justify-between gap-2 rounded-xl border border-white/20 bg-white/[0.08] px-3 py-2"
                   >
                     <div className="min-w-0">
-                      <div className="font-mono text-[11px] font-semibold text-[#1f2328] dark:text-[#e6edf3]">
+                      <div className="font-mono text-[11px] font-semibold text-white">
                         assets/{asset.filename}
                       </div>
-                      <div className="text-[11px] text-[#57606a] dark:text-[#8b949e]">
+                      <div className="text-[11px] text-white/70">
                         {asset.label}
                       </div>
                     </div>
@@ -217,16 +218,16 @@ export const ExportGitHubModal: React.FC<ExportGitHubModalProps> = ({
                         type="button"
                         onClick={() => handleDownloadSvg(asset.key, asset.filename)}
                         disabled={downloading === asset.key}
-                        className="inline-flex items-center gap-1 rounded-md border border-[#d0d7de] bg-[#f6f8fa] px-2.5 py-1 font-mono text-[11px] font-medium text-[#1f2328] transition-colors hover:border-[#cf222e] dark:border-[#30363d] dark:bg-[#161b22] dark:text-[#e6edf3] dark:hover:border-[#ff3347]"
+                        className="glass-tile inline-flex items-center gap-1 rounded-full px-2.5 py-1 font-mono text-[11px] font-medium text-white transition-all hover:bg-white/20"
                       >
                         {downloadedKey === asset.key ? (
                           <>
-                            <Check className="h-3 w-3 text-[#cf222e] dark:text-[#ff4757]" />
+                            <Check className="h-3 w-3 text-[#ffe0a3]" />
                             Saved
                           </>
                         ) : (
                           <>
-                            <Download className="h-3 w-3 text-[#cf222e] dark:text-[#ff4757]" />
+                            <Download className="h-3 w-3 text-[#ffe0a3]" />
                             Download
                           </>
                         )}
@@ -236,11 +237,11 @@ export const ExportGitHubModal: React.FC<ExportGitHubModalProps> = ({
                         type="button"
                         onClick={() => handleCopySvg(asset.key)}
                         disabled={downloading === asset.key}
-                        className="inline-flex items-center gap-1 rounded-md border border-[#d0d7de] bg-[#f6f8fa] px-2.5 py-1 font-mono text-[11px] font-medium text-[#1f2328] transition-colors hover:border-[#cf222e] dark:border-[#30363d] dark:bg-[#161b22] dark:text-[#e6edf3] dark:hover:border-[#ff3347]"
+                        className="glass-tile inline-flex items-center gap-1 rounded-full px-2.5 py-1 font-mono text-[11px] font-medium text-white transition-all hover:bg-white/20"
                       >
                         {copiedKey === asset.key ? (
                           <>
-                            <Check className="h-3 w-3 text-[#cf222e] dark:text-[#ff4757]" />
+                            <Check className="h-3 w-3 text-[#ffe0a3]" />
                             Copied
                           </>
                         ) : (
@@ -255,7 +256,7 @@ export const ExportGitHubModal: React.FC<ExportGitHubModalProps> = ({
                         href={createAssetUrl}
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="inline-flex items-center gap-1 rounded-md bg-[#cf222e] px-2.5 py-1 font-mono text-[11px] font-semibold text-white transition-colors hover:bg-[#a61624] dark:bg-[#ff3347] dark:hover:bg-[#dc1e30]"
+                        className="inline-flex items-center gap-1 rounded-full border border-white/40 bg-gradient-to-r from-[#ff6b1a] to-[#c92a2a] px-2.5 py-1 font-mono text-[11px] font-semibold text-white transition-all hover:brightness-110"
                       >
                         GitHub
                         <ExternalLink className="h-3 w-3" />
@@ -267,20 +268,20 @@ export const ExportGitHubModal: React.FC<ExportGitHubModalProps> = ({
             </div>
           </div>
 
-          <div className="rounded-lg border border-[#d0d7de] bg-[#f6f8fa] p-4 dark:border-[#21262d] dark:bg-[#080b10]">
+          <div className="glass-tile rounded-xl p-4">
             <div className="flex flex-wrap items-center justify-between gap-2">
-              <span className="font-mono font-semibold text-[#cf222e] dark:text-[#ff4757]">
+              <span className="font-mono font-semibold text-[#ffe0a3]">
                 Step 2 · Create README.md &amp; Commit
               </span>
               <div className="flex flex-wrap items-center gap-2">
                 <button
                   type="button"
                   onClick={handleDownloadReadme}
-                  className="inline-flex items-center gap-1.5 rounded-lg border border-[#d0d7de] bg-white px-3 py-1.5 font-mono text-[11px] font-medium text-[#1f2328] transition-colors hover:border-[#cf222e] dark:border-[#30363d] dark:bg-[#161b22] dark:text-[#e6edf3] dark:hover:border-[#ff3347]"
+                  className="glass-tile inline-flex items-center gap-1.5 rounded-full px-3 py-1.5 font-mono text-[11px] font-medium text-white transition-all hover:bg-white/20"
                 >
                   {downloadedKey === 'readme' ? (
                     <>
-                      <Check className="h-3.5 w-3.5 text-[#cf222e] dark:text-[#ff4757]" />
+                      <Check className="h-3.5 w-3.5 text-[#ffe0a3]" />
                       Saved
                     </>
                   ) : (
@@ -293,7 +294,7 @@ export const ExportGitHubModal: React.FC<ExportGitHubModalProps> = ({
                 <button
                   type="button"
                   onClick={handleCopyMarkdown}
-                  className="inline-flex items-center gap-1.5 rounded-lg bg-[#cf222e] px-3 py-1.5 font-mono text-[11px] font-semibold text-white transition-colors hover:bg-[#a61624] dark:bg-[#ff3347] dark:hover:bg-[#dc1e30]"
+                  className="inline-flex items-center gap-1.5 rounded-full border border-white/40 bg-gradient-to-r from-[#ff6b1a] to-[#c92a2a] px-3 py-1.5 font-mono text-[11px] font-semibold text-white transition-all hover:brightness-110"
                 >
                   {copiedKey === 'readme' ? (
                     <>
@@ -310,19 +311,19 @@ export const ExportGitHubModal: React.FC<ExportGitHubModalProps> = ({
               </div>
             </div>
 
-            <pre className="mt-3 max-h-48 overflow-auto rounded-lg border border-[#d0d7de] bg-white p-3 font-mono text-[11px] leading-relaxed text-[#1f2328] dark:border-[#21262d] dark:bg-[#0d1117] dark:text-[#9ea7b3]">
+            <pre className="mt-3 max-h-48 overflow-auto rounded-xl border border-white/20 bg-black/25 p-3 font-mono text-[11px] leading-relaxed text-white/85">
               {readmeText}
             </pre>
           </div>
         </div>
 
-        <div className="mt-4 flex flex-wrap items-center justify-between gap-3 border-t border-[#d0d7de] pt-4 text-xs text-[#57606a] dark:border-[#21262d] dark:text-[#8b949e]">
+        <div className="mt-4 flex flex-wrap items-center justify-between gap-3 border-t border-white/20 pt-4 text-xs text-white/75">
           <span>GitHub profile shows README.md automatically once committed to main.</span>
           <a
             href={createReadmeUrl}
             target="_blank"
             rel="noopener noreferrer"
-            className="inline-flex items-center gap-1 font-mono font-semibold text-[#cf222e] hover:underline dark:text-[#ff4757]"
+            className="inline-flex items-center gap-1 font-mono font-semibold text-[#ffe0a3] hover:underline"
           >
             Create README.md on GitHub
             <ExternalLink className="h-3.5 w-3.5" />

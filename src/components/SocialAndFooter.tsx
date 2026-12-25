@@ -65,22 +65,22 @@ export const SocialAndFooter: React.FC<SocialAndFooterProps> = ({
     {
       label: 'GitHub',
       href: socials.github,
-      icon: <Github className="h-4 w-4 text-[#1f2328] transition-transform duration-150 group-hover:scale-110 dark:text-[#e6edf3]" />,
+      icon: <Github className="h-4 w-4 text-white transition-transform duration-150 group-hover:scale-110" />,
     },
     {
       label: 'LinkedIn',
       href: socials.linkedin,
-      icon: <Linkedin className="h-4 w-4 text-[#0a66c2] transition-transform duration-150 group-hover:scale-110 dark:text-[#58a6ff]" />,
+      icon: <Linkedin className="h-4 w-4 text-[#93c5fd] transition-transform duration-150 group-hover:scale-110" />,
     },
     {
       label: 'LeetCode',
       href: socials.leetcode,
-      icon: <Code2 className="h-4 w-4 text-[#cf222e] transition-transform duration-150 group-hover:scale-110 dark:text-[#ff4757]" />,
+      icon: <Code2 className="h-4 w-4 text-[#ffd18a] transition-transform duration-150 group-hover:scale-110" />,
     },
     {
       label: 'Email',
       href: socials.email,
-      icon: <Mail className="h-4 w-4 text-[#cf222e] transition-transform duration-150 group-hover:scale-110 dark:text-[#ff4757]" />,
+      icon: <Mail className="h-4 w-4 text-[#ffb38a] transition-transform duration-150 group-hover:scale-110" />,
     },
   ];
 
@@ -96,34 +96,34 @@ export const SocialAndFooter: React.FC<SocialAndFooterProps> = ({
             href={item.href}
             target={item.label === 'Email' ? undefined : '_blank'}
             rel={item.label === 'Email' ? undefined : 'noopener noreferrer'}
-            className={`group flex items-center justify-center gap-2.5 rounded-xl border border-[#d0d7de] bg-[#f6f8fa] px-4 py-3 font-mono text-xs font-medium text-[#1f2328] transition-all duration-150 hover:-translate-y-0.5 hover:border-[#cf222e]/60 hover:bg-white hover:shadow-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#ff3347] dark:border-[#21262d] dark:bg-[#080b10] dark:text-[#e6edf3] dark:hover:border-[#ff3347]/55 dark:hover:bg-[#0d1117] ${
+            className={`glass-card group flex items-center justify-center gap-2.5 rounded-2xl px-4 py-3 font-mono text-xs font-medium text-white transition-all duration-150 hover:-translate-y-0.5 hover:!border-white/55 hover:brightness-110 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white/70 ${
               isVisible ? 'animate-tile-reveal' : 'opacity-0'
             }`}
             style={{ animationDelay: `${idx * 85}ms` }}
           >
             {item.icon}
-            <span className="whitespace-nowrap">{item.label}</span>
+            <span className="glass-text-shadow whitespace-nowrap">{item.label}</span>
           </a>
         ))}
       </div>
 
       <div
-        className={`rounded-xl border border-[#d0d7de] bg-[#f6f8fa] px-5 py-4 font-mono text-xs dark:border-[#21262d] dark:bg-[#080b10] ${
+        className={`glass-card rounded-2xl px-5 py-4 font-mono text-xs ${
           isVisible ? 'animate-tile-reveal' : 'opacity-0'
         }`}
         style={{ animationDelay: '240ms' }}
       >
-        <div className="flex items-center gap-2 text-[#1f2328] dark:text-[#e6edf3]">
-          <Terminal className="h-3.5 w-3.5 shrink-0 text-[#cf222e] dark:text-[#ff3347]" />
-          <span className="text-[#cf222e] dark:text-[#ff4757]">$</span>
+        <div className="flex items-center gap-2 text-white">
+          <Terminal className="h-3.5 w-3.5 shrink-0 text-[#ffd18a]" />
+          <span className="text-[#ffd18a]">$</span>
           <span>{COMMAND_TEXT.slice(0, typedLength)}</span>
           <span
             aria-hidden="true"
-            className="animate-cursor-blink inline-block h-3.5 w-[7px] bg-[#cf222e] dark:bg-[#ff4757]"
+            className="animate-cursor-blink inline-block h-3.5 w-[7px] bg-[#ffd18a]"
           />
         </div>
         <div
-          className={`mt-1.5 text-[11px] text-[#57606a] transition-opacity duration-300 dark:text-[#7d8590] ${
+          className={`mt-1.5 text-[11px] text-white/75 transition-opacity duration-300 ${
             typedLength >= COMMAND_TEXT.length ? 'opacity-100' : 'opacity-0'
           }`}
         >

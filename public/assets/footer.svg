@@ -1,46 +1,72 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 124" width="860" height="124" role="img" aria-label="Contact and Terminal">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 144" width="860" height="144" role="img" aria-label="Contact and Terminal">
+  <defs>
+    <radialGradient id="fO1" cx="56%" cy="28%" r="48%">
+      <stop offset="0%" stop-color="rgba(255,148,24,0.90)"/>
+      <stop offset="48%" stop-color="rgba(226,62,18,0.45)"/>
+      <stop offset="100%" stop-color="#b2acb7" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="fO2" cx="24%" cy="76%" r="52%">
+      <stop offset="0%" stop-color="rgba(48,12,16,0.88)"/>
+      <stop offset="46%" stop-color="rgba(150,26,24,0.76)"/>
+      <stop offset="100%" stop-color="#b2acb7" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="fO3" cx="82%" cy="78%" r="48%">
+      <stop offset="0%" stop-color="rgba(154,88,110,0.82)"/>
+      <stop offset="100%" stop-color="#b2acb7" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="fGL" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="rgba(255,255,255,0.24)"/>
+      <stop offset="55%" stop-color="rgba(255,255,255,0.10)"/>
+      <stop offset="100%" stop-color="rgba(255,255,255,0.18)"/>
+    </linearGradient>
+  </defs>
+  <clipPath id="fTypeClip">
+    <rect x="50" y="72" width="166" height="24">
+      <animate attributeName="width" values="0;166;166;0" keyTimes="0;0.45;0.88;1" dur="4.6s" repeatCount="indefinite"/>
+    </rect>
+  </clipPath>
   <style>
     .blink { animation: cur 1s steps(1, end) infinite; }
-    .type-cover { animation: typeSlide 4.6s steps(20, end) infinite; }
     .btn-glow { animation: btnPulse 3.6s ease-in-out infinite; }
     @keyframes cur { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
-    @keyframes typeSlide {
-      0% { transform: translateX(0px); }
-      45%, 88% { transform: translateX(160px); }
-      100% { transform: translateX(0px); }
-    }
     @keyframes btnPulse {
-      0%, 70%, 100% { stroke: #21262d; }
-      25% { stroke: #ff4757; }
+      0%, 70%, 100% { stroke: rgba(255,255,255,0.38); }
+      25% { stroke: #ffe0a3; }
     }
   </style>
+  <rect width="860" height="144" rx="16" fill="#b2acb7"/>
+  <rect width="860" height="144" rx="16" fill="url(#fO1)"/>
+  <rect width="860" height="144" rx="16" fill="url(#fO2)"/>
+  <rect width="860" height="144" rx="16" fill="url(#fO3)"/>
+  <rect x="0.75" y="0.75" width="858.5" height="142.5" rx="15.5" fill="url(#fGL)" stroke="rgba(255,255,255,0.40)" stroke-width="1.2"/>
   
   <g>
-    <rect class="btn-glow" style="animation-delay:-0.00s" x="0.5" y="0.5" width="203" height="42" rx="10" fill="#080b10" stroke="#21262d"/>
-    <circle cx="68" cy="21.5" r="4" fill="#e6edf3"/>
-    <text x="82" y="25.5" font-family="ui-monospace, monospace" font-size="12" font-weight="600" fill="#e6edf3">GitHub</text>
+    <rect class="btn-glow" style="animation-delay:-0.00s" x="13.5" y="12.5" width="197" height="40" rx="12" fill="rgba(255,255,255,0.16)" stroke="rgba(255,255,255,0.38)"/>
+    <circle cx="78" cy="32.5" r="4" fill="#ffffff"/>
+    <text x="92" y="36.5" font-family="ui-monospace, monospace" font-size="12" font-weight="600" fill="#ffffff">GitHub</text>
   </g>
   <g>
-    <rect class="btn-glow" style="animation-delay:-0.85s" x="218.5" y="0.5" width="203" height="42" rx="10" fill="#080b10" stroke="#21262d"/>
-    <circle cx="286" cy="21.5" r="4" fill="#58a6ff"/>
-    <text x="300" y="25.5" font-family="ui-monospace, monospace" font-size="12" font-weight="600" fill="#e6edf3">LinkedIn</text>
+    <rect class="btn-glow" style="animation-delay:-0.85s" x="225.5" y="12.5" width="197" height="40" rx="12" fill="rgba(255,255,255,0.16)" stroke="rgba(255,255,255,0.38)"/>
+    <circle cx="290" cy="32.5" r="4" fill="#93c5fd"/>
+    <text x="304" y="36.5" font-family="ui-monospace, monospace" font-size="12" font-weight="600" fill="#ffffff">LinkedIn</text>
   </g>
   <g>
-    <rect class="btn-glow" style="animation-delay:-1.70s" x="436.5" y="0.5" width="203" height="42" rx="10" fill="#080b10" stroke="#21262d"/>
-    <circle cx="504" cy="21.5" r="4" fill="#ff4757"/>
-    <text x="518" y="25.5" font-family="ui-monospace, monospace" font-size="12" font-weight="600" fill="#e6edf3">LeetCode</text>
+    <rect class="btn-glow" style="animation-delay:-1.70s" x="437.5" y="12.5" width="197" height="40" rx="12" fill="rgba(255,255,255,0.16)" stroke="rgba(255,255,255,0.38)"/>
+    <circle cx="502" cy="32.5" r="4" fill="#ffe0a3"/>
+    <text x="516" y="36.5" font-family="ui-monospace, monospace" font-size="12" font-weight="600" fill="#ffffff">LeetCode</text>
   </g>
   <g>
-    <rect class="btn-glow" style="animation-delay:-2.55s" x="654.5" y="0.5" width="203" height="42" rx="10" fill="#080b10" stroke="#21262d"/>
-    <circle cx="722" cy="21.5" r="4" fill="#ff4757"/>
-    <text x="736" y="25.5" font-family="ui-monospace, monospace" font-size="12" font-weight="600" fill="#e6edf3">Email</text>
+    <rect class="btn-glow" style="animation-delay:-2.55s" x="649.5" y="12.5" width="197" height="40" rx="12" fill="rgba(255,255,255,0.16)" stroke="rgba(255,255,255,0.38)"/>
+    <circle cx="714" cy="32.5" r="4" fill="#ffb38a"/>
+    <text x="728" y="36.5" font-family="ui-monospace, monospace" font-size="12" font-weight="600" fill="#ffffff">Email</text>
   </g>
-  <rect x="0.5" y="56.5" width="859" height="66" rx="10" fill="#080b10" stroke="#21262d"/>
-  <text x="20" y="83" font-family="ui-monospace, monospace" font-size="13" font-weight="700" fill="#ff4757">$</text>
-  <text x="38" y="83" font-family="ui-monospace, monospace" font-size="13" fill="#e6edf3">git push origin main</text>
-  <g class="type-cover">
-    <rect x="38" y="66" width="184" height="22" fill="#080b10"/>
-    <rect class="blink" x="40" y="70" width="7" height="14" fill="#ff4757"/>
+  <rect x="13" y="64" width="834" height="66" rx="12" fill="rgba(255,255,255,0.16)" stroke="rgba(255,255,255,0.38)"/>
+  <text x="32" y="90" font-family="ui-monospace, monospace" font-size="13" font-weight="700" fill="#ffe0a3">$</text>
+  <g clip-path="url(#fTypeClip)">
+    <text x="50" y="90" font-family="ui-monospace, monospace" font-size="13" fill="#ffffff">git push origin main</text>
   </g>
-  <text x="20" y="106" font-family="ui-monospace, monospace" font-size="11" fill="#7d8590">rohitkashyap7398@gmail.com · +91-7398839769 · Lucknow, UP · Seeking full-time SDE roles</text>
+  <rect class="blink" x="52" y="77" width="7" height="14" fill="#ffe0a3">
+    <animate attributeName="x" values="52;214;214;52" keyTimes="0;0.45;0.88;1" dur="4.6s" repeatCount="indefinite"/>
+  </rect>
+  <text x="32" y="114" font-family="ui-monospace, monospace" font-size="11" fill="rgba(255,255,255,0.78)">rohitkashyap7398@gmail.com · +91-7398839769 · Lucknow, UP · Seeking full-time SDE roles</text>
 </svg>

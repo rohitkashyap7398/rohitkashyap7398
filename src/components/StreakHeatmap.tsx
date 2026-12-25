@@ -12,8 +12,20 @@ interface StreakHeatmapProps {
   isDark: boolean;
 }
 
-const DARK_HEATMAP = ['#151922', '#460b12', '#7a111c', '#bc1828', '#ff3347'];
-const LIGHT_HEATMAP = ['#ebedf0', '#ffccd1', '#ff8a96', '#e02c3d', '#a60f1c'];
+const DARK_HEATMAP = [
+  'rgba(255, 255, 255, 0.08)',
+  'rgba(128, 22, 28, 0.65)',
+  'rgba(186, 36, 24, 0.80)',
+  'rgba(242, 92, 28, 0.92)',
+  '#ffdf9e',
+];
+const LIGHT_HEATMAP = [
+  'rgba(255, 255, 255, 0.16)',
+  'rgba(96, 16, 22, 0.58)',
+  'rgba(164, 28, 24, 0.80)',
+  'rgba(232, 82, 24, 0.92)',
+  '#ffffff',
+];
 
 export const StreakHeatmap: React.FC<StreakHeatmapProps> = ({
   leetcodeSolved,
@@ -103,20 +115,20 @@ export const StreakHeatmap: React.FC<StreakHeatmapProps> = ({
     <section ref={ref} aria-label="DSA and Activity Streak">
       <div className="mb-2.5 flex items-center justify-between px-1">
         <div className="flex items-center gap-2">
-          <Flame className="h-4 w-4 text-[#cf222e] dark:text-[#ff3347]" />
-          <h2 className="text-sm font-semibold tracking-tight text-[#1f2328] dark:text-[#e6edf3]">
+          <Flame className="h-4 w-4 text-[#ffd18a]" />
+          <h2 className="glass-text-shadow text-sm font-semibold tracking-tight text-white">
             streak
           </h2>
         </div>
 
-        <span className="min-h-[16px] font-mono text-[11px] text-[#57606a] dark:text-[#7d8590]">
+        <span className="min-h-[16px] font-mono text-[11px] text-white/75">
           {hoveredCell
             ? `${hoveredCell.count} contributions · ${hoveredCell.dateLabel}`
             : 'Click any square to ripple'}
         </span>
       </div>
 
-      <div className="rounded-xl border border-[#d0d7de] bg-[#f6f8fa] p-5 dark:border-[#21262d] dark:bg-[#080b10]">
+      <div className="glass-card rounded-2xl p-5">
         <div className="flex flex-col gap-6 lg:flex-row lg:items-center lg:justify-between">
           <div className="min-w-0 flex-1 overflow-x-auto pb-1">
             <div
@@ -176,30 +188,30 @@ export const StreakHeatmap: React.FC<StreakHeatmapProps> = ({
             </div>
           </div>
 
-          <div className="flex shrink-0 flex-row justify-between gap-4 border-t border-[#d0d7de] pt-4 dark:border-[#21262d] lg:w-[175px] lg:flex-col lg:border-l lg:border-t-0 lg:pl-6 lg:pt-0">
+          <div className="flex shrink-0 flex-row justify-between gap-4 border-t border-white/20 pt-4 lg:w-[175px] lg:flex-col lg:border-l lg:border-t-0 lg:pl-6 lg:pt-0">
             <div>
-              <div className="font-mono text-xl font-bold tabular-nums text-[#1f2328] dark:text-[#f0f6fc] sm:text-2xl">
+              <div className="glass-text-shadow font-mono text-xl font-bold tabular-nums text-white sm:text-2xl">
                 {animatedLeetcode}+
               </div>
-              <div className="font-mono text-[11px] text-[#57606a] dark:text-[#7d8590]">
+              <div className="font-mono text-[11px] text-white/75">
                 leetcode solved
               </div>
             </div>
 
             <div>
-              <div className="font-mono text-lg font-bold tabular-nums text-[#cf222e] dark:text-[#ff4757]">
+              <div className="glass-text-shadow font-mono text-lg font-bold tabular-nums text-[#ffe0a3]">
                 {animatedProjects}+ apps
               </div>
-              <div className="font-mono text-[11px] text-[#57606a] dark:text-[#7d8590]">
+              <div className="font-mono text-[11px] text-white/75">
                 production projects
               </div>
             </div>
 
             <div>
-              <div className="font-mono text-lg font-bold tabular-nums text-[#1f2328] dark:text-[#f0f6fc]">
+              <div className="glass-text-shadow font-mono text-lg font-bold tabular-nums text-white">
                 {animatedApis}+ APIs
               </div>
-              <div className="font-mono text-[11px] text-[#57606a] dark:text-[#7d8590]">
+              <div className="font-mono text-[11px] text-white/75">
                 rest endpoints shipped
               </div>
             </div>

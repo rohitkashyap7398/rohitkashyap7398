@@ -131,14 +131,14 @@ const TechIcon: React.FC<{ id: string }> = ({ id }) => {
             fill="none"
             stroke="currentColor"
             strokeWidth="1.8"
-            className="text-[#1f2328] dark:text-white"
+            className="text-white"
           />
           <polygon
             points="11,10 20,13 13.5,20"
             fill="none"
             stroke="currentColor"
             strokeWidth="1.4"
-            className="text-[#1f2328] dark:text-white"
+            className="text-white"
           />
         </svg>
       );
@@ -247,20 +247,20 @@ export const TechStackGrid: React.FC<TechStackGridProps> = ({
   return (
     <section ref={ref} aria-label="Tech Stack">
       <div className="mb-2.5 flex items-center gap-2.5 px-1">
-        <FolderCode className="h-4 w-4 text-[#cf222e] dark:text-[#ff3347]" />
-        <h2 className="text-sm font-semibold tracking-tight text-[#1f2328] dark:text-[#e6edf3]">
+        <FolderCode className="h-4 w-4 text-[#ffd18a]" />
+        <h2 className="glass-text-shadow text-sm font-semibold tracking-tight text-white">
           stack
         </h2>
-        <span className="font-mono text-xs text-[#6e7781] dark:text-[#7d8590]">
+        <span className="font-mono text-xs text-white/70">
           ls ~/stack | wc -l
         </span>
-        <span className="font-mono text-xs font-semibold text-[#1f2328] dark:text-[#e6edf3]">
+        <span className="font-mono text-xs font-semibold text-[#ffe0a3]">
           {stack.length}
         </span>
       </div>
 
       <div
-        className="rounded-xl border border-[#d0d7de] bg-[#f6f8fa] p-4 dark:border-[#21262d] dark:bg-[#080b10]"
+        className="glass-card rounded-2xl p-4"
         onMouseEnter={() => {
           setIsHoveringGrid(true);
           setWaveIdx(null);
@@ -283,14 +283,14 @@ export const TechStackGrid: React.FC<TechStackGridProps> = ({
                 key={item.id}
                 type="button"
                 onClick={() => setSelectedId(isSelected ? null : item.id)}
-                className={`group relative flex flex-col items-center justify-center gap-2 overflow-hidden rounded-lg border px-2 py-3.5 text-center transition-all duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#ff3347] ${
+                className={`glass-tile group relative flex flex-col items-center justify-center gap-2 overflow-hidden rounded-xl px-2 py-3.5 text-center transition-all duration-200 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white/70 ${
                   isVisible ? 'animate-square-illuminate' : 'opacity-15'
                 } ${
                   isSelected
-                    ? 'border-[#cf222e] bg-[#cf222e]/10 dark:border-[#ff3347] dark:bg-[#ff3347]/10'
+                    ? '!border-white/70 !bg-white/25'
                     : isWaveLit
-                    ? '-translate-y-0.5 border-[#cf222e]/80 bg-white shadow-sm dark:border-[#ff3347]/80 dark:bg-[#131922]'
-                    : 'border-[#d0d7de]/80 bg-white hover:border-[#cf222e]/60 dark:border-[#1c2128] dark:bg-[#0d1117] dark:hover:border-[#ff3347]/50'
+                    ? '-translate-y-0.5 !border-white/60 !bg-white/22 shadow-md'
+                    : 'hover:!border-white/50 hover:!bg-white/18'
                 }`}
                 style={{ animationDelay: `${delay}ms` }}
               >
@@ -301,7 +301,7 @@ export const TechStackGrid: React.FC<TechStackGridProps> = ({
                 >
                   <TechIcon id={item.id} />
                 </div>
-                <span className="w-full truncate font-mono text-[11px] font-medium text-[#57606a] group-hover:text-[#1f2328] dark:text-[#8b949e] dark:group-hover:text-[#e6edf3]">
+                <span className="glass-text-shadow w-full truncate font-mono text-[11px] font-medium text-white/85 group-hover:text-white">
                   {item.name}
                 </span>
               </button>
@@ -310,7 +310,7 @@ export const TechStackGrid: React.FC<TechStackGridProps> = ({
         </div>
 
         <p
-          className={`mt-3 border-t border-[#d0d7de]/70 pt-2.5 font-mono text-[11px] text-[#57606a] transition-opacity duration-500 dark:border-[#21262d] dark:text-[#7d8590] ${
+          className={`mt-3 border-t border-white/20 pt-2.5 font-mono text-[11px] text-white/75 transition-opacity duration-500 ${
             isVisible ? 'opacity-100' : 'opacity-0'
           }`}
         >

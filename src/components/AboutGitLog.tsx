@@ -30,42 +30,42 @@ const NODE_METADATA: NodeLayout[] = [
     title: 'Sheryians Pvt. Ltd.',
     subtitle: 'Full Stack Dev Intern & UI/UX · Sep 2024 – Present',
     variant: 'crimson',
-    icon: <Briefcase className="h-4 w-4 text-[#cf222e] dark:text-[#ff4757]" />,
+    icon: <Briefcase className="h-4 w-4 text-[#ffd18a]" />,
   },
   {
     side: 'right',
     title: 'Digi{Coders} Tech',
     subtitle: 'Frontend Developer · Jan 2024 – Dec 2024',
     variant: 'dark',
-    icon: <Laptop className="h-4 w-4 text-[#cf222e] dark:text-[#ff4757]" />,
+    icon: <Laptop className="h-4 w-4 text-[#ffd18a]" />,
   },
   {
     side: 'left',
     title: '150+ LeetCode DSA',
     subtitle: 'Arrays · Trees · Recursion · Hashing',
     variant: 'crimson',
-    icon: <Code2 className="h-4 w-4 text-[#cf222e] dark:text-[#ff4757]" />,
+    icon: <Code2 className="h-4 w-4 text-[#ffd18a]" />,
   },
   {
     side: 'right',
     title: 'B.Tech CSE (2025)',
     subtitle: 'Diploma CS (2024) · B.Sc (2022)',
     variant: 'dark',
-    icon: <GraduationCap className="h-4 w-4 text-[#cf222e] dark:text-[#ff4757]" />,
+    icon: <GraduationCap className="h-4 w-4 text-[#ffd18a]" />,
   },
   {
     side: 'left',
     title: '4 Certifications',
     subtitle: 'Full Stack · MERN · Figma · GenAI',
     variant: 'crimson',
-    icon: <Award className="h-4 w-4 text-[#cf222e] dark:text-[#ff4757]" />,
+    icon: <Award className="h-4 w-4 text-[#ffd18a]" />,
   },
   {
     side: 'center',
     title: 'Ready for SDE Roles',
     subtitle: 'Lucknow, UP · 10+ Production Apps',
     variant: 'dark',
-    icon: <Rocket className="h-4 w-4 text-[#cf222e] dark:text-[#ff4757]" />,
+    icon: <Rocket className="h-4 w-4 text-[#ffd18a]" />,
   },
 ];
 
@@ -76,25 +76,25 @@ export const AboutGitLog: React.FC<AboutGitLogProps> = ({ logs, playKey }) => {
   return (
     <section ref={ref} aria-label="About Git Log">
       <div className="mb-2.5 flex items-center gap-2.5 px-1">
-        <GitCommitHorizontal className="h-4 w-4 text-[#cf222e] dark:text-[#ff3347]" />
-        <h2 className="text-sm font-semibold tracking-tight text-[#1f2328] dark:text-[#e6edf3]">
+        <GitCommitHorizontal className="h-4 w-4 text-[#ffd18a]" />
+        <h2 className="glass-text-shadow text-sm font-semibold tracking-tight text-white">
           about
         </h2>
-        <span className="font-mono text-xs text-[#6e7781] dark:text-[#7d8590]">
+        <span className="font-mono text-xs text-white/70">
           git log --graph
         </span>
       </div>
 
-      <div className="relative overflow-hidden rounded-xl border border-[#d0d7de] bg-[#f6f8fa] px-4 py-6 sm:px-8 sm:py-8 dark:border-[#21262d] dark:bg-[#080b10]">
+      <div className="glass-card relative overflow-hidden rounded-2xl px-4 py-6 sm:px-8 sm:py-8">
         {/* Editorial Top Header inside Card (inspired by reference layout) */}
         <div className="mb-6 text-center">
-          <div className="inline-flex items-center gap-2 font-mono text-xs tracking-wider text-[#57606a] dark:text-[#8b949e]">
-            <span className="rounded border border-[#cf222e]/50 px-2 py-0.5 font-semibold text-[#cf222e] dark:border-[#ff3347]/50 dark:text-[#ff4757]">
+          <div className="inline-flex items-center gap-2 font-mono text-xs tracking-wider text-white/80">
+            <span className="glass-tile rounded-md px-2 py-0.5 font-semibold text-[#ffe0a3]">
               360°
             </span>
             <span>JOURNEY &amp; TIMELINE OF</span>
           </div>
-          <h3 className="mt-1.5 text-xl font-bold tracking-tight text-[#cf222e] dark:text-[#ff3347] sm:text-2xl">
+          <h3 className="glass-text-shadow mt-1.5 text-xl font-bold tracking-tight text-white sm:text-2xl">
             EXPERIENCE &amp; GROWTH
           </h3>
         </div>
@@ -130,14 +130,14 @@ export const AboutGitLog: React.FC<AboutGitLogProps> = ({ logs, playKey }) => {
               strokeWidth="2.8"
               strokeLinecap="round"
               strokeDasharray="8 8"
-              className="animate-dash-flow text-[#cf222e] dark:text-[#ff3347]"
+              className="animate-dash-flow text-white/75"
             />
 
             {/* Paper-plane / sharp pointer tip at bottom of path */}
             <polygon
               points="324,644 352,622 336,618 331,606"
               fill="currentColor"
-              className="animate-gentle-float text-[#1f2328] dark:text-[#f0f6fc]"
+              className="animate-gentle-float text-white"
             />
           </svg>
 
@@ -162,8 +162,8 @@ export const AboutGitLog: React.FC<AboutGitLogProps> = ({ logs, playKey }) => {
 
               const buttonStyle =
                 meta.variant === 'crimson'
-                  ? 'bg-[#cf222e] text-white border-[#cf222e] hover:bg-[#b81b26] dark:bg-[#ff3347] dark:text-white dark:border-[#ff3347] dark:hover:bg-[#e62438]'
-                  : 'bg-[#1f2328] text-white border-[#1f2328] hover:bg-[#2d333b] dark:bg-[#161b22] dark:text-[#f0f6fc] dark:border-[#30363d] dark:hover:border-[#ff3347]/70';
+                  ? 'bg-gradient-to-br from-[#ff6b1a]/45 to-[#a61624]/45 text-white border-white/40 backdrop-blur-xl hover:from-[#ff6b1a]/60 hover:to-[#a61624]/60'
+                  : 'glass-tile text-white hover:bg-white/20';
 
               return (
                 <div
@@ -175,27 +175,27 @@ export const AboutGitLog: React.FC<AboutGitLogProps> = ({ logs, playKey }) => {
                 >
                   {/* Floating small visual emblem sitting on top of the node like the reference */}
                   <div
-                    className="animate-gentle-float mb-1.5 flex items-center gap-1.5 rounded-md border border-[#d0d7de] bg-white px-2 py-1 shadow-xs dark:border-[#21262d] dark:bg-[#0d1117]"
+                    className="glass-tile animate-gentle-float mb-1.5 flex items-center gap-1.5 rounded-md px-2.5 py-1 shadow-xs"
                     style={{ animationDelay: `${idx * 300}ms` }}
                   >
                     {meta.icon}
-                    <span className="font-mono text-[10px] font-semibold text-[#57606a] dark:text-[#8b949e]">
+                    <span className="font-mono text-[10px] font-semibold text-white/85">
                       {entry.hash}
                     </span>
                   </div>
 
-                  {/* Alternating Crimson / Obsidian Milestone Node */}
+                  {/* Alternating Translucent Warm / Clear Glass Milestone Node */}
                   <button
                     type="button"
                     onClick={() => setActiveIndex(idx)}
-                    className={`rounded-lg border px-5 py-2.5 text-center shadow-sm transition-transform duration-150 hover:scale-[1.03] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#ff3347] ${buttonStyle} ${
-                      isActive ? 'ring-2 ring-[#ff3347]/50 ring-offset-2 ring-offset-[#f6f8fa] dark:ring-offset-[#080b10]' : ''
+                    className={`rounded-xl border px-5 py-2.5 text-center shadow-lg transition-all duration-150 hover:scale-[1.03] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white/70 ${buttonStyle} ${
+                      isActive ? 'ring-2 ring-white/70' : ''
                     }`}
                   >
-                    <div className="text-xs font-semibold tracking-tight sm:text-[13px]">
+                    <div className="glass-text-shadow text-xs font-semibold tracking-tight sm:text-[13px]">
                       {meta.title}
                     </div>
-                    <div className="mt-0.5 font-mono text-[10px] opacity-85">
+                    <div className="mt-0.5 font-mono text-[10px] text-white/85">
                       {meta.subtitle}
                     </div>
                   </button>
@@ -208,7 +208,7 @@ export const AboutGitLog: React.FC<AboutGitLogProps> = ({ logs, playKey }) => {
         {/* Mobile Compact Dashed Timeline (< md) */}
         <div key={`mobile-gitlog-${playKey}`} className="relative pl-6 md:hidden">
           <div
-            className={`absolute bottom-3 left-[6px] top-3 w-0 border-l-2 border-dashed border-[#cf222e] dark:border-[#ff3347] ${
+            className={`absolute bottom-3 left-[6px] top-3 w-0 border-l-2 border-dashed border-white/60 ${
               isVisible ? 'animate-line-grow-y' : 'scale-y-0'
             }`}
           />
@@ -221,24 +221,24 @@ export const AboutGitLog: React.FC<AboutGitLogProps> = ({ logs, playKey }) => {
                   key={`${entry.hash}-${idx}`}
                   type="button"
                   onClick={() => setActiveIndex(idx)}
-                  className={`relative block w-full rounded-lg border px-4 py-2.5 text-left transition-colors ${
+                  className={`relative block w-full rounded-xl border px-4 py-2.5 text-left backdrop-blur-lg transition-colors ${
                     isVisible ? 'animate-tile-reveal' : 'opacity-0'
                   } ${
                     meta?.variant === 'crimson'
-                      ? 'border-[#cf222e] bg-[#cf222e] text-white dark:border-[#ff3347] dark:bg-[#ff3347]'
-                      : 'border-[#1f2328] bg-[#1f2328] text-white dark:border-[#30363d] dark:bg-[#161b22]'
-                  } ${isActive ? 'ring-2 ring-[#ff3347]/50' : ''}`}
+                      ? 'border-white/40 bg-gradient-to-r from-[#ff6b1a]/45 to-[#a61624]/45 text-white'
+                      : 'glass-tile text-white'
+                  } ${isActive ? 'ring-2 ring-white/70' : ''}`}
                   style={{ animationDelay: `${120 + idx * 100}ms` }}
                 >
                   <span
                     aria-hidden="true"
-                    className="absolute -left-[22px] top-3.5 h-2.5 w-2.5 rounded-full bg-[#cf222e] dark:bg-[#ff3347]"
+                    className="absolute -left-[22px] top-3.5 h-2.5 w-2.5 rounded-full bg-[#ffd18a]"
                   />
                   <div className="flex items-center justify-between gap-2">
                     <span className="text-xs font-semibold">{meta?.title ?? entry.hash}</span>
-                    <span className="font-mono text-[10px] opacity-80">{entry.hash}</span>
+                    <span className="font-mono text-[10px] text-white/80">{entry.hash}</span>
                   </div>
-                  <div className="mt-0.5 font-mono text-[10px] opacity-85">
+                  <div className="mt-0.5 font-mono text-[10px] text-white/85">
                     {meta?.subtitle}
                   </div>
                 </button>
@@ -249,17 +249,17 @@ export const AboutGitLog: React.FC<AboutGitLogProps> = ({ logs, playKey }) => {
 
         {/* Selected Commit Detail Readout (preserves 100% of resume details clearly) */}
         {logs[activeIndex] && (
-          <div className="mt-4 rounded-lg border border-[#d0d7de] bg-white px-4 py-3 dark:border-[#21262d] dark:bg-[#0d1117]">
+          <div className="glass-tile mt-4 rounded-xl px-4 py-3">
             <div className="flex flex-wrap items-baseline gap-x-2.5 gap-y-1 text-xs leading-relaxed">
-              <span className="font-mono font-semibold text-[#cf222e] dark:text-[#ff4757]">
+              <span className="font-mono font-semibold text-[#ffe0a3]">
                 {logs[activeIndex].hash}
               </span>
               {logs[activeIndex].branch && (
-                <span className="font-mono font-medium text-[#a61624] dark:text-[#ff6b78]">
+                <span className="font-mono font-medium text-[#ffb38a]">
                   {logs[activeIndex].branch}
                 </span>
               )}
-              <span className="text-[#1f2328] dark:text-[#d0d7de]">
+              <span className="text-white/90">
                 {logs[activeIndex].message}
               </span>
             </div>

@@ -1,4 +1,25 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 242" width="860" height="242" role="img" aria-label="Tech Stack">
+  <defs>
+    <radialGradient id="tO1" cx="56%" cy="28%" r="48%">
+      <stop offset="0%" stop-color="rgba(255,148,24,0.90)"/>
+      <stop offset="48%" stop-color="rgba(226,62,18,0.45)"/>
+      <stop offset="100%" stop-color="#b2acb7" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="tO2" cx="24%" cy="76%" r="52%">
+      <stop offset="0%" stop-color="rgba(48,12,16,0.88)"/>
+      <stop offset="46%" stop-color="rgba(150,26,24,0.76)"/>
+      <stop offset="100%" stop-color="#b2acb7" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="tO3" cx="82%" cy="78%" r="48%">
+      <stop offset="0%" stop-color="rgba(154,88,110,0.82)"/>
+      <stop offset="100%" stop-color="#b2acb7" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="tGL" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="rgba(255,255,255,0.24)"/>
+      <stop offset="55%" stop-color="rgba(255,255,255,0.10)"/>
+      <stop offset="100%" stop-color="rgba(255,255,255,0.18)"/>
+    </linearGradient>
+  </defs>
   <style>
     .tile { transform-box: fill-box; transform-origin: center; animation: tileWave 3.5s ease-in-out infinite; }
     @keyframes tileWave {
@@ -7,99 +28,103 @@
     }
     .tile-border { animation: borderWave 3.5s ease-in-out infinite; }
     @keyframes borderWave {
-      0%, 75%, 100% { stroke: #1c2128; }
-      14% { stroke: #ff3347; }
+      0%, 75%, 100% { stroke: rgba(255,255,255,0.34); }
+      14% { stroke: #ffe0a3; }
     }
   </style>
-  <rect x="0.5" y="0.5" width="859" height="241" rx="12" fill="#080b10" stroke="#21262d"/>
-  <text x="24" y="28" font-family="ui-monospace, monospace" font-size="12" font-weight="700" fill="#e6edf3">stack</text>
-  <text x="72" y="28" font-family="ui-monospace, monospace" font-size="11" fill="#8b949e">ls ~/stack | wc -l</text>
-  <text x="205" y="28" font-family="ui-monospace, monospace" font-size="11" font-weight="700" fill="#ff3347">14</text>
+  <rect width="860" height="242" rx="16" fill="#b2acb7"/>
+  <rect width="860" height="242" rx="16" fill="url(#tO1)"/>
+  <rect width="860" height="242" rx="16" fill="url(#tO2)"/>
+  <rect width="860" height="242" rx="16" fill="url(#tO3)"/>
+  <rect x="0.75" y="0.75" width="858.5" height="240.5" rx="15.5" fill="url(#tGL)" stroke="rgba(255,255,255,0.40)" stroke-width="1.2"/>
+  <text x="24" y="28" font-family="ui-monospace, monospace" font-size="12" font-weight="700" fill="#ffffff">stack</text>
+  <text x="72" y="28" font-family="ui-monospace, monospace" font-size="11" fill="rgba(255,255,255,0.84)">ls ~/stack | wc -l</text>
+  <text x="205" y="28" font-family="ui-monospace, monospace" font-size="11" font-weight="700" fill="#ffe0a3">14</text>
   
   <g class="tile" style="animation-delay:-0.00s">
-    <rect class="tile-border" style="animation-delay:-0.00s" x="22" y="44" width="108" height="74" rx="8" fill="#0d1117" stroke="#1c2128" stroke-width="1.2"/>
+    <rect class="tile-border" style="animation-delay:-0.00s" x="22" y="44" width="108" height="74" rx="8" fill="rgba(255,255,255,0.16)" stroke="rgba(255,255,255,0.34)" stroke-width="1.2"/>
     <rect x="59" y="56" width="34" height="30" rx="7" fill="#0c2734"/>
     <text x="76" y="76" text-anchor="middle" font-family="ui-monospace, monospace" font-size="13" font-weight="800" fill="#61dafb">Re</text>
-    <text x="76" y="104" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10.5" font-weight="500" fill="#8b949e">React.js</text>
+    <text x="76" y="104" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10.5" font-weight="500" fill="rgba(255,255,255,0.84)">React.js</text>
   </g>
   <g class="tile" style="animation-delay:-0.25s">
-    <rect class="tile-border" style="animation-delay:-0.25s" x="140" y="44" width="108" height="74" rx="8" fill="#0d1117" stroke="#1c2128" stroke-width="1.2"/>
+    <rect class="tile-border" style="animation-delay:-0.25s" x="140" y="44" width="108" height="74" rx="8" fill="rgba(255,255,255,0.16)" stroke="rgba(255,255,255,0.34)" stroke-width="1.2"/>
     <rect x="177" y="56" width="34" height="30" rx="7" fill="#111827"/>
     <text x="194" y="76" text-anchor="middle" font-family="ui-monospace, monospace" font-size="13" font-weight="800" fill="#ffffff">N</text>
-    <text x="194" y="104" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10.5" font-weight="500" fill="#8b949e">Next.js</text>
+    <text x="194" y="104" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10.5" font-weight="500" fill="rgba(255,255,255,0.84)">Next.js</text>
   </g>
   <g class="tile" style="animation-delay:-0.50s">
-    <rect class="tile-border" style="animation-delay:-0.50s" x="258" y="44" width="108" height="74" rx="8" fill="#0d1117" stroke="#1c2128" stroke-width="1.2"/>
+    <rect class="tile-border" style="animation-delay:-0.50s" x="258" y="44" width="108" height="74" rx="8" fill="rgba(255,255,255,0.16)" stroke="rgba(255,255,255,0.34)" stroke-width="1.2"/>
     <rect x="295" y="56" width="34" height="30" rx="7" fill="#f7df1e"/>
     <text x="312" y="76" text-anchor="middle" font-family="ui-monospace, monospace" font-size="13" font-weight="800" fill="#111111">JS</text>
-    <text x="312" y="104" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10.5" font-weight="500" fill="#8b949e">JavaScript</text>
+    <text x="312" y="104" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10.5" font-weight="500" fill="rgba(255,255,255,0.84)">JavaScript</text>
   </g>
   <g class="tile" style="animation-delay:-0.75s">
-    <rect class="tile-border" style="animation-delay:-0.75s" x="376" y="44" width="108" height="74" rx="8" fill="#0d1117" stroke="#1c2128" stroke-width="1.2"/>
+    <rect class="tile-border" style="animation-delay:-0.75s" x="376" y="44" width="108" height="74" rx="8" fill="rgba(255,255,255,0.16)" stroke="rgba(255,255,255,0.34)" stroke-width="1.2"/>
     <rect x="413" y="56" width="34" height="30" rx="7" fill="#0f2836"/>
     <text x="430" y="76" text-anchor="middle" font-family="ui-monospace, monospace" font-size="13" font-weight="800" fill="#38bdf8">Tw</text>
-    <text x="430" y="104" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10.5" font-weight="500" fill="#8b949e">Tailwind</text>
+    <text x="430" y="104" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10.5" font-weight="500" fill="rgba(255,255,255,0.84)">Tailwind</text>
   </g>
   <g class="tile" style="animation-delay:-1.00s">
-    <rect class="tile-border" style="animation-delay:-1.00s" x="494" y="44" width="108" height="74" rx="8" fill="#0d1117" stroke="#1c2128" stroke-width="1.2"/>
+    <rect class="tile-border" style="animation-delay:-1.00s" x="494" y="44" width="108" height="74" rx="8" fill="rgba(255,255,255,0.16)" stroke="rgba(255,255,255,0.34)" stroke-width="1.2"/>
     <rect x="531" y="56" width="34" height="30" rx="7" fill="#1b351b"/>
     <text x="548" y="76" text-anchor="middle" font-family="ui-monospace, monospace" font-size="13" font-weight="800" fill="#68d368">Nd</text>
-    <text x="548" y="104" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10.5" font-weight="500" fill="#8b949e">Node.js</text>
+    <text x="548" y="104" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10.5" font-weight="500" fill="rgba(255,255,255,0.84)">Node.js</text>
   </g>
   <g class="tile" style="animation-delay:-1.25s">
-    <rect class="tile-border" style="animation-delay:-1.25s" x="612" y="44" width="108" height="74" rx="8" fill="#0d1117" stroke="#1c2128" stroke-width="1.2"/>
+    <rect class="tile-border" style="animation-delay:-1.25s" x="612" y="44" width="108" height="74" rx="8" fill="rgba(255,255,255,0.16)" stroke="rgba(255,255,255,0.34)" stroke-width="1.2"/>
     <rect x="649" y="56" width="34" height="30" rx="7" fill="#1f2937"/>
     <text x="666" y="76" text-anchor="middle" font-family="ui-monospace, monospace" font-size="13" font-weight="800" fill="#f9fafb">ex</text>
-    <text x="666" y="104" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10.5" font-weight="500" fill="#8b949e">Express.js</text>
+    <text x="666" y="104" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10.5" font-weight="500" fill="rgba(255,255,255,0.84)">Express.js</text>
   </g>
   <g class="tile" style="animation-delay:-1.50s">
-    <rect class="tile-border" style="animation-delay:-1.50s" x="730" y="44" width="108" height="74" rx="8" fill="#0d1117" stroke="#1c2128" stroke-width="1.2"/>
+    <rect class="tile-border" style="animation-delay:-1.50s" x="730" y="44" width="108" height="74" rx="8" fill="rgba(255,255,255,0.16)" stroke="rgba(255,255,255,0.34)" stroke-width="1.2"/>
     <rect x="767" y="56" width="34" height="30" rx="7" fill="#0f2d1e"/>
     <text x="784" y="76" text-anchor="middle" font-family="ui-monospace, monospace" font-size="13" font-weight="800" fill="#10aa50">Db</text>
-    <text x="784" y="104" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10.5" font-weight="500" fill="#8b949e">MongoDB</text>
+    <text x="784" y="104" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10.5" font-weight="500" fill="rgba(255,255,255,0.84)">MongoDB</text>
   </g>
   <g class="tile" style="animation-delay:-1.75s">
-    <rect class="tile-border" style="animation-delay:-1.75s" x="22" y="128" width="108" height="74" rx="8" fill="#0d1117" stroke="#1c2128" stroke-width="1.2"/>
+    <rect class="tile-border" style="animation-delay:-1.75s" x="22" y="128" width="108" height="74" rx="8" fill="rgba(255,255,255,0.16)" stroke="rgba(255,255,255,0.34)" stroke-width="1.2"/>
     <rect x="59" y="140" width="34" height="30" rx="7" fill="#05998b"/>
     <text x="76" y="160" text-anchor="middle" font-family="ui-monospace, monospace" font-size="13" font-weight="800" fill="#ffffff">FA</text>
-    <text x="76" y="188" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10.5" font-weight="500" fill="#8b949e">FastAPI</text>
+    <text x="76" y="188" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10.5" font-weight="500" fill="rgba(255,255,255,0.84)">FastAPI</text>
   </g>
   <g class="tile" style="animation-delay:-2.00s">
-    <rect class="tile-border" style="animation-delay:-2.00s" x="140" y="128" width="108" height="74" rx="8" fill="#0d1117" stroke="#1c2128" stroke-width="1.2"/>
+    <rect class="tile-border" style="animation-delay:-2.00s" x="140" y="128" width="108" height="74" rx="8" fill="rgba(255,255,255,0.16)" stroke="rgba(255,255,255,0.34)" stroke-width="1.2"/>
     <rect x="177" y="140" width="34" height="30" rx="7" fill="#1e354d"/>
     <text x="194" y="160" text-anchor="middle" font-family="ui-monospace, monospace" font-size="13" font-weight="800" fill="#ffd43b">Py</text>
-    <text x="194" y="188" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10.5" font-weight="500" fill="#8b949e">Python</text>
+    <text x="194" y="188" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10.5" font-weight="500" fill="rgba(255,255,255,0.84)">Python</text>
   </g>
   <g class="tile" style="animation-delay:-2.25s">
-    <rect class="tile-border" style="animation-delay:-2.25s" x="258" y="128" width="108" height="74" rx="8" fill="#0d1117" stroke="#1c2128" stroke-width="1.2"/>
+    <rect class="tile-border" style="animation-delay:-2.25s" x="258" y="128" width="108" height="74" rx="8" fill="rgba(255,255,255,0.16)" stroke="rgba(255,255,255,0.34)" stroke-width="1.2"/>
     <rect x="295" y="140" width="34" height="30" rx="7" fill="#1f242c"/>
     <text x="312" y="160" text-anchor="middle" font-family="ui-monospace, monospace" font-size="13" font-weight="800" fill="#e6edf3">3D</text>
-    <text x="312" y="188" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10.5" font-weight="500" fill="#8b949e">Three.js</text>
+    <text x="312" y="188" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10.5" font-weight="500" fill="rgba(255,255,255,0.84)">Three.js</text>
   </g>
   <g class="tile" style="animation-delay:-2.50s">
-    <rect class="tile-border" style="animation-delay:-2.50s" x="376" y="128" width="108" height="74" rx="8" fill="#0d1117" stroke="#1c2128" stroke-width="1.2"/>
+    <rect class="tile-border" style="animation-delay:-2.50s" x="376" y="128" width="108" height="74" rx="8" fill="rgba(255,255,255,0.16)" stroke="rgba(255,255,255,0.34)" stroke-width="1.2"/>
     <rect x="413" y="140" width="34" height="30" rx="7" fill="#0ae448"/>
     <text x="430" y="160" text-anchor="middle" font-family="ui-monospace, monospace" font-size="13" font-weight="800" fill="#0a140e">GS</text>
-    <text x="430" y="188" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10.5" font-weight="500" fill="#8b949e">GSAP</text>
+    <text x="430" y="188" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10.5" font-weight="500" fill="rgba(255,255,255,0.84)">GSAP</text>
   </g>
   <g class="tile" style="animation-delay:-2.75s">
-    <rect class="tile-border" style="animation-delay:-2.75s" x="494" y="128" width="108" height="74" rx="8" fill="#0d1117" stroke="#1c2128" stroke-width="1.2"/>
+    <rect class="tile-border" style="animation-delay:-2.75s" x="494" y="128" width="108" height="74" rx="8" fill="rgba(255,255,255,0.16)" stroke="rgba(255,255,255,0.34)" stroke-width="1.2"/>
     <rect x="531" y="140" width="34" height="30" rx="7" fill="#261724"/>
     <text x="548" y="160" text-anchor="middle" font-family="ui-monospace, monospace" font-size="13" font-weight="800" fill="#f24e1e">Fg</text>
-    <text x="548" y="188" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10.5" font-weight="500" fill="#8b949e">Figma</text>
+    <text x="548" y="188" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10.5" font-weight="500" fill="rgba(255,255,255,0.84)">Figma</text>
   </g>
   <g class="tile" style="animation-delay:-3.00s">
-    <rect class="tile-border" style="animation-delay:-3.00s" x="612" y="128" width="108" height="74" rx="8" fill="#0d1117" stroke="#1c2128" stroke-width="1.2"/>
+    <rect class="tile-border" style="animation-delay:-3.00s" x="612" y="128" width="108" height="74" rx="8" fill="rgba(255,255,255,0.16)" stroke="rgba(255,255,255,0.34)" stroke-width="1.2"/>
     <rect x="649" y="140" width="34" height="30" rx="7" fill="#0f2a3a"/>
     <text x="666" y="160" text-anchor="middle" font-family="ui-monospace, monospace" font-size="13" font-weight="800" fill="#38bdf8">RN</text>
-    <text x="666" y="188" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10.5" font-weight="500" fill="#8b949e">React Native</text>
+    <text x="666" y="188" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10.5" font-weight="500" fill="rgba(255,255,255,0.84)">React Native</text>
   </g>
   <g class="tile" style="animation-delay:-3.25s">
-    <rect class="tile-border" style="animation-delay:-3.25s" x="730" y="128" width="108" height="74" rx="8" fill="#0d1117" stroke="#1c2128" stroke-width="1.2"/>
+    <rect class="tile-border" style="animation-delay:-3.25s" x="730" y="128" width="108" height="74" rx="8" fill="rgba(255,255,255,0.16)" stroke="rgba(255,255,255,0.34)" stroke-width="1.2"/>
     <rect x="767" y="140" width="34" height="30" rx="7" fill="#f05032"/>
     <text x="784" y="160" text-anchor="middle" font-family="ui-monospace, monospace" font-size="13" font-weight="800" fill="#ffffff">Gt</text>
-    <text x="784" y="188" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10.5" font-weight="500" fill="#8b949e">Git</text>
+    <text x="784" y="188" text-anchor="middle" font-family="ui-monospace, monospace" font-size="10.5" font-weight="500" fill="rgba(255,255,255,0.84)">Git</text>
   </g>
-  <line x1="22" y1="210" x2="838" y2="210" stroke="#21262d" stroke-opacity="0.7"/>
-  <text x="24" y="229" font-family="ui-monospace, monospace" font-size="10.2" fill="#8b949e">HTML5 · CSS3 · Bootstrap · Material UI · Framer Motion · REST API · Firebase · VS Code · Vercel · Netlify · Postman · DSA</text>
+  <line x1="22" y1="210" x2="838" y2="210" stroke="rgba(255,255,255,0.34)" stroke-opacity="0.7"/>
+  <text x="24" y="229" font-family="ui-monospace, monospace" font-size="10.2" fill="rgba(255,255,255,0.84)">HTML5 · CSS3 · Bootstrap · Material UI · Framer Motion · REST API · Firebase · VS Code · Vercel · Netlify · Postman · DSA</text>
 </svg>
